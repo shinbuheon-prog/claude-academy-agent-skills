@@ -1,0 +1,98 @@
+{
+  "_comment": "자산 원장 예시. 내 저장소에서는 ledger/assets.json 으로 복사해 경로를 바꾼다. 위에서부터 먼저 맞는 행이 적용된다.",
+  "sensitivity_levels": {
+    "허용": "읽기 · 내보내기 가능",
+    "주의": "읽기 가능, 내보내기 전 사람 확인",
+    "차단": "AI가 읽지도 쓰지도 내보내지도 않음"
+  },
+  "assets": [
+    {
+      "path": "judgments/scores/*.csv",
+      "meaning": "사람이 원문을 읽고 매긴 채점",
+      "owner": "human",
+      "sensitivity": "주의",
+      "reproducible": false,
+      "source_of_truth": "원본"
+    },
+    {
+      "path": "judgments/decision-journal.csv",
+      "meaning": "결정 저널 — 승인·기각·보류, 확신도, 예상",
+      "owner": "human",
+      "sensitivity": "주의",
+      "reproducible": false,
+      "source_of_truth": "사본 (원본: 시트 결정함)"
+    },
+    {
+      "path": "policy/*.md",
+      "meaning": "투자정책서 · 킬 기준 문장",
+      "owner": "human",
+      "sensitivity": "주의",
+      "reproducible": false,
+      "source_of_truth": "원본"
+    },
+    {
+      "path": "holdings/*",
+      "meaning": "보유 현황 · 거래 원장",
+      "owner": "human",
+      "sensitivity": "차단",
+      "reproducible": false,
+      "source_of_truth": "사본 (원본: 시트 운용 탭)"
+    },
+    {
+      "path": "ops/facts/*",
+      "meaning": "수집한 재무 팩트 (기준일 · 접수일 포함)",
+      "owner": "machine",
+      "sensitivity": "허용",
+      "reproducible": true,
+      "source_of_truth": "원본"
+    },
+    {
+      "path": "ops/prices/*",
+      "meaning": "일별 시세",
+      "owner": "machine",
+      "sensitivity": "허용",
+      "reproducible": true,
+      "source_of_truth": "원본"
+    },
+    {
+      "path": "ops/cards/*",
+      "meaning": "조건 카드 — 킬 기준 · 건전성 · 조건 충족 판정",
+      "owner": "machine",
+      "sensitivity": "허용",
+      "reproducible": true,
+      "source_of_truth": "원본"
+    },
+    {
+      "path": "rules/*.json",
+      "meaning": "임계값 · 판정 규칙 (한 곳에만 둔다)",
+      "owner": "human",
+      "sensitivity": "허용",
+      "reproducible": false,
+      "source_of_truth": "원본"
+    },
+    {
+      "path": "drafts/*",
+      "meaning": "AI 분석 초안",
+      "owner": "ai-proposal",
+      "sensitivity": "주의",
+      "reproducible": true,
+      "source_of_truth": "원본"
+    },
+    {
+      "path": "reports/*",
+      "meaning": "운영 점검 · 주간 보고",
+      "owner": "ai-proposal",
+      "sensitivity": "주의",
+      "reproducible": true,
+      "source_of_truth": "원본"
+    },
+    {
+      "path": "requests/*",
+      "meaning": "개선 요청 (개발 지시문 초안)",
+      "owner": "ai-proposal",
+      "sensitivity": "허용",
+      "reproducible": true,
+      "source_of_truth": "원본"
+    }
+  ]
+}
