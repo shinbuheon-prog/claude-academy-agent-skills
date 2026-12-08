@@ -125,13 +125,11 @@ python3 scripts/validate.py dist/finance  # 프리셋 결과물 검사
 
 새 산업군(공공, 유통, 헬스케어 등)은 기존 프리셋 폴더를 복사해 만듭니다. 절차는 [`docs/extending.md`](docs/extending.md)에 있습니다.
 
-## 구축 사례 레퍼런스
+## 관련 저장소
 
-유스케이스 맵에서 생성한 구조와 별개로, 실제 구축 사례의 조직 구조를 손으로 정리한 레퍼런스입니다. 생성기(`scripts/build.py`)는 이 폴더를 건드리지 않습니다.
-
-| 사례 | 내용 | 위치 |
-|---|---|---|
-| 혼자 운영하는 리서치 조직 | 사람(대표) · AI 부대표 · 개발 · 분석 · 검수로 역할을 나누고, 지침서 · 훅 · 원장 · 관문으로 「AI는 제안, 결정은 사람」을 강제하는 구조 (에이전트 5 · 스킬 8 · 훅 1) | [`cases/solo-research-org/`](cases/solo-research-org/README.md) |
+| 저장소 | 내용 |
+|---|---|
+| [`solo-research-org`](https://github.com/shinbuheon-prog/solo-research-org) | 혼자 운영하는 리서치 조직 — 사람(대표) · AI 부대표 · 개발 · 분석 · 검수로 역할을 나누고, 지침서 · 훅 · 원장 · 관문으로 「AI는 제안, 결정은 사람」을 강제하는 구축 사례 레퍼런스 |
 
 ## 사용 방법
 

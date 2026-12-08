@@ -1,9 +1,0 @@
-{
-  "name": "solo-research-org",
-  "version": "0.1.0",
-  "description": "혼자 운영하는 리서치 조직 — AI 부대표·개발·분석·검수 에이전트, 반복 절차 스킬 8개, 사람 소유 파일 보호 훅으로 구성한 설계 레퍼런스",
-  "author": {
-    "name": "신부헌 (Classmethod Korea)"
-  },
-  "keywords": ["solo-research-org", "agents", "skills", "hooks", "reference-architecture"]
-}
