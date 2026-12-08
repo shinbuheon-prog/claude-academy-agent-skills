@@ -1,0 +1,157 @@
+﻿slug,title,dept,agent,surface,primary_skill,secondary_skills,connectors,minutes,level,academy_url
+brand-guidelines-skill,브랜드를 스킬로 만들기,디자인,design-agent,cowork,content-voice,,업무 커넥터(MCP),13,입문,https://academy.claude.com/ja/use-cases/brand-guidelines-skill
+clickable-prototype,실제 컴포넌트로 만든 클릭 프로토타입,디자인,design-agent,cowork,interactive-artifact,document-drafting,Figma,13,입문,https://academy.claude.com/ja/use-cases/clickable-prototype
+design-heuristic-audit,경쟁 티어다운과 휴리스틱 평가,디자인,design-agent,cowork,document-review,research-brief,업무 커넥터(MCP),12,입문,https://academy.claude.com/ja/use-cases/design-heuristic-audit
+design-police,디자인 시스템 드리프트 리뷰,디자인,design-agent,cowork,document-review,,Figma,13,입문,https://academy.claude.com/ja/use-cases/design-police
+design-spec-from-threads,흩어진 스레드로 디자인 사양서,디자인,design-agent,cowork,synthesis-themes,document-drafting,업무 커넥터(MCP),12,입문,https://academy.claude.com/ja/use-cases/design-spec-from-threads
+pattern-consistency-audit,패턴 일관성 감사,디자인,design-agent,cowork,document-review,,Figma | 업무 커넥터(MCP),10,입문,https://academy.claude.com/ja/use-cases/pattern-consistency-audit
+uxr-synthesis,사용자 인터뷰를 조사 결과로 통합,디자인,design-agent,cowork,synthesis-themes,,,12,입문,https://academy.claude.com/ja/use-cases/uxr-synthesis
+adapt-a-standard-textbook-page-to-every-reading-level,교과서 한 페이지를 읽기 수준별로 변환,교육,education-agent,cowork,content-voice,document-drafting,,16,입문,https://academy.claude.com/ja/use-cases/adapt-a-standard-textbook-page-to-every-reading-level
+apply-a-formula-as-you-learn-it-in-chat-with-claude,배우면서 공식 적용하기,교육,education-agent,chat,data-analysis,interactive-artifact,,14,입문,https://academy.claude.com/ja/use-cases/apply-a-formula-as-you-learn-it-in-chat-with-claude
+bring-your-whiteboard-lesson-to-life,화이트보드 수업 살리기,교육,education-agent,chat,interactive-artifact,,,14,입문,https://academy.claude.com/ja/use-cases/bring-your-whiteboard-lesson-to-life
+chart-your-data-before-you-commit,결론 전에 데이터 차트로 보기,교육,education-agent,chat,data-analysis,,,13,입문,https://academy.claude.com/ja/use-cases/chart-your-data-before-you-commit
+create-custom-course-materials,맞춤 강의 자료 만들기,교육,education-agent,chat,document-drafting,,,11,입문,https://academy.claude.com/ja/use-cases/create-custom-course-materials
+plan-your-career-path,커리어 경로 계획,교육,education-agent,chat,interactive-artifact,,,17,입문,https://academy.claude.com/ja/use-cases/plan-your-career-path
+plan-your-syllabus-see-which-weeks-are-locked,강의계획서 짜기,교육,education-agent,chat,interactive-artifact,,,11,입문,https://academy.claude.com/ja/use-cases/plan-your-syllabus-see-which-weeks-are-locked
+practice-case-interviews-with-feedback,피드백 있는 케이스 면접 연습,교육,education-agent,chat,interactive-artifact,,,14,입문,https://academy.claude.com/ja/use-cases/practice-case-interviews-with-feedback
+turn-research-into-presentations,리서치를 발표로,교육,education-agent,chat,deck-and-report,synthesis-themes,Canva,15,입문,https://academy.claude.com/ja/use-cases/turn-research-into-presentations
+visualize-the-mechanism-behind-an-explanation-mid-chat,대화 중 원리 시각화,교육,education-agent,chat,interactive-artifact,,,14,입문,https://academy.claude.com/ja/use-cases/visualize-the-mechanism-behind-an-explanation-mid-chat
+ask-the-company,'사내에 묻기' 에이전트 구축,엔지니어링,engineering-agent,cowork,triage-respond,,,11,입문,https://academy.claude.com/ja/use-cases/ask-the-company
+cloud-cost-anomalies,클라우드 비용 이상 탐지,엔지니어링,engineering-agent,cowork,data-analysis,,,10,입문,https://academy.claude.com/ja/use-cases/cloud-cost-anomalies
+design-doc,설계 문서·RFC 작성,엔지니어링,engineering-agent,cowork,document-drafting,,,10,입문,https://academy.claude.com/ja/use-cases/design-doc
+eng-performance-reviews,팀원 성과 리뷰 작성,엔지니어링,engineering-agent,cowork,document-drafting,,업무 커넥터(MCP),10,입문,https://academy.claude.com/ja/use-cases/eng-performance-reviews
+fix-a-reported-bug-with-a-draft-pr,제보된 버그를 드래프트 PR로 수정,엔지니어링,engineering-agent,tag,triage-respond,,GitHub,10,입문,https://academy.claude.com/ja/use-cases/fix-a-reported-bug-with-a-draft-pr
+incident-postmortem,장애 포스트모템 작성,엔지니어링,engineering-agent,cowork,document-drafting,,Slack,10,입문,https://academy.claude.com/ja/use-cases/incident-postmortem
+oncall-handoff-brief,온콜 인수인계 브리프,엔지니어링,engineering-agent,cowork,document-drafting,,,10,입문,https://academy.claude.com/ja/use-cases/oncall-handoff-brief
+sprint-retro-handoff,스프린트 회고와 온콜 인계,엔지니어링,engineering-agent,cowork,document-drafting,,업무 커넥터(MCP),10,입문,https://academy.claude.com/ja/use-cases/sprint-retro-handoff
+triage-on-call-alerts-and-diagnose-incidents,온콜 알림 분류와 장애 진단,엔지니어링,engineering-agent,tag,triage-respond,,,10,중급,https://academy.claude.com/ja/use-cases/triage-on-call-alerts-and-diagnose-incidents
+build-analysis-from-browser-charts-and-folder-data,브라우저 차트와 폴더 데이터로 분석,재무,finance-agent,cowork,data-analysis,,Claude in Chrome,14,입문,https://academy.claude.com/ja/use-cases/build-analysis-from-browser-charts-and-folder-data
+build-financial-models,재무 모델 구축,재무,finance-agent,chat,financial-modeling,,Excel,18,중급,https://academy.claude.com/ja/use-cases/build-financial-models
+contract-to-ledger,계약서에서 원장으로 추출,재무,finance-agent,cowork,reconciliation,,업무 커넥터(MCP),10,입문,https://academy.claude.com/ja/use-cases/contract-to-ledger
+draft-a-credit-memo-from-spreads-and-statements-with-claude-for-excel,Excel로 크레딧 메모 작성,재무,finance-agent,cowork,document-drafting,,업무 커넥터(MCP),16,중급,https://academy.claude.com/ja/use-cases/draft-a-credit-memo-from-spreads-and-statements-with-claude-for-excel
+draft-investment-memos,투자 메모 작성,재무,finance-agent,chat,document-drafting,research-brief,업무 커넥터(MCP),16,입문,https://academy.claude.com/ja/use-cases/draft-investment-memos
+evaluate-a-company-from-the-science-to-the-balance-sheet,과학부터 재무제표까지 기업 평가,재무,finance-agent,chat,research-brief,document-review,,17,입문,https://academy.claude.com/ja/use-cases/evaluate-a-company-from-the-science-to-the-balance-sheet
+explain-a-variance,차이 설명하기,재무,finance-agent,cowork,data-analysis,,업무 커넥터(MCP),12,입문,https://academy.claude.com/ja/use-cases/explain-a-variance
+forecast-scenarios,예측과 시나리오 모델링,재무,finance-agent,cowork,financial-modeling,,스프레드시트,11,입문,https://academy.claude.com/ja/use-cases/forecast-scenarios
+headcount-reconciliation,인원수 대사,재무,finance-agent,cowork,reconciliation,,HRIS,10,입문,https://academy.claude.com/ja/use-cases/headcount-reconciliation
+organize-your-business-finances,사업 재무 정리,재무,finance-agent,chat,reconciliation,,스프레드시트,13,입문,https://academy.claude.com/ja/use-cases/organize-your-business-finances
+recon-journal-entries,분개 대사와 작성,재무,finance-agent,cowork,reconciliation,,,10,입문,https://academy.claude.com/ja/use-cases/recon-journal-entries
+reconcile-transactions-across-your-accounts,계좌 간 거래 대사,재무,finance-agent,cowork,reconciliation,,로컬 폴더,13,입문,https://academy.claude.com/ja/use-cases/reconcile-transactions-across-your-accounts
+see-budget-futures-side-by-side,예산 미래를 나란히 보기,재무,finance-agent,chat,financial-modeling,interactive-artifact,,15,입문,https://academy.claude.com/ja/use-cases/see-budget-futures-side-by-side
+sox-controls-doc,SOX·내부통제 문서화,재무,finance-agent,cowork,document-drafting,,,10,입문,https://academy.claude.com/ja/use-cases/sox-controls-doc
+understand-and-extend-an-inherited-spreadsheet,물려받은 스프레드시트 이해와 확장,재무,finance-agent,chat,financial-modeling,document-drafting,스프레드시트,14,입문,https://academy.claude.com/ja/use-cases/understand-and-extend-an-inherited-spreadsheet
+update-your-financial-model-after-earnings,실적 발표 후 재무 모델 업데이트,재무,finance-agent,cowork,financial-modeling,,S&P Global,15,중급,https://academy.claude.com/ja/use-cases/update-your-financial-model-after-earnings
+validate-reserves-and-draft-filing-narrative-with-claude-for-excel,Excel로 준비금 검증과 신고 내러티브,재무,finance-agent,cowork,financial-modeling,,Excel,16,중급,https://academy.claude.com/ja/use-cases/validate-reserves-and-draft-filing-narrative-with-claude-for-excel
+variance-exec-slides,차이 분석을 경영진 슬라이드로,재무,finance-agent,cowork,deck-and-report,data-analysis,,10,입문,https://academy.claude.com/ja/use-cases/variance-exec-slides
+contract-playbook-review,계약서 레드라인,법무,legal-agent,cowork,document-review,,업무 커넥터(MCP),13,입문,https://academy.claude.com/ja/use-cases/contract-playbook-review
+contract-redlining-and-negotiation,계약서 수정안과 협상,법무,legal-agent,chat,document-review,document-drafting,,13,입문,https://academy.claude.com/ja/use-cases/contract-redlining-and-negotiation
+data-room-diligence,M&A 실사,법무,legal-agent,cowork,document-review,,,13,입문,https://academy.claude.com/ja/use-cases/data-room-diligence
+legal-research-memo,법률 리서치,법무,legal-agent,cowork,research-brief,document-drafting,업무 커넥터(MCP),10,입문,https://academy.claude.com/ja/use-cases/legal-research-memo
+nda-review,대량 NDA 분류,법무,legal-agent,cowork,document-review,,업무 커넥터(MCP),11,입문,https://academy.claude.com/ja/use-cases/nda-review
+organize-your-legal-workflows-using-projects,프로젝트로 법무 워크플로 정리,법무,legal-agent,chat,document-review,,,16,입문,https://academy.claude.com/ja/use-cases/organize-your-legal-workflows-using-projects
+outside-counsel-review,외부 변호사 관리,법무,legal-agent,cowork,document-review,,,10,입문,https://academy.claude.com/ja/use-cases/outside-counsel-review
+prep-scattered-documents-for-a-compliance-audit,컴플라이언스 감사용 문서 정리,법무,legal-agent,cowork,document-review,,,14,입문,https://academy.claude.com/ja/use-cases/prep-scattered-documents-for-a-compliance-audit
+regulatory-analysis,규제와 컴플라이언스,법무,legal-agent,cowork,document-review,,업무 커넥터(MCP),11,입문,https://academy.claude.com/ja/use-cases/regulatory-analysis
+track-discovery-timelines-and-analyze-patterns,디스커버리 타임라인 추적과 패턴 분석,법무,legal-agent,chat,synthesis-themes,,,15,입문,https://academy.claude.com/ja/use-cases/track-discovery-timelines-and-analyze-patterns
+ad-performance-recap,광고 성과 요약,마케팅,marketing-agent,cowork,deck-and-report,,Slack,10,입문,https://academy.claude.com/ja/use-cases/ad-performance-recap
+adapt-content-across-platforms,콘텐츠를 플랫폼별로 변환,마케팅,marketing-agent,chat,content-voice,,,14,입문,https://academy.claude.com/ja/use-cases/adapt-content-across-platforms
+analyze-campaign-performance,캠페인 성과 분석,마케팅,marketing-agent,chat,data-analysis,document-drafting,,12,입문,https://academy.claude.com/ja/use-cases/analyze-campaign-performance
+analyze-fundraising-performance,모금 성과 분석,마케팅,marketing-agent,chat,data-analysis,,Excel,17,입문,https://academy.claude.com/ja/use-cases/analyze-fundraising-performance
+audit-a-folder-of-visual-assets-against-your-guidelines,가이드라인 기준 비주얼 자산 감사,마케팅,marketing-agent,cowork,document-review,,,15,입문,https://academy.claude.com/ja/use-cases/audit-a-folder-of-visual-assets-against-your-guidelines
+build-customer-personas,고객 페르소나 구축,마케팅,marketing-agent,chat,research-brief,,CRM(Salesforce/HubSpot),15,입문,https://academy.claude.com/ja/use-cases/build-customer-personas
+campaign-brief,캠페인 브리프 작성,마케팅,marketing-agent,cowork,document-drafting,,,10,입문,https://academy.claude.com/ja/use-cases/campaign-brief
+competitor-comparison,경쟁 비교 문서 작성,마케팅,marketing-agent,cowork,document-drafting,deck-and-report | research-brief,업무 커넥터(MCP),10,입문,https://academy.claude.com/ja/use-cases/competitor-comparison
+create-brand-assets,브랜드 자산 만들기,마케팅,marketing-agent,chat,content-voice,document-drafting,,13,입문,https://academy.claude.com/ja/use-cases/create-brand-assets
+on-brand-content,브랜드에 맞는 콘텐츠 작성,마케팅,marketing-agent,cowork,content-voice,,,10,입문,https://academy.claude.com/ja/use-cases/on-brand-content
+package-your-brand-guidelines-in-a-skill,브랜드 가이드라인을 스킬로 패키징,마케팅,marketing-agent,chat,content-voice,document-drafting,,18,입문,https://academy.claude.com/ja/use-cases/package-your-brand-guidelines-in-a-skill
+repurpose-content,채널 간 콘텐츠 재활용,마케팅,marketing-agent,cowork,content-voice,document-drafting,업무 커넥터(MCP),10,입문,https://academy.claude.com/ja/use-cases/repurpose-content
+answer-requests-in-the-it-help-channel,IT 헬프 채널 요청 응답,운영,operations-agent,tag,triage-respond,,,10,입문,https://academy.claude.com/ja/use-cases/answer-requests-in-the-it-help-channel
+create-a-volunteer-management-system,자원봉사자 관리 체계 만들기,운영,operations-agent,chat,document-drafting,,,16,입문,https://academy.claude.com/ja/use-cases/create-a-volunteer-management-system
+meeting-notes-and-filed-tasks-from-a-call-transcript,통화 녹취로 회의록과 할 일 만들기,운영,operations-agent,tag,triage-respond,,이슈 트래커,10,입문,https://academy.claude.com/ja/use-cases/meeting-notes-and-filed-tasks-from-a-call-transcript
+meeting-prep-and-a-weekly-recap-in-your-dm-with-claude,DM으로 받는 회의 준비와 주간 정리,운영,operations-agent,tag,briefing-routine,research-brief,,10,입문,https://academy.claude.com/ja/use-cases/meeting-prep-and-a-weekly-recap-in-your-dm-with-claude
+process-batches-of-vendors-with-cowork,Cowork로 벤더 일괄 처리,운영,operations-agent,cowork,browser-operations,,,12,입문,https://academy.claude.com/ja/use-cases/process-batches-of-vendors-with-cowork
+support-incident-postmortem,고객지원 장애 포스트모템,운영,operations-agent,cowork,document-drafting,,,10,입문,https://academy.claude.com/ja/use-cases/support-incident-postmortem
+vendor-negotiation,벤더 협상 준비,운영,operations-agent,cowork,research-brief,document-review,,10,입문,https://academy.claude.com/ja/use-cases/vendor-negotiation
+vendor-risk-review,벤더 리스크 리뷰,운영,operations-agent,cowork,document-review,,,10,입문,https://academy.claude.com/ja/use-cases/vendor-risk-review
+watch-the-escalations-channel-and-page-only-for-p1,"에스컬레이션 자동 분류, P1만 호출",운영,operations-agent,tag,triage-respond,,,10,중급,https://academy.claude.com/ja/use-cases/watch-the-escalations-channel-and-page-only-for-p1
+weekly-status-posts-from-the-teams-channels-and-tracker,채널과 트래커로 주간 현황 게시,운영,operations-agent,tag,briefing-routine,deck-and-report,,10,입문,https://academy.claude.com/ja/use-cases/weekly-status-posts-from-the-teams-channels-and-tracker
+workflow-improvement-planner,워크플로 개선 플래너,운영,operations-agent,chat,interactive-artifact,,,16,입문,https://academy.claude.com/ja/use-cases/workflow-improvement-planner
+create-new-hire-onboarding-guides,신규 입사자 온보딩 가이드,인사,people-agent,chat,document-drafting,,,15,입문,https://academy.claude.com/ja/use-cases/create-new-hire-onboarding-guides
+engagement-survey-themes,몰입도 조사에서 액션 플랜으로,인사,people-agent,cowork,synthesis-themes,,,11,입문,https://academy.claude.com/ja/use-cases/engagement-survey-themes
+interview-debrief,면접 디브리프 통합,인사,people-agent,cowork,synthesis-themes,,,10,입문,https://academy.claude.com/ja/use-cases/interview-debrief
+offer-process,오퍼 프로세스,인사,people-agent,cowork,document-drafting,,,11,입문,https://academy.claude.com/ja/use-cases/offer-process
+open-new-role,신규 포지션 오픈,인사,people-agent,cowork,document-drafting,,,10,입문,https://academy.claude.com/ja/use-cases/open-new-role
+performance-review-admin,성과 평가 관리자,인사,people-agent,cowork,document-drafting,,업무 커넥터(MCP),10,입문,https://academy.claude.com/ja/use-cases/performance-review-admin
+build-a-custom-bucket-list-app,나만의 버킷리스트 앱 만들기,개인,personal-agent,chat,interactive-artifact,,,15,입문,https://academy.claude.com/ja/use-cases/build-a-custom-bucket-list-app
+build-interactive-diagram-tools,인터랙티브 도해 도구 구축,개인,personal-agent,chat,interactive-artifact,,,16,입문,https://academy.claude.com/ja/use-cases/build-interactive-diagram-tools
+compare-products-across-sites,여러 사이트 상품 비교,개인,personal-agent,chrome,browser-operations,,스프레드시트 | Claude in Chrome,15,입문,https://academy.claude.com/ja/use-cases/compare-products-across-sites
+create-a-custom-webpage,나만의 웹페이지 만들기,개인,personal-agent,chat,interactive-artifact,,,15,입문,https://academy.claude.com/ja/use-cases/create-a-custom-webpage
+create-a-daily-travel-itinerary,일자별 여행 일정 만들기,개인,personal-agent,chat,document-drafting,,,15,입문,https://academy.claude.com/ja/use-cases/create-a-daily-travel-itinerary
+create-digital-recipe-cards,디지털 레시피 카드 만들기,개인,personal-agent,chat,interactive-artifact,,,15,입문,https://academy.claude.com/ja/use-cases/create-digital-recipe-cards
+create-health-and-exercise-notes,건강·운동 메모 만들기,개인,personal-agent,chat,document-drafting,,업무 커넥터(MCP),15,입문,https://academy.claude.com/ja/use-cases/create-health-and-exercise-notes
+debate-practice-with-feedback,피드백 있는 토론 연습,개인,personal-agent,chat,interactive-artifact,,,15,입문,https://academy.claude.com/ja/use-cases/debate-practice-with-feedback
+design-a-local-foraging-guide,지역 채집 가이드 설계,개인,personal-agent,chat,interactive-artifact,document-drafting,,13,입문,https://academy.claude.com/ja/use-cases/design-a-local-foraging-guide
+elevate-claudes-design-using-skills,스킬로 Claude 디자인 품질 올리기,개인,personal-agent,chat,content-voice,deck-and-report,,17,중급,https://academy.claude.com/ja/use-cases/elevate-claudes-design-using-skills
+map-your-understanding-and-build-lessons-from-the-gaps,이해도를 지도화하고 빈틈으로 수업 만들기,개인,personal-agent,chat,interactive-artifact,,,18,입문,https://academy.claude.com/ja/use-cases/map-your-understanding-and-build-lessons-from-the-gaps
+organize-files-by-whats-in-them,데스크톱 파일 정리,개인,personal-agent,cowork,browser-operations,,로컬 폴더,13,입문,https://academy.claude.com/ja/use-cases/organize-files-by-whats-in-them
+organize-files-in-google-drive,Google Drive 파일 정리,개인,personal-agent,chrome,browser-operations,,Google Drive | Claude in Chrome,15,입문,https://academy.claude.com/ja/use-cases/organize-files-in-google-drive
+research-and-compare-travel-destinations,여행지 조사와 비교,개인,personal-agent,chat,research-brief,document-drafting,스프레드시트,16,입문,https://academy.claude.com/ja/use-cases/research-and-compare-travel-destinations
+stress-test-your-financial-plan-across-scenarios,시나리오별 재무 계획 스트레스 테스트,개인,personal-agent,chat,financial-modeling,,스프레드시트,15,입문,https://academy.claude.com/ja/use-cases/stress-test-your-financial-plan-across-scenarios
+thoughtful-gift-giving-with-claude,Claude와 마음 담은 선물 고르기,개인,personal-agent,chat,research-brief,,,16,입문,https://academy.claude.com/ja/use-cases/thoughtful-gift-giving-with-claude
+turn-inspiration-to-design-plans,영감을 디자인 계획으로,개인,personal-agent,chat,interactive-artifact,financial-modeling,,15,입문,https://academy.claude.com/ja/use-cases/turn-inspiration-to-design-plans
+turn-text-threads-to-researched-notes,메시지 스레드를 조사된 메모로,개인,personal-agent,chat,research-brief,,업무 커넥터(MCP),15,입문,https://academy.claude.com/ja/use-cases/turn-text-threads-to-researched-notes
+analyze-patterns-in-user-feedback,사용자 피드백 패턴 분석,제품,product-agent,chat,synthesis-themes,document-drafting,업무 커넥터(MCP),15,입문,https://academy.claude.com/ja/use-cases/analyze-patterns-in-user-feedback
+competitive-teardown,경쟁 분석과 포지셔닝 갭,제품,product-agent,cowork,research-brief,,,10,입문,https://academy.claude.com/ja/use-cases/competitive-teardown
+feedback-synthesis,피드백을 우선 주제로 통합,제품,product-agent,cowork,synthesis-themes,research-brief,,10,입문,https://academy.claude.com/ja/use-cases/feedback-synthesis
+launch-readiness,출시 준비 점검,제품,product-agent,cowork,document-review,,업무 커넥터(MCP),10,입문,https://academy.claude.com/ja/use-cases/launch-readiness
+metrics-narrative,지표 심층 분석을 내러티브로,제품,product-agent,cowork,deck-and-report,,,10,입문,https://academy.claude.com/ja/use-cases/metrics-narrative
+prd-from-a-one-pager,문제 정의서에서 PRD 작성,제품,product-agent,cowork,document-drafting,,,6,입문,https://academy.claude.com/ja/use-cases/prd-from-a-one-pager
+pull-metrics-from-analytics-dashboards,분석 대시보드에서 지표 가져오기,제품,product-agent,chrome,browser-operations,deck-and-report | data-analysis,Claude in Chrome,12,입문,https://academy.claude.com/ja/use-cases/pull-metrics-from-analytics-dashboards
+answer-the-adhoc,즉석 데이터 질문 답변,데이터,research-agent,cowork,data-analysis,,데이터 웨어하우스(SQL),10,입문,https://academy.claude.com/ja/use-cases/answer-the-adhoc
+chart-a-metric-from-your-data-warehouse,데이터 웨어하우스 지표 차트화,리서치,research-agent,tag,triage-respond,data-analysis,데이터 웨어하우스(SQL),10,입문,https://academy.claude.com/ja/use-cases/chart-a-metric-from-your-data-warehouse
+map-your-lit-review-mid-conversation,대화 중 문헌 리뷰 지도 그리기,리서치,research-agent,chat,synthesis-themes,research-brief,,14,입문,https://academy.claude.com/ja/use-cases/map-your-lit-review-mid-conversation
+plan-your-literature-review,문헌 리뷰 계획,리서치,research-agent,chat,research-brief,,,15,입문,https://academy.claude.com/ja/use-cases/plan-your-literature-review
+surface-themes-from-all-your-feedback-channels,모든 피드백 채널에서 주제 찾기,리서치,research-agent,cowork,synthesis-themes,,업무 커넥터(MCP),14,입문,https://academy.claude.com/ja/use-cases/surface-themes-from-all-your-feedback-channels
+turn-transit-time-into-research-time,이동 시간을 리서치 시간으로,리서치,research-agent,chat,research-brief,,,19,입문,https://academy.claude.com/ja/use-cases/turn-transit-time-into-research-time
+verify-statistics-from-raw-data,원데이터로 통계 검증,리서치,research-agent,chat,data-analysis,research-brief,,16,입문,https://academy.claude.com/ja/use-cases/verify-statistics-from-raw-data
+work-through-grant-options-in-chat-with-claude,대화로 보조금 선택지 검토,리서치,research-agent,chat,interactive-artifact,data-analysis,,14,입문,https://academy.claude.com/ja/use-cases/work-through-grant-options-in-chat-with-claude
+account-research-brief,아카운트 리서치,영업,sales-agent,cowork,research-brief,,CRM(Salesforce/HubSpot),10,입문,https://academy.claude.com/ja/use-cases/account-research-brief
+account-tracking,아카운트 추적,영업,sales-agent,cowork,data-analysis,,CRM(Salesforce/HubSpot),10,입문,https://academy.claude.com/ja/use-cases/account-tracking
+build-a-battle-card-library,배틀카드 라이브러리 구축,영업,sales-agent,chat,research-brief,deck-and-report,CRM(Salesforce/HubSpot),12,입문,https://academy.claude.com/ja/use-cases/build-a-battle-card-library
+call-prep-sheet,상담 준비,영업,sales-agent,cowork,research-brief,,CRM(Salesforce/HubSpot) | 업무 커넥터(MCP) | 로컬 폴더,10,입문,https://academy.claude.com/ja/use-cases/call-prep-sheet
+create-a-sales-proposal-presentation,영업 제안 발표 자료 만들기,영업,sales-agent,chat,deck-and-report,document-drafting,Google Drive,13,입문,https://academy.claude.com/ja/use-cases/create-a-sales-proposal-presentation
+create-sales-reports,영업 리포트 만들기,영업,sales-agent,chat,deck-and-report,data-analysis,CRM(Salesforce/HubSpot) | 업무 커넥터(MCP),15,입문,https://academy.claude.com/ja/use-cases/create-sales-reports
+log-sales-calls-to-your-crm,영업 통화를 CRM에 기록,영업,sales-agent,chrome,browser-operations,,CRM(Salesforce/HubSpot) | Claude in Chrome,12,입문,https://academy.claude.com/ja/use-cases/log-sales-calls-to-your-crm
+pipeline-review,파이프라인 리뷰,영업,sales-agent,cowork,data-analysis,financial-modeling,CRM(Salesforce/HubSpot),10,입문,https://academy.claude.com/ja/use-cases/pipeline-review
+prepare-for-sales-deals,영업 상담 준비,영업,sales-agent,chat,research-brief,,CRM(Salesforce/HubSpot) | 업무 커넥터(MCP),14,입문,https://academy.claude.com/ja/use-cases/prepare-for-sales-deals
+pull-deal-and-account-state,CRM 딜·계정 질문에 답하기,영업,sales-agent,tag,triage-respond,,CRM(Salesforce/HubSpot),10,입문,https://academy.claude.com/ja/use-cases/pull-deal-and-account-state
+renewal-risk-audit,갱신 리스크 감사,영업,sales-agent,cowork,document-review,,CRM(Salesforce/HubSpot),13,입문,https://academy.claude.com/ja/use-cases/renewal-risk-audit
+transcript-themes,통화 기록 주제 추출,영업,sales-agent,cowork,synthesis-themes,,,10,입문,https://academy.claude.com/ja/use-cases/transcript-themes
+build-a-daily-briefing-across-your-tools,여러 도구를 묶은 일일 브리핑,공통,workplace-agent,cowork,briefing-routine,,업무 커넥터(MCP),14,입문,https://academy.claude.com/ja/use-cases/build-a-daily-briefing-across-your-tools
+clean-up-promotional-emails,프로모션 메일 정리,공통,workplace-agent,chrome,browser-operations,,메일 | Gmail | Claude in Chrome,13,입문,https://academy.claude.com/ja/use-cases/clean-up-promotional-emails
+compare-and-analyze-competing-options,선택지 비교·분석,공통,workplace-agent,chat,research-brief,,,15,입문,https://academy.claude.com/ja/use-cases/compare-and-analyze-competing-options
+create-a-company-newsletter,사내 뉴스레터 만들기,공통,workplace-agent,chat,document-drafting,,업무 커넥터(MCP) | Slack,12,입문,https://academy.claude.com/ja/use-cases/create-a-company-newsletter
+create-a-process-flowchart,프로세스 플로차트 만들기,공통,workplace-agent,chat,interactive-artifact,data-analysis,,15,입문,https://academy.claude.com/ja/use-cases/create-a-process-flowchart
+create-interactive-pdf-forms,입력 가능한 PDF 양식 만들기,공통,workplace-agent,chat,document-drafting,,,14,입문,https://academy.claude.com/ja/use-cases/create-interactive-pdf-forms
+develop-a-program-toolkit,프로그램 툴킷 개발,공통,workplace-agent,chat,document-drafting,,,16,입문,https://academy.claude.com/ja/use-cases/develop-a-program-toolkit
+explore-what-claude-can-do-for-you,Claude가 해줄 수 있는 일 알아보기,공통,workplace-agent,chat,interactive-artifact,,,15,입문,https://academy.claude.com/ja/use-cases/explore-what-claude-can-do-for-you
+generate-an-ai-policy,AI 정책 만들기,공통,workplace-agent,chat,document-drafting,,,17,입문,https://academy.claude.com/ja/use-cases/generate-an-ai-policy
+generate-project-status-reports,프로젝트 현황 보고서 생성,공통,workplace-agent,chat,deck-and-report,,업무 커넥터(MCP) | Excel,13,입문,https://academy.claude.com/ja/use-cases/generate-project-status-reports
+genomic-data-analysis,유전체 데이터 분석,공통,workplace-agent,chat,data-analysis,,,12,입문,https://academy.claude.com/ja/use-cases/genomic-data-analysis
+grant-proposal-assembly-line,보조금 제안서 조립 라인,공통,workplace-agent,chat,document-drafting,,,20,입문,https://academy.claude.com/ja/use-cases/grant-proposal-assembly-line
+message-sweep,Slack·Teams 메시지 일괄 확인,공통,workplace-agent,cowork,briefing-routine,triage-respond,Slack | Microsoft Teams | 업무 커넥터(MCP),10,입문,https://academy.claude.com/ja/use-cases/message-sweep
+morning-evening,아침·저녁 북엔드,공통,workplace-agent,cowork,briefing-routine,,업무 커넥터(MCP),10,입문,https://academy.claude.com/ja/use-cases/morning-evening
+my-voice,내 문체로 쓰기,공통,workplace-agent,cowork,content-voice,,,10,입문,https://academy.claude.com/ja/use-cases/my-voice
+preclinical-study-analysis,전임상 시험 분석,공통,workplace-agent,chat,data-analysis,,,10,입문,https://academy.claude.com/ja/use-cases/preclinical-study-analysis
+prepare-and-plan-from-your-calendar,캘린더로 준비와 계획,공통,workplace-agent,chrome,briefing-routine,browser-operations | research-brief,캘린더 | Claude in Chrome,12,입문,https://academy.claude.com/ja/use-cases/prepare-and-plan-from-your-calendar
+quickly-prep-for-your-week,한 주 준비 빠르게,공통,workplace-agent,chat,briefing-routine,,업무 커넥터(MCP),17,입문,https://academy.claude.com/ja/use-cases/quickly-prep-for-your-week
+see-what-your-campaign-goal-actually-requires,캠페인 목표에 실제로 필요한 것,공통,workplace-agent,chat,interactive-artifact,,,15,입문,https://academy.claude.com/ja/use-cases/see-what-your-campaign-goal-actually-requires
+see-why-donor-retention-beats-acquisition,기부자 유지가 신규 확보보다 나은 이유,공통,workplace-agent,chat,interactive-artifact,,,14,입문,https://academy.claude.com/ja/use-cases/see-why-donor-retention-beats-acquisition
+see-your-theory-of-change-in-chat-with-claude,변화 이론 시각화,공통,workplace-agent,chat,interactive-artifact,document-drafting,,15,입문,https://academy.claude.com/ja/use-cases/see-your-theory-of-change-in-chat-with-claude
+size-a-market-using-your-research,조사로 시장 규모 산정,공통,workplace-agent,cowork,research-brief,document-drafting,,13,입문,https://academy.claude.com/ja/use-cases/size-a-market-using-your-research
+source-insights-from-your-tools-to-build-a-deck,도구에서 인사이트를 모아 덱 만들기,공통,workplace-agent,cowork,deck-and-report,synthesis-themes,업무 커넥터(MCP),17,중급,https://academy.claude.com/ja/use-cases/source-insights-from-your-tools-to-build-a-deck
+thread-to-decision,스레드에서 의사결정 문서로,공통,workplace-agent,cowork,synthesis-themes,,업무 커넥터(MCP),10,입문,https://academy.claude.com/ja/use-cases/thread-to-decision
+turn-emails-into-an-event-tracker,메일을 이벤트 트래커로,공통,workplace-agent,chat,reconciliation,,Gmail | 업무 커넥터(MCP),15,입문,https://academy.claude.com/ja/use-cases/turn-emails-into-an-event-tracker
+visualize-program-data,프로그램 데이터 시각화,공통,workplace-agent,chat,deck-and-report,data-analysis | document-drafting,,17,입문,https://academy.claude.com/ja/use-cases/visualize-program-data
+week-ahead-prep,다음 주 회의 미리 준비,공통,workplace-agent,cowork,briefing-routine,research-brief,캘린더,10,입문,https://academy.claude.com/ja/use-cases/week-ahead-prep
+write-an-impact-report,임팩트 리포트 작성,공통,workplace-agent,chat,deck-and-report,data-analysis,,16,입문,https://academy.claude.com/ja/use-cases/write-an-impact-report

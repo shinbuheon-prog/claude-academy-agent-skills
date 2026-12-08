@@ -1,0 +1,9 @@
+{
+  "name": "academy-agent-skills",
+  "version": "0.1.0",
+  "description": "Claude Academy 유스케이스 156건을 오케스트레이터·부서 에이전트 13개·코어 스킬 13개·품질 게이트 4개로 구조화한 레퍼런스 아키텍처",
+  "author": {
+    "name": "신부헌 (Classmethod Korea)"
+  },
+  "keywords": ["claude-academy", "agents", "skills", "reference-architecture"]
+}

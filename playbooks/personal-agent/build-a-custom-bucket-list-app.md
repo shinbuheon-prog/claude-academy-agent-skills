@@ -1,0 +1,57 @@
+---
+id: build-a-custom-bucket-list-app
+title: "나만의 버킷리스트 앱 만들기"
+owner_agent: personal-agent
+surface: chat
+primary_skill: interactive-artifact
+secondary_skills: []
+quality_gates: ["visualizer"]
+connectors: []
+tags: ["app-building", "artifacts", "goal-tracking", "personal-projects"]
+estimated_minutes: 15
+level: 입문
+source: https://academy.claude.com/ja/use-cases/build-a-custom-bucket-list-app
+---
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+
+# 나만의 버킷리스트 앱 만들기
+
+> 원하는 트래커·목표 관리 도구를 설명하면 동작하는 앱으로 만든다.
+
+| 항목 | 값 |
+|---|---|
+| 담당 에이전트 | [`personal-agent`](../../agents/personal-agent.md) |
+| 실행 환경 | Claude 채팅 |
+| 주 스킬 | [`interactive-artifact`](../../skills/interactive-artifact/SKILL.md) — 인터랙티브 아티팩트 |
+| 필요 연결 | 없음(대화·업로드 파일만) |
+| 예상 소요 | 15분 · 입문 |
+| 원문 | [Claude Academy](https://academy.claude.com/ja/use-cases/build-a-custom-bucket-list-app) |
+
+## 실행 흐름
+
+주 스킬 `interactive-artifact`의 표준 절차를 이 유스케이스에 맞춰 적용한다.
+
+1. 조작 변수와 보여줄 결과를 정한다
+2. 작은 동작 버전을 먼저 만든다
+3. 사용자 피드백으로 반복 개선한다
+4. 공유 가능한 아티팩트로 게시한다
+
+## 입력
+
+- 개념이나 데이터
+- 사용자가 조작할 변수
+- 사용 맥락(수업, 개인, 설득)
+
+## 산출물
+
+- 인터랙티브 아티팩트(HTML/앱)
+
+## 품질 게이트
+
+- [`visualizer`](../../agents/quality/visualizer.md) — 핵심 메시지를 고객이 한눈에 이해하는 도식·차트로 바꾼다.
+
+## 이 플레이북을 우리 조직에 맞출 때
+
+- [ ] 실제 커넥터 이름·권한 확인 (읽기 전용인지, 쓰기가 필요한지)
+- [ ] 조직 템플릿·용어 파일을 주 스킬의 `references/`에 추가
+- [ ] 성공 기준(시간 절감, 정확도)을 한 줄로 정의

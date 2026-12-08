@@ -1,0 +1,3750 @@
+[
+  {
+    "slug": "brand-guidelines-skill",
+    "title": "브랜드를 스킬로 만들기",
+    "summary": "조직 전체의 Claude 출력이 브랜드를 지키게 한다.",
+    "dept": "디자인",
+    "agent": "design-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "content-voice",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "brand-consistency",
+      "skills",
+      "design-systems",
+      "connectors"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/brand-guidelines-skill",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "clickable-prototype",
+    "title": "실제 컴포넌트로 만든 클릭 프로토타입",
+    "summary": "실제 라이브러리로 만든 클릭 가능한 HTML 프로토타입.",
+    "dept": "디자인",
+    "agent": "design-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [
+      "document-drafting"
+    ],
+    "connectors": [
+      "Figma"
+    ],
+    "tags": [
+      "prototyping",
+      "design-systems",
+      "figma",
+      "file-creation"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/clickable-prototype",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "design-heuristic-audit",
+    "title": "경쟁 티어다운과 휴리스틱 평가",
+    "summary": "근거와 함께 경쟁사 흐름을 휴리스틱 점수로 평가한다.",
+    "dept": "디자인",
+    "agent": "design-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-review",
+    "secondary_skills": [
+      "research-brief"
+    ],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "competitive-analysis",
+      "heuristic-evaluation",
+      "design-critique",
+      "connectors"
+    ],
+    "minutes": 12,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/design-heuristic-audit",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "design-police",
+    "title": "디자인 시스템 드리프트 리뷰",
+    "summary": "배포된 화면과 PR에서 디자인 시스템 이탈에 플래그를 단다.",
+    "dept": "디자인",
+    "agent": "design-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-review",
+    "secondary_skills": [],
+    "connectors": [
+      "Figma"
+    ],
+    "tags": [
+      "design-systems",
+      "design-qa",
+      "figma",
+      "code-review"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/design-police",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "design-spec-from-threads",
+    "title": "흩어진 스레드로 디자인 사양서",
+    "summary": "스레드·메모·스크린샷을 리뷰 가능한 사양서 하나로 모은다.",
+    "dept": "디자인",
+    "agent": "design-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "synthesis-themes",
+    "secondary_skills": [
+      "document-drafting"
+    ],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "design-spec",
+      "document-synthesis",
+      "connectors",
+      "cowork"
+    ],
+    "minutes": 12,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/design-spec-from-threads",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "pattern-consistency-audit",
+    "title": "패턴 일관성 감사",
+    "summary": "새 패턴을 만들기 전에 이미 해결한 기존 화면을 모두 확인한다.",
+    "dept": "디자인",
+    "agent": "design-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-review",
+    "secondary_skills": [],
+    "connectors": [
+      "Figma",
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "design-systems",
+      "audit",
+      "figma",
+      "connectors"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/pattern-consistency-audit",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "uxr-synthesis",
+    "title": "사용자 인터뷰를 조사 결과로 통합",
+    "summary": "원본 녹취로 주제별 결과와 인용을 만든다.",
+    "dept": "디자인",
+    "agent": "design-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "synthesis-themes",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "user-research",
+      "research-synthesis",
+      "interviews"
+    ],
+    "minutes": 12,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/uxr-synthesis",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "adapt-a-standard-textbook-page-to-every-reading-level",
+    "title": "교과서 한 페이지를 읽기 수준별로 변환",
+    "summary": "교과서 펼침면 하나를 슬라이드 덱과 3단계 수준별 읽기 자료로 만든다.",
+    "dept": "교육",
+    "agent": "education-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "content-voice",
+    "secondary_skills": [
+      "document-drafting"
+    ],
+    "connectors": [],
+    "tags": [
+      "file-creation",
+      "differentiated-instruction",
+      "lesson-planning"
+    ],
+    "minutes": 16,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/adapt-a-standard-textbook-page-to-every-reading-level",
+    "academy_updated": null
+  },
+  {
+    "slug": "apply-a-formula-as-you-learn-it-in-chat-with-claude",
+    "title": "배우면서 공식 적용하기",
+    "summary": "대화 속 빈 산점도에 점을 놓고 움직이며 적합선 변화를 체감한다.",
+    "dept": "교육",
+    "agent": "education-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "data-analysis",
+    "secondary_skills": [
+      "interactive-artifact"
+    ],
+    "connectors": [],
+    "tags": [
+      "interactive-learning",
+      "statistics",
+      "data-visualization",
+      "studying"
+    ],
+    "minutes": 14,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/apply-a-formula-as-you-learn-it-in-chat-with-claude",
+    "academy_updated": null
+  },
+  {
+    "slug": "bring-your-whiteboard-lesson-to-life",
+    "title": "화이트보드 수업 살리기",
+    "summary": "Claude와 함께 스케치하며 개념을 가르칠 방법을 구상한다.",
+    "dept": "교육",
+    "agent": "education-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "lesson-planning",
+      "visualization",
+      "interactive-artifacts"
+    ],
+    "minutes": 14,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/bring-your-whiteboard-lesson-to-life",
+    "academy_updated": null
+  },
+  {
+    "slug": "chart-your-data-before-you-commit",
+    "title": "결론 전에 데이터 차트로 보기",
+    "summary": "CSV를 올리면 상관 그리드를 그리고 다시 볼 패턴에 플래그를 단다.",
+    "dept": "교육",
+    "agent": "education-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "data-analysis",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "data-visualization",
+      "csv-analysis",
+      "exploratory-analysis"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/chart-your-data-before-you-commit",
+    "academy_updated": null
+  },
+  {
+    "slug": "create-custom-course-materials",
+    "title": "맞춤 강의 자료 만들기",
+    "summary": "손글씨 수식과 노트를 서식이 갖춰진 LaTeX 문서로 바꾼다.",
+    "dept": "교육",
+    "agent": "education-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "latex",
+      "file-creation",
+      "course-materials"
+    ],
+    "minutes": 11,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/create-custom-course-materials",
+    "academy_updated": null
+  },
+  {
+    "slug": "plan-your-career-path",
+    "title": "커리어 경로 계획",
+    "summary": "희망 직무를 스킬 갭·일정·연락할 사람·다음 단계로 풀어낸다.",
+    "dept": "교육",
+    "agent": "education-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [],
+    "minutes": 17,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/plan-your-career-path",
+    "academy_updated": null
+  },
+  {
+    "slug": "plan-your-syllabus-see-which-weeks-are-locked",
+    "title": "강의계획서 짜기",
+    "summary": "선수 조건으로 고정된 주와 자유롭게 옮길 수 있는 주를 보여 준다.",
+    "dept": "교육",
+    "agent": "education-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "syllabus-planning",
+      "curriculum-design",
+      "higher-education"
+    ],
+    "minutes": 11,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/plan-your-syllabus-see-which-weeks-are-locked",
+    "academy_updated": null
+  },
+  {
+    "slug": "practice-case-interviews-with-feedback",
+    "title": "피드백 있는 케이스 면접 연습",
+    "summary": "프레임워크와 피드백으로 컨설팅 케이스를 연습한다.",
+    "dept": "교육",
+    "agent": "education-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "interview-prep",
+      "consulting",
+      "case-study",
+      "study-skills"
+    ],
+    "minutes": 14,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/practice-case-interviews-with-feedback",
+    "academy_updated": null
+  },
+  {
+    "slug": "turn-research-into-presentations",
+    "title": "리서치를 발표로",
+    "summary": "조사 결과를 슬라이드 개요와 발표자 노트로 바꾼다.",
+    "dept": "교육",
+    "agent": "education-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "deck-and-report",
+    "secondary_skills": [
+      "synthesis-themes"
+    ],
+    "connectors": [
+      "Canva"
+    ],
+    "tags": [
+      "presentations",
+      "research-synthesis",
+      "canva",
+      "student-projects"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/turn-research-into-presentations",
+    "academy_updated": null
+  },
+  {
+    "slug": "visualize-the-mechanism-behind-an-explanation-mid-chat",
+    "title": "대화 중 원리 시각화",
+    "summary": "질문에 맞춘 인터랙티브 비주얼을 즉석에서 만들어 움직이는 원리를 보여 준다.",
+    "dept": "교육",
+    "agent": "education-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "visualization",
+      "interactive-learning",
+      "stem"
+    ],
+    "minutes": 14,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/visualize-the-mechanism-behind-an-explanation-mid-chat",
+    "academy_updated": null
+  },
+  {
+    "slug": "ask-the-company",
+    "title": "'사내에 묻기' 에이전트 구축",
+    "summary": "위키·코드·데이터 웨어하우스에 대해 쉬운 말로 답한다.",
+    "dept": "엔지니어링",
+    "agent": "engineering-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "triage-respond",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [],
+    "minutes": 11,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/ask-the-company",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "cloud-cost-anomalies",
+    "title": "클라우드 비용 이상 탐지",
+    "summary": "어디서 비용이 급증했고, 왜이며, 누가 고칠지.",
+    "dept": "엔지니어링",
+    "agent": "engineering-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "data-analysis",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "finops",
+      "cloud-costs",
+      "anomaly-detection",
+      "cowork"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/cloud-cost-anomalies",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "design-doc",
+    "title": "설계 문서·RFC 작성",
+    "summary": "선행 사례와 트레이드오프가 채워진 구조화된 제안서.",
+    "dept": "엔지니어링",
+    "agent": "engineering-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "rfc",
+      "design-docs",
+      "technical-writing",
+      "cowork-plugins"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/design-doc",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "eng-performance-reviews",
+    "title": "팀원 성과 리뷰 작성",
+    "summary": "근거 링크가 달린 팀원별 리뷰 초안.",
+    "dept": "엔지니어링",
+    "agent": "engineering-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "performance-reviews",
+      "people-management",
+      "connectors"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/eng-performance-reviews",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "fix-a-reported-bug-with-a-draft-pr",
+    "title": "제보된 버그를 드래프트 PR로 수정",
+    "summary": "Claude Tag가 버그를 재현·수정하고 리뷰용 드래프트 PR을 연다.",
+    "dept": "엔지니어링",
+    "agent": "engineering-agent",
+    "surface": "tag",
+    "product": "Claude Tag",
+    "products": "Claude Tag",
+    "primary_skill": "triage-respond",
+    "secondary_skills": [],
+    "connectors": [
+      "GitHub"
+    ],
+    "tags": [
+      "claude-tag",
+      "bug-fixing",
+      "pull-requests"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/fix-a-reported-bug-with-a-draft-pr",
+    "academy_updated": null
+  },
+  {
+    "slug": "incident-postmortem",
+    "title": "장애 포스트모템 작성",
+    "summary": "장애 채널에서 타임라인·근본 원인·액션 아이템을 뽑는다.",
+    "dept": "엔지니어링",
+    "agent": "engineering-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [
+      "Slack"
+    ],
+    "tags": [
+      "incident-response",
+      "postmortem",
+      "slack",
+      "on-call"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/incident-postmortem",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "oncall-handoff-brief",
+    "title": "온콜 인수인계 브리프",
+    "summary": "내 근무 중 일어난 일을 로그오프 전에 정리한다.",
+    "dept": "엔지니어링",
+    "agent": "engineering-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "on-call",
+      "incident-management",
+      "handoff",
+      "cowork"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/oncall-handoff-brief",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "sprint-retro-handoff",
+    "title": "스프린트 회고와 온콜 인계",
+    "summary": "끝난 것, 늦어진 것, 다음 온콜이 알아야 할 것.",
+    "dept": "엔지니어링",
+    "agent": "engineering-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "sprint-retro",
+      "on-call-handoff",
+      "connectors",
+      "agile"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/sprint-retro-handoff",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "triage-on-call-alerts-and-diagnose-incidents",
+    "title": "온콜 알림 분류와 장애 진단",
+    "summary": "Claude Tag가 알림을 조사해 원인과 수정안을 올리고 롤백은 승인을 기다린다.",
+    "dept": "엔지니어링",
+    "agent": "engineering-agent",
+    "surface": "tag",
+    "product": "Claude Tag",
+    "products": "Claude Tag",
+    "primary_skill": "triage-respond",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "claude-tag",
+      "engineering",
+      "on-call",
+      "incidents"
+    ],
+    "minutes": 10,
+    "level": "중급",
+    "academy_url": "https://academy.claude.com/ja/use-cases/triage-on-call-alerts-and-diagnose-incidents",
+    "academy_updated": null
+  },
+  {
+    "slug": "build-analysis-from-browser-charts-and-folder-data",
+    "title": "브라우저 차트와 폴더 데이터로 분석",
+    "summary": "이사회 자료의 분기 매출과 FRED 거시지표를 비교 차트로 만든다.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "data-analysis",
+    "secondary_skills": [],
+    "connectors": [
+      "Claude in Chrome"
+    ],
+    "tags": [
+      "cowork",
+      "claude-in-chrome",
+      "data-analysis",
+      "board-reporting"
+    ],
+    "minutes": 14,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/build-analysis-from-browser-charts-and-folder-data",
+    "academy_updated": null
+  },
+  {
+    "slug": "build-financial-models",
+    "title": "재무 모델 구축",
+    "summary": "시나리오와 리스크 평가를 갖춘 투자 분석 모델을 만든다.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "financial-modeling",
+    "secondary_skills": [],
+    "connectors": [
+      "Excel"
+    ],
+    "tags": [
+      "financial-modeling",
+      "investment-analysis",
+      "excel",
+      "scenario-planning"
+    ],
+    "minutes": 18,
+    "level": "중급",
+    "academy_url": "https://academy.claude.com/ja/use-cases/build-financial-models",
+    "academy_updated": null
+  },
+  {
+    "slug": "contract-to-ledger",
+    "title": "계약서에서 원장으로 추출",
+    "summary": "계약서에서 ASC 606 항목을 뽑고 GL 반영 전 예외에 플래그를 단다.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "reconciliation",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "revenue-recognition",
+      "contract-extraction",
+      "accounting-close",
+      "connectors"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/contract-to-ledger",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "draft-a-credit-memo-from-spreads-and-statements-with-claude-for-excel",
+    "title": "Excel로 크레딧 메모 작성",
+    "summary": "S&P 데이터와 심사 워크북을 Excel에서 갱신하고 Word로 크레딧 메모를 쓴다.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork · Excel",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "underwriting",
+      "credit-analysis",
+      "connectors"
+    ],
+    "minutes": 16,
+    "level": "중급",
+    "academy_url": "https://academy.claude.com/ja/use-cases/draft-a-credit-memo-from-spreads-and-statements-with-claude-for-excel",
+    "academy_updated": null
+  },
+  {
+    "slug": "draft-investment-memos",
+    "title": "투자 메모 작성",
+    "summary": "플랫폼 데이터로 회사 양식에 맞춘 투자 메모를 만든다.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [
+      "research-brief"
+    ],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "investment-research",
+      "connectors",
+      "document-creation"
+    ],
+    "minutes": 16,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/draft-investment-memos",
+    "academy_updated": null
+  },
+  {
+    "slug": "evaluate-a-company-from-the-science-to-the-balance-sheet",
+    "title": "과학부터 재무제표까지 기업 평가",
+    "summary": "SEC 공시·임상 데이터·특허를 함께 읽고 둘이 어긋나는 지점을 찾는다.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "research-brief",
+    "secondary_skills": [
+      "document-review"
+    ],
+    "connectors": [],
+    "tags": [
+      "due-diligence",
+      "investment-research",
+      "document-analysis",
+      "sec-filings"
+    ],
+    "minutes": 17,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/evaluate-a-company-from-the-science-to-the-balance-sheet",
+    "academy_updated": null
+  },
+  {
+    "slug": "explain-a-variance",
+    "title": "차이 설명하기",
+    "summary": "실적에서 작성한 차이 분석 내러티브.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "data-analysis",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "variance-analysis",
+      "financial-close",
+      "connectors"
+    ],
+    "minutes": 12,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/explain-a-variance",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "forecast-scenarios",
+    "title": "예측과 시나리오 모델링",
+    "summary": "전제 메모가 붙은 3가지 시나리오.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "financial-modeling",
+    "secondary_skills": [],
+    "connectors": [
+      "스프레드시트"
+    ],
+    "tags": [
+      "forecasting",
+      "scenario-planning",
+      "fp-and-a",
+      "spreadsheets"
+    ],
+    "minutes": 11,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/forecast-scenarios",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "headcount-reconciliation",
+    "title": "인원수 대사",
+    "summary": "HRIS·예산·GL 사이의 재직 인원을 맞춘다.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "reconciliation",
+    "secondary_skills": [],
+    "connectors": [
+      "HRIS"
+    ],
+    "tags": [
+      "headcount",
+      "month-end-close",
+      "hris",
+      "reconciliation"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/headcount-reconciliation",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "organize-your-business-finances",
+    "title": "사업 재무 정리",
+    "summary": "추세와 핵심 정보를 보여 주는 재무 스프레드시트를 만든다.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "reconciliation",
+    "secondary_skills": [],
+    "connectors": [
+      "스프레드시트"
+    ],
+    "tags": [
+      "spreadsheets",
+      "invoicing",
+      "freelance",
+      "dashboards"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/organize-your-business-finances",
+    "academy_updated": null
+  },
+  {
+    "slug": "recon-journal-entries",
+    "title": "분개 대사와 작성",
+    "summary": "그룹 간 차이를 분류하고 근거 메모와 함께 분개를 만든다.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "reconciliation",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "month-end-close",
+      "journal-entries",
+      "reconciliation",
+      "intercompany"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/recon-journal-entries",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "reconcile-transactions-across-your-accounts",
+    "title": "계좌 간 거래 대사",
+    "summary": "은행 내역과 원장을 맞춰 불일치를 찾고 주석 달린 대사 보고서를 낸다.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "reconciliation",
+    "secondary_skills": [],
+    "connectors": [
+      "로컬 폴더"
+    ],
+    "tags": [
+      "reconciliation",
+      "bookkeeping",
+      "local-files"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/reconcile-transactions-across-your-accounts",
+    "academy_updated": null
+  },
+  {
+    "slug": "see-budget-futures-side-by-side",
+    "title": "예산 미래를 나란히 보기",
+    "summary": "3개 시나리오를 달러/퍼센트 토글로 비교하고 부담이 어디에 오는지 본다.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "financial-modeling",
+    "secondary_skills": [
+      "interactive-artifact"
+    ],
+    "connectors": [],
+    "tags": [
+      "budgeting",
+      "scenario-planning",
+      "interactive-visuals"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/see-budget-futures-side-by-side",
+    "academy_updated": null
+  },
+  {
+    "slug": "sox-controls-doc",
+    "title": "SOX·내부통제 문서화",
+    "summary": "프로세스 내러티브·RCM·플로차트를 1시간 안에.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "sox-compliance",
+      "internal-controls",
+      "audit-documentation"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/sox-controls-doc",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "understand-and-extend-an-inherited-spreadsheet",
+    "title": "물려받은 스프레드시트 이해와 확장",
+    "summary": "기존 수식 논리를 유지하며 새 데이터를 추가한다.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "financial-modeling",
+    "secondary_skills": [
+      "document-drafting"
+    ],
+    "connectors": [
+      "스프레드시트"
+    ],
+    "tags": [
+      "spreadsheets",
+      "financial-modeling",
+      "file-creation",
+      "documentation"
+    ],
+    "minutes": 14,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/understand-and-extend-an-inherited-spreadsheet",
+    "academy_updated": null
+  },
+  {
+    "slug": "update-your-financial-model-after-earnings",
+    "title": "실적 발표 후 재무 모델 업데이트",
+    "summary": "S&P 자료로 모델을 대조해 Excel에서 수정하고 PowerPoint로 페이지를 만든다.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork · Excel · PowerPoint",
+    "primary_skill": "financial-modeling",
+    "secondary_skills": [],
+    "connectors": [
+      "S&P Global"
+    ],
+    "tags": [
+      "earnings-analysis",
+      "financial-modeling",
+      "s-p-global",
+      "cross-product-handoff"
+    ],
+    "minutes": 15,
+    "level": "중급",
+    "academy_url": "https://academy.claude.com/ja/use-cases/update-your-financial-model-after-earnings",
+    "academy_updated": null
+  },
+  {
+    "slug": "validate-reserves-and-draft-filing-narrative-with-claude-for-excel",
+    "title": "Excel로 준비금 검증과 신고 내러티브",
+    "summary": "준비금 워크북과 맞춤 MCP 공시를 대조해 Excel에서 정리하고 Word로 신고 메모를 쓴다.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork · Excel",
+    "primary_skill": "financial-modeling",
+    "secondary_skills": [],
+    "connectors": [
+      "Excel"
+    ],
+    "tags": [
+      "insurance",
+      "actuarial",
+      "regulatory-filing",
+      "excel"
+    ],
+    "minutes": 16,
+    "level": "중급",
+    "academy_url": "https://academy.claude.com/ja/use-cases/validate-reserves-and-draft-filing-narrative-with-claude-for-excel",
+    "academy_updated": null
+  },
+  {
+    "slug": "variance-exec-slides",
+    "title": "차이 분석을 경영진 슬라이드로",
+    "summary": "차이 분석 워크북으로 이사회용 슬라이드 3장을 만든다.",
+    "dept": "재무",
+    "agent": "finance-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "deck-and-report",
+    "secondary_skills": [
+      "data-analysis"
+    ],
+    "connectors": [],
+    "tags": [
+      "variance-analysis",
+      "board-reporting",
+      "slide-creation",
+      "fp-and-a"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/variance-exec-slides",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "contract-playbook-review",
+    "title": "계약서 레드라인",
+    "summary": "조항별 G/Y/R 평가와 바로 보낼 수 있는 레드라인.",
+    "dept": "법무",
+    "agent": "legal-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-review",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "contract-review",
+      "redlining",
+      "connectors",
+      "playbook"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/contract-playbook-review",
+    "academy_updated": "2026-05-20"
+  },
+  {
+    "slug": "contract-redlining-and-negotiation",
+    "title": "계약서 수정안과 협상",
+    "summary": "업무에 영향을 주는 조항을 찾아 수정안과 협상 포인트를 제안한다.",
+    "dept": "법무",
+    "agent": "legal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "document-review",
+    "secondary_skills": [
+      "document-drafting"
+    ],
+    "connectors": [],
+    "tags": [
+      "contract-review",
+      "redlining",
+      "negotiation",
+      "file-creation"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/contract-redlining-and-negotiation",
+    "academy_updated": null
+  },
+  {
+    "slug": "data-room-diligence",
+    "title": "M&A 실사",
+    "summary": "핵심 이슈를 찾아 모든 줄이 원문에 인용된 실사 요약을 만든다.",
+    "dept": "법무",
+    "agent": "legal-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-review",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "m-and-a",
+      "due-diligence",
+      "data-room",
+      "citations"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/data-room-diligence",
+    "academy_updated": "2026-05-20"
+  },
+  {
+    "slug": "legal-research-memo",
+    "title": "법률 리서치",
+    "summary": "링크 나열이 아닌 인용이 붙은 구조화된 메모.",
+    "dept": "법무",
+    "agent": "legal-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "research-brief",
+    "secondary_skills": [
+      "document-drafting"
+    ],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "legal-research",
+      "memo-drafting",
+      "connectors"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/legal-research-memo",
+    "academy_updated": "2026-05-20"
+  },
+  {
+    "slug": "nda-review",
+    "title": "대량 NDA 분류",
+    "summary": "표준 NDA는 서명으로, 예외만 법률 고문에게 보낸다.",
+    "dept": "법무",
+    "agent": "legal-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-review",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "nda",
+      "contract-triage",
+      "connectors"
+    ],
+    "minutes": 11,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/nda-review",
+    "academy_updated": "2026-05-20"
+  },
+  {
+    "slug": "organize-your-legal-workflows-using-projects",
+    "title": "프로젝트로 법무 워크플로 정리",
+    "summary": "플레이북을 한 번 올려 두면 수백 건의 리뷰에서 자동 참조한다.",
+    "dept": "법무",
+    "agent": "legal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "document-review",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "projects",
+      "contract-review",
+      "nda",
+      "knowledge-management"
+    ],
+    "minutes": 16,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/organize-your-legal-workflows-using-projects",
+    "academy_updated": null
+  },
+  {
+    "slug": "outside-counsel-review",
+    "title": "외부 변호사 관리",
+    "summary": "파트너 통화 전에 이상 청구 항목과 예산 차이를 보여 준다.",
+    "dept": "법무",
+    "agent": "legal-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-review",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "legal-ops",
+      "outside-counsel",
+      "billing-review",
+      "spend-management"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/outside-counsel-review",
+    "academy_updated": "2026-05-20"
+  },
+  {
+    "slug": "prep-scattered-documents-for-a-compliance-audit",
+    "title": "컴플라이언스 감사용 문서 정리",
+    "summary": "흩어진 정책·계약·기록을 규제 심사용으로 정리하고 이름을 붙인다.",
+    "dept": "법무",
+    "agent": "legal-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-review",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "compliance",
+      "audit-prep",
+      "document-organization",
+      "file-management"
+    ],
+    "minutes": 14,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/prep-scattered-documents-for-a-compliance-audit",
+    "academy_updated": null
+  },
+  {
+    "slug": "regulatory-analysis",
+    "title": "규제와 컴플라이언스",
+    "summary": "무엇이 바뀌었고, 무엇이 우리에게 적용되며, 언제까지 무엇을 할지.",
+    "dept": "법무",
+    "agent": "legal-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-review",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "compliance",
+      "regulatory-change",
+      "connectors"
+    ],
+    "minutes": 11,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/regulatory-analysis",
+    "academy_updated": "2026-05-20"
+  },
+  {
+    "slug": "track-discovery-timelines-and-analyze-patterns",
+    "title": "디스커버리 타임라인 추적과 패턴 분석",
+    "summary": "대규모 증거개시 자료의 시간순 기록과 문서 패턴을 만든다.",
+    "dept": "법무",
+    "agent": "legal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "synthesis-themes",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "discovery",
+      "litigation",
+      "document-review",
+      "timeline-analysis"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/track-discovery-timelines-and-analyze-patterns",
+    "academy_updated": null
+  },
+  {
+    "slug": "ad-performance-recap",
+    "title": "광고 성과 요약",
+    "summary": "성과 요약과 개선 제안, Slack으로 공유하는 발표 자료.",
+    "dept": "마케팅",
+    "agent": "marketing-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "deck-and-report",
+    "secondary_skills": [],
+    "connectors": [
+      "Slack"
+    ],
+    "tags": [
+      "advertising",
+      "performance-reporting",
+      "presentations",
+      "slack"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/ad-performance-recap",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "adapt-content-across-platforms",
+    "title": "콘텐츠를 플랫폼별로 변환",
+    "summary": "하나의 콘텐츠를 플랫폼·청중에 맞춘 여러 형식으로 바꾼다.",
+    "dept": "마케팅",
+    "agent": "marketing-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "content-voice",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "content-repurposing",
+      "social-media",
+      "brand-voice"
+    ],
+    "minutes": 14,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/adapt-content-across-platforms",
+    "academy_updated": null
+  },
+  {
+    "slug": "analyze-campaign-performance",
+    "title": "캠페인 성과 분석",
+    "summary": "채널별 성과를 분석해 다음 분기 예산 재배분안을 받는다.",
+    "dept": "마케팅",
+    "agent": "marketing-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "data-analysis",
+    "secondary_skills": [
+      "document-drafting"
+    ],
+    "connectors": [],
+    "tags": [
+      "campaign-analytics",
+      "budget-planning",
+      "file-creation"
+    ],
+    "minutes": 12,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/analyze-campaign-performance",
+    "academy_updated": null
+  },
+  {
+    "slug": "analyze-fundraising-performance",
+    "title": "모금 성과 분석",
+    "summary": "이메일·이벤트·우편·소셜 채널 성과를 비교해 자원 배분을 최적화한다.",
+    "dept": "마케팅",
+    "agent": "marketing-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "data-analysis",
+    "secondary_skills": [],
+    "connectors": [
+      "Excel"
+    ],
+    "tags": [
+      "fundraising",
+      "roi-analysis",
+      "excel",
+      "channel-performance"
+    ],
+    "minutes": 17,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/analyze-fundraising-performance",
+    "academy_updated": null
+  },
+  {
+    "slug": "audit-a-folder-of-visual-assets-against-your-guidelines",
+    "title": "가이드라인 기준 비주얼 자산 감사",
+    "summary": "이미지 폴더에서 브랜드 위반(색상·구 로고·법적 표기 누락)을 신뢰도와 함께 찾는다.",
+    "dept": "마케팅",
+    "agent": "marketing-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-review",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "brand-compliance",
+      "image-audit",
+      "vision"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/audit-a-folder-of-visual-assets-against-your-guidelines",
+    "academy_updated": null
+  },
+  {
+    "slug": "build-customer-personas",
+    "title": "고객 페르소나 구축",
+    "summary": "조사 데이터로 인구통계·목표·페인포인트를 갖춘 페르소나를 만든다.",
+    "dept": "마케팅",
+    "agent": "marketing-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "research-brief",
+    "secondary_skills": [],
+    "connectors": [
+      "CRM(Salesforce/HubSpot)"
+    ],
+    "tags": [
+      "personas",
+      "customer-research",
+      "crm"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/build-customer-personas",
+    "academy_updated": null
+  },
+  {
+    "slug": "campaign-brief",
+    "title": "캠페인 브리프 작성",
+    "summary": "러프한 메모로 정리된 캠페인 브리프를 만든다.",
+    "dept": "마케팅",
+    "agent": "marketing-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "campaign-planning",
+      "file-creation"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/campaign-brief",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "competitor-comparison",
+    "title": "경쟁 비교 문서 작성",
+    "summary": "경쟁사 자료를 우리 포지셔닝과 비교해 세일즈 덱과 Excel 매트릭스로 출력한다.",
+    "dept": "마케팅",
+    "agent": "marketing-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [
+      "deck-and-report",
+      "research-brief"
+    ],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "competitive-analysis",
+      "sales-enablement",
+      "connectors",
+      "file-creation"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/competitor-comparison",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "create-brand-assets",
+    "title": "브랜드 자산 만들기",
+    "summary": "가이드라인에 맞는 명함·전단·마케팅 자료를 만든다.",
+    "dept": "마케팅",
+    "agent": "marketing-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "content-voice",
+    "secondary_skills": [
+      "document-drafting"
+    ],
+    "connectors": [],
+    "tags": [
+      "brand-assets",
+      "file-creation",
+      "print-design"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/create-brand-assets",
+    "academy_updated": null
+  },
+  {
+    "slug": "on-brand-content",
+    "title": "브랜드에 맞는 콘텐츠 작성",
+    "summary": "블로그·랜딩·메일·광고 카피를 우리 목소리로.",
+    "dept": "마케팅",
+    "agent": "marketing-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "content-voice",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "content-creation",
+      "brand-voice",
+      "copywriting"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/on-brand-content",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "package-your-brand-guidelines-in-a-skill",
+    "title": "브랜드 가이드라인을 스킬로 패키징",
+    "summary": "발표·시트·문서가 자동으로 브랜드 스타일에 맞게 나온다.",
+    "dept": "마케팅",
+    "agent": "marketing-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "content-voice",
+    "secondary_skills": [
+      "document-drafting"
+    ],
+    "connectors": [],
+    "tags": [
+      "skills",
+      "brand-guidelines",
+      "file-creation"
+    ],
+    "minutes": 18,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/package-your-brand-guidelines-in-a-skill",
+    "academy_updated": null
+  },
+  {
+    "slug": "repurpose-content",
+    "title": "채널 간 콘텐츠 재활용",
+    "summary": "웨비나 하나로 블로그·LinkedIn 스레드·짧은 소셜 글을 만든다.",
+    "dept": "마케팅",
+    "agent": "marketing-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "content-voice",
+    "secondary_skills": [
+      "document-drafting"
+    ],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "content-repurposing",
+      "file-creation",
+      "connectors"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/repurpose-content",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "answer-requests-in-the-it-help-channel",
+    "title": "IT 헬프 채널 요청 응답",
+    "summary": "Claude Tag가 정책에 따라 답하고, 담당자 판단이 필요하면 티켓 1건을 만든다.",
+    "dept": "운영",
+    "agent": "operations-agent",
+    "surface": "tag",
+    "product": "Claude Tag",
+    "products": "Claude Tag",
+    "primary_skill": "triage-respond",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "claude-tag",
+      "operations",
+      "it-help",
+      "triage"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/answer-requests-in-the-it-help-channel",
+    "academy_updated": null
+  },
+  {
+    "slug": "create-a-volunteer-management-system",
+    "title": "자원봉사자 관리 체계 만들기",
+    "summary": "역할 설명·온보딩·커뮤니케이션 템플릿·추적 도구를 한 번에 만든다.",
+    "dept": "운영",
+    "agent": "operations-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "volunteer-management",
+      "onboarding",
+      "document-creation"
+    ],
+    "minutes": 16,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/create-a-volunteer-management-system",
+    "academy_updated": null
+  },
+  {
+    "slug": "meeting-notes-and-filed-tasks-from-a-call-transcript",
+    "title": "통화 녹취로 회의록과 할 일 만들기",
+    "summary": "Claude Tag가 녹취에서 결정·액션을 답글로 달고 티켓과 메모 페이지를 만든다.",
+    "dept": "운영",
+    "agent": "operations-agent",
+    "surface": "tag",
+    "product": "Claude Tag",
+    "products": "Claude Tag",
+    "primary_skill": "triage-respond",
+    "secondary_skills": [],
+    "connectors": [
+      "이슈 트래커"
+    ],
+    "tags": [
+      "claude-tag",
+      "operations",
+      "meeting-notes",
+      "tickets"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/meeting-notes-and-filed-tasks-from-a-call-transcript",
+    "academy_updated": null
+  },
+  {
+    "slug": "meeting-prep-and-a-weekly-recap-in-your-dm-with-claude",
+    "title": "DM으로 받는 회의 준비와 주간 정리",
+    "summary": "회의 전 준비 메모와 금요일 전달용 주간 정리를 Claude Tag가 올린다.",
+    "dept": "운영",
+    "agent": "operations-agent",
+    "surface": "tag",
+    "product": "Claude Tag",
+    "products": "Claude Tag",
+    "primary_skill": "briefing-routine",
+    "secondary_skills": [
+      "research-brief"
+    ],
+    "connectors": [],
+    "tags": [
+      "claude-tag",
+      "exec",
+      "direct-messages",
+      "routines",
+      "meeting-prep"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/meeting-prep-and-a-weekly-recap-in-your-dm-with-claude",
+    "academy_updated": null
+  },
+  {
+    "slug": "process-batches-of-vendors-with-cowork",
+    "title": "Cowork로 벤더 일괄 처리",
+    "summary": "벤더 파일을 읽어 트래커·계약서·접수 양식까지 한 세션에 처리한다.",
+    "dept": "운영",
+    "agent": "operations-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "browser-operations",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "vendor-onboarding",
+      "procurement",
+      "batch-processing",
+      "browser-automation"
+    ],
+    "minutes": 12,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/process-batches-of-vendors-with-cowork",
+    "academy_updated": null
+  },
+  {
+    "slug": "support-incident-postmortem",
+    "title": "고객지원 장애 포스트모템",
+    "summary": "잊기 전에 워룸 기록으로 만드는 고객용 포스트모템.",
+    "dept": "운영",
+    "agent": "operations-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "incident-response",
+      "postmortem",
+      "customer-support"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/support-incident-postmortem",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "vendor-negotiation",
+    "title": "벤더 협상 준비",
+    "summary": "계약서 쟁점, 협상 카드, 레드라인 요약.",
+    "dept": "운영",
+    "agent": "operations-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "research-brief",
+    "secondary_skills": [
+      "document-review"
+    ],
+    "connectors": [],
+    "tags": [
+      "procurement",
+      "vendor-management",
+      "contract-review",
+      "negotiation"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/vendor-negotiation",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "vendor-risk-review",
+    "title": "벤더 리스크 리뷰",
+    "summary": "필요한 완화책과 함께 벤더 Go/No-Go 판정.",
+    "dept": "운영",
+    "agent": "operations-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-review",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "vendor-management",
+      "risk-assessment",
+      "plugins"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/vendor-risk-review",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "watch-the-escalations-channel-and-page-only-for-p1",
+    "title": "에스컬레이션 자동 분류, P1만 호출",
+    "summary": "Claude Tag가 심각도를 정하고 라우팅·첫 답장 초안을 쓰며 P1만 담당자를 부른다.",
+    "dept": "운영",
+    "agent": "operations-agent",
+    "surface": "tag",
+    "product": "Claude Tag",
+    "products": "Claude Tag",
+    "primary_skill": "triage-respond",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "claude-tag",
+      "support",
+      "escalations",
+      "triage"
+    ],
+    "minutes": 10,
+    "level": "중급",
+    "academy_url": "https://academy.claude.com/ja/use-cases/watch-the-escalations-channel-and-page-only-for-p1",
+    "academy_updated": null
+  },
+  {
+    "slug": "weekly-status-posts-from-the-teams-channels-and-tracker",
+    "title": "채널과 트래커로 주간 현황 게시",
+    "summary": "Claude Tag가 매주 금요일 스레드와 트래커로 주간 현황을 올린다.",
+    "dept": "운영",
+    "agent": "operations-agent",
+    "surface": "tag",
+    "product": "Claude Tag",
+    "products": "Claude Tag",
+    "primary_skill": "briefing-routine",
+    "secondary_skills": [
+      "deck-and-report"
+    ],
+    "connectors": [],
+    "tags": [
+      "claude-tag",
+      "operations",
+      "routines",
+      "status-reports"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/weekly-status-posts-from-the-teams-channels-and-tracker",
+    "academy_updated": null
+  },
+  {
+    "slug": "workflow-improvement-planner",
+    "title": "워크플로 개선 플래너",
+    "summary": "업무 과제를 정의하고 AI 활용 해결책이 담긴 개선 계획으로 바꾼다.",
+    "dept": "운영",
+    "agent": "operations-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "process-improvement",
+      "planning-template",
+      "artifacts"
+    ],
+    "minutes": 16,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/workflow-improvement-planner",
+    "academy_updated": null
+  },
+  {
+    "slug": "create-new-hire-onboarding-guides",
+    "title": "신규 입사자 온보딩 가이드",
+    "summary": "회사 공통 정보와 개인별 일정·연락처를 한 문서로 묶은 환영 가이드.",
+    "dept": "인사",
+    "agent": "people-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "onboarding",
+      "new-hire",
+      "document-creation"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/create-new-hire-onboarding-guides",
+    "academy_updated": null
+  },
+  {
+    "slug": "engagement-survey-themes",
+    "title": "몰입도 조사에서 액션 플랜으로",
+    "summary": "핵심 주제, 뒷받침 인용, 30일 액션 플랜.",
+    "dept": "인사",
+    "agent": "people-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "synthesis-themes",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "engagement-survey",
+      "people-analytics",
+      "action-plan"
+    ],
+    "minutes": 11,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/engagement-survey-themes",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "interview-debrief",
+    "title": "면접 디브리프 통합",
+    "summary": "면접관들이 합의한 점, 갈린 점, 풀어야 할 점.",
+    "dept": "인사",
+    "agent": "people-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "synthesis-themes",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "recruiting",
+      "hiring",
+      "interview-feedback"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/interview-debrief",
+    "academy_updated": null
+  },
+  {
+    "slug": "offer-process",
+    "title": "오퍼 프로세스",
+    "summary": "후보자용 메일, 오퍼 항목, 화면 공유용 덱.",
+    "dept": "인사",
+    "agent": "people-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "recruiting",
+      "offer-letter",
+      "hiring"
+    ],
+    "minutes": 11,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/offer-process",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "open-new-role",
+    "title": "신규 포지션 오픈",
+    "summary": "킥오프 회의 없이 일관된 직무 사양서를 만든다.",
+    "dept": "인사",
+    "agent": "people-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "recruiting",
+      "hiring",
+      "role-spec",
+      "cowork-plugins"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/open-new-role",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "performance-review-admin",
+    "title": "성과 평가 관리자",
+    "summary": "평가 프레임워크를 모든 매니저가 쓰는 스킬로 배포한다.",
+    "dept": "인사",
+    "agent": "people-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "performance-reviews",
+      "skills",
+      "people-ops",
+      "connectors"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/performance-review-admin",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "build-a-custom-bucket-list-app",
+    "title": "나만의 버킷리스트 앱 만들기",
+    "summary": "원하는 트래커·목표 관리 도구를 설명하면 동작하는 앱으로 만든다.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "app-building",
+      "artifacts",
+      "goal-tracking",
+      "personal-projects"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/build-a-custom-bucket-list-app",
+    "academy_updated": null
+  },
+  {
+    "slug": "build-interactive-diagram-tools",
+    "title": "인터랙티브 도해 도구 구축",
+    "summary": "인체 시스템부터 분자 구조까지 상세 프롬프트를 참고용 앱으로 만든다.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [],
+    "minutes": 16,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/build-interactive-diagram-tools",
+    "academy_updated": null
+  },
+  {
+    "slug": "compare-products-across-sites",
+    "title": "여러 사이트 상품 비교",
+    "summary": "열린 상품 페이지의 사양을 정리해 Google Sheets 비교표를 만든다.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chrome",
+    "product": "Claude in Chrome",
+    "products": "Claude in Chrome",
+    "primary_skill": "browser-operations",
+    "secondary_skills": [],
+    "connectors": [
+      "스프레드시트",
+      "Claude in Chrome"
+    ],
+    "tags": [
+      "shopping",
+      "product-comparison",
+      "browser",
+      "spreadsheets"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/compare-products-across-sites",
+    "academy_updated": null
+  },
+  {
+    "slug": "create-a-custom-webpage",
+    "title": "나만의 웹페이지 만들기",
+    "summary": "코드 없이 포트폴리오 사이트를 만들고 공개하는 법을 배운다.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "portfolio",
+      "web-development",
+      "no-code",
+      "deployment"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/create-a-custom-webpage",
+    "academy_updated": null
+  },
+  {
+    "slug": "create-a-daily-travel-itinerary",
+    "title": "일자별 여행 일정 만들기",
+    "summary": "취향과 원하는 활동에 맞춘 여행 계획을 만든다.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "travel",
+      "itinerary",
+      "file-creation",
+      "personal-productivity"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/create-a-daily-travel-itinerary",
+    "academy_updated": null
+  },
+  {
+    "slug": "create-digital-recipe-cards",
+    "title": "디지털 레시피 카드 만들기",
+    "summary": "손글씨 가족 레시피를 저장·공유 가능한 디지털 형식으로 바꾼다.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "artifacts",
+      "image-analysis",
+      "personal-projects",
+      "file-upload"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/create-digital-recipe-cards",
+    "academy_updated": null
+  },
+  {
+    "slug": "create-health-and-exercise-notes",
+    "title": "건강·운동 메모 만들기",
+    "summary": "특정 운동을 조사해 정리된 메모를 메모 앱에 바로 저장한다.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "notes-app",
+      "connectors",
+      "health-fitness",
+      "personal-productivity"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/create-health-and-exercise-notes",
+    "academy_updated": null
+  },
+  {
+    "slug": "debate-practice-with-feedback",
+    "title": "피드백 있는 토론 연습",
+    "summary": "실시간 반론을 받으며 내 입장을 시험하는 인터랙티브 도구.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "debate-practice",
+      "artifacts",
+      "interactive-simulation"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/debate-practice-with-feedback",
+    "academy_updated": null
+  },
+  {
+    "slug": "design-a-local-foraging-guide",
+    "title": "지역 채집 가이드 설계",
+    "summary": "지도가 메뉴가 되는 아티팩트로 지역·카테고리별 자료를 본다.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [
+      "document-drafting"
+    ],
+    "connectors": [],
+    "tags": [
+      "artifacts",
+      "interactive-map",
+      "hobbies",
+      "file-creation"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/design-a-local-foraging-guide",
+    "academy_updated": null
+  },
+  {
+    "slug": "elevate-claudes-design-using-skills",
+    "title": "스킬로 Claude 디자인 품질 올리기",
+    "summary": "디자인 원칙을 출력에 자동 적용하는 스킬을 설계한다.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "content-voice",
+    "secondary_skills": [
+      "deck-and-report"
+    ],
+    "connectors": [],
+    "tags": [
+      "skills",
+      "visual-design",
+      "presentations"
+    ],
+    "minutes": 17,
+    "level": "중급",
+    "academy_url": "https://academy.claude.com/ja/use-cases/elevate-claudes-design-using-skills",
+    "academy_updated": null
+  },
+  {
+    "slug": "map-your-understanding-and-build-lessons-from-the-gaps",
+    "title": "이해도를 지도화하고 빈틈으로 수업 만들기",
+    "summary": "혼란의 근원인 오해를 찾아 그 중심으로 맞춤 학습을 만든다.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude · Excel",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "personalized-learning",
+      "interactive-lessons",
+      "concept-mapping",
+      "self-education"
+    ],
+    "minutes": 18,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/map-your-understanding-and-build-lessons-from-the-gaps",
+    "academy_updated": null
+  },
+  {
+    "slug": "organize-files-by-whats-in-them",
+    "title": "데스크톱 파일 정리",
+    "summary": "Cowork가 파일 내용을 읽고 알아서 폴더로 정리한다.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "browser-operations",
+    "secondary_skills": [],
+    "connectors": [
+      "로컬 폴더"
+    ],
+    "tags": [
+      "file-organization",
+      "local-files",
+      "productivity"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/organize-files-by-whats-in-them",
+    "academy_updated": null
+  },
+  {
+    "slug": "organize-files-in-google-drive",
+    "title": "Google Drive 파일 정리",
+    "summary": "폴더 구조를 만들고 파일을 옮기며 중복·오래된 파일에 플래그를 단다.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chrome",
+    "product": "Claude in Chrome",
+    "products": "Claude in Chrome",
+    "primary_skill": "browser-operations",
+    "secondary_skills": [],
+    "connectors": [
+      "Google Drive",
+      "Claude in Chrome"
+    ],
+    "tags": [
+      "google-drive",
+      "file-organization",
+      "browser-automation"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/organize-files-in-google-drive",
+    "academy_updated": null
+  },
+  {
+    "slug": "research-and-compare-travel-destinations",
+    "title": "여행지 조사와 비교",
+    "summary": "이미지·평점·인사이트를 담은 비교 시트로 여행 계획을 단순하게.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "research-brief",
+    "secondary_skills": [
+      "document-drafting"
+    ],
+    "connectors": [
+      "스프레드시트"
+    ],
+    "tags": [
+      "travel-planning",
+      "spreadsheets",
+      "web-search",
+      "file-creation"
+    ],
+    "minutes": 16,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/research-and-compare-travel-destinations",
+    "academy_updated": null
+  },
+  {
+    "slug": "stress-test-your-financial-plan-across-scenarios",
+    "title": "시나리오별 재무 계획 스트레스 테스트",
+    "summary": "리스크가 서로 어떻게 연쇄되는지 추적하고 조정 가능한 모델을 만든다.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "financial-modeling",
+    "secondary_skills": [],
+    "connectors": [
+      "스프레드시트"
+    ],
+    "tags": [
+      "financial-planning",
+      "retirement",
+      "scenario-analysis",
+      "spreadsheets"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/stress-test-your-financial-plan-across-scenarios",
+    "academy_updated": null
+  },
+  {
+    "slug": "thoughtful-gift-giving-with-claude",
+    "title": "Claude와 마음 담은 선물 고르기",
+    "summary": "메모 속 힌트를 찾고 근처에서 살 수 있는 상품까지 찾아 준다.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "research-brief",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "gift-giving",
+      "shopping",
+      "personal-life",
+      "holidays"
+    ],
+    "minutes": 16,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/thoughtful-gift-giving-with-claude",
+    "academy_updated": null
+  },
+  {
+    "slug": "turn-inspiration-to-design-plans",
+    "title": "영감을 디자인 계획으로",
+    "summary": "저장한 인테리어 영감을 예산 전략이 있는 리노베이션 계획으로 바꾼다.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [
+      "financial-modeling"
+    ],
+    "connectors": [],
+    "tags": [
+      "home-renovation",
+      "interior-design",
+      "image-analysis",
+      "budgeting"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/turn-inspiration-to-design-plans",
+    "academy_updated": null
+  },
+  {
+    "slug": "turn-text-threads-to-researched-notes",
+    "title": "메시지 스레드를 조사된 메모로",
+    "summary": "메시지에서 정보를 찾아 답을 조사하고 메모 앱에 정리한다.",
+    "dept": "개인",
+    "agent": "personal-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "research-brief",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "connectors",
+      "mcp",
+      "note-taking",
+      "personal-productivity"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/turn-text-threads-to-researched-notes",
+    "academy_updated": null
+  },
+  {
+    "slug": "analyze-patterns-in-user-feedback",
+    "title": "사용자 피드백 패턴 분석",
+    "summary": "피드백 전체에서 반복되는 주제와 문제를 찾아 잡음과 구분한다.",
+    "dept": "제품",
+    "agent": "product-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "synthesis-themes",
+    "secondary_skills": [
+      "document-drafting"
+    ],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "feedback-analysis",
+      "user-research",
+      "connectors",
+      "file-creation"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/analyze-patterns-in-user-feedback",
+    "academy_updated": null
+  },
+  {
+    "slug": "competitive-teardown",
+    "title": "경쟁 분석과 포지셔닝 갭",
+    "summary": "어디서 이기고, 어디가 약하며, 경쟁사가 무엇을 출시했는지.",
+    "dept": "제품",
+    "agent": "product-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "research-brief",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "competitive-analysis",
+      "positioning",
+      "market-research"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/competitive-teardown",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "feedback-synthesis",
+    "title": "피드백을 우선 주제로 통합",
+    "summary": "중요한 5개 주제를 수치와 인용으로.",
+    "dept": "제품",
+    "agent": "product-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "synthesis-themes",
+    "secondary_skills": [
+      "research-brief"
+    ],
+    "connectors": [],
+    "tags": [
+      "voice-of-customer",
+      "feedback-synthesis",
+      "research"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/feedback-synthesis",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "launch-readiness",
+    "title": "출시 준비 점검",
+    "summary": "블로커를 명시한 레드/옐로/그린 판정.",
+    "dept": "제품",
+    "agent": "product-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-review",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "launch-readiness",
+      "product-management",
+      "go-no-go",
+      "connectors"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/launch-readiness",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "metrics-narrative",
+    "title": "지표 심층 분석을 내러티브로",
+    "summary": "무엇이 변했고, 왜이며, 어느 릴리스가 원인이었는지.",
+    "dept": "제품",
+    "agent": "product-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "deck-and-report",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "product-analytics",
+      "metrics-review",
+      "stakeholder-update",
+      "cowork-plugins"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/metrics-narrative",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "prd-from-a-one-pager",
+    "title": "문제 정의서에서 PRD 작성",
+    "summary": "미해결 질문에 플래그를 단 구조화된 PRD.",
+    "dept": "제품",
+    "agent": "product-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "prd",
+      "spec-writing",
+      "plugins"
+    ],
+    "minutes": 6,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/prd-from-a-one-pager",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "pull-metrics-from-analytics-dashboards",
+    "title": "분석 대시보드에서 지표 가져오기",
+    "summary": "대시보드를 직접 조작해 필요한 숫자를 뽑아 요약한다.",
+    "dept": "제품",
+    "agent": "product-agent",
+    "surface": "chrome",
+    "product": "Claude in Chrome",
+    "products": "Claude in Chrome",
+    "primary_skill": "browser-operations",
+    "secondary_skills": [
+      "deck-and-report",
+      "data-analysis"
+    ],
+    "connectors": [
+      "Claude in Chrome"
+    ],
+    "tags": [
+      "analytics",
+      "browser-use",
+      "reporting"
+    ],
+    "minutes": 12,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/pull-metrics-from-analytics-dashboards",
+    "academy_updated": null
+  },
+  {
+    "slug": "answer-the-adhoc",
+    "title": "즉석 데이터 질문 답변",
+    "summary": "쿼리, 차트, 쉬운 말로 된 답.",
+    "dept": "데이터",
+    "agent": "research-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "data-analysis",
+    "secondary_skills": [],
+    "connectors": [
+      "데이터 웨어하우스(SQL)"
+    ],
+    "tags": [
+      "sql",
+      "analytics",
+      "ad-hoc-analysis",
+      "data-warehouse"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/answer-the-adhoc",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "chart-a-metric-from-your-data-warehouse",
+    "title": "데이터 웨어하우스 지표 차트화",
+    "summary": "스레드에서 질문하면 Claude Tag가 쿼리를 돌려 차트와 쿼리로 답한다.",
+    "dept": "리서치",
+    "agent": "research-agent",
+    "surface": "tag",
+    "product": "Claude Tag",
+    "products": "Claude Tag",
+    "primary_skill": "triage-respond",
+    "secondary_skills": [
+      "data-analysis"
+    ],
+    "connectors": [
+      "데이터 웨어하우스(SQL)"
+    ],
+    "tags": [
+      "claude-tag",
+      "data-warehouse",
+      "metrics"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/chart-a-metric-from-your-data-warehouse",
+    "academy_updated": null
+  },
+  {
+    "slug": "map-your-lit-review-mid-conversation",
+    "title": "대화 중 문헌 리뷰 지도 그리기",
+    "summary": "논문 묶음의 주장·대립선·사각지대를 즉석에서 지도로 그린다.",
+    "dept": "리서치",
+    "agent": "research-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "synthesis-themes",
+    "secondary_skills": [
+      "research-brief"
+    ],
+    "connectors": [],
+    "tags": [
+      "literature-review",
+      "academic-research",
+      "argument-mapping"
+    ],
+    "minutes": 14,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/map-your-lit-review-mid-conversation",
+    "academy_updated": null
+  },
+  {
+    "slug": "plan-your-literature-review",
+    "title": "문헌 리뷰 계획",
+    "summary": "관련 연구를 찾고 읽을 순서를 정하며 근거를 정리한다.",
+    "dept": "리서치",
+    "agent": "research-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "research-brief",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/plan-your-literature-review",
+    "academy_updated": null
+  },
+  {
+    "slug": "surface-themes-from-all-your-feedback-channels",
+    "title": "모든 피드백 채널에서 주제 찾기",
+    "summary": "통화 녹취·Slack·CRM·Linear를 묶어 플랫폼 간 패턴과 제품 아이디어를 뽑는다.",
+    "dept": "리서치",
+    "agent": "research-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "synthesis-themes",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "feedback-analysis",
+      "cowork",
+      "connectors",
+      "product-discovery"
+    ],
+    "minutes": 14,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/surface-themes-from-all-your-feedback-channels",
+    "academy_updated": null
+  },
+  {
+    "slug": "turn-transit-time-into-research-time",
+    "title": "이동 시간을 리서치 시간으로",
+    "summary": "모바일 음성으로 아이디어를 남기면 조사해 두었다가 데스크에서 완성한다.",
+    "dept": "리서치",
+    "agent": "research-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "research-brief",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "mobile",
+      "voice-input",
+      "cross-device",
+      "research"
+    ],
+    "minutes": 19,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/turn-transit-time-into-research-time",
+    "academy_updated": null
+  },
+  {
+    "slug": "verify-statistics-from-raw-data",
+    "title": "원데이터로 통계 검증",
+    "summary": "발표된 통계를 원데이터와 대조해 평가하는 법을 배운다.",
+    "dept": "리서치",
+    "agent": "research-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "data-analysis",
+    "secondary_skills": [
+      "research-brief"
+    ],
+    "connectors": [],
+    "tags": [
+      "literature-review",
+      "statistical-verification",
+      "data-analysis"
+    ],
+    "minutes": 16,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/verify-statistics-from-raw-data",
+    "academy_updated": null
+  },
+  {
+    "slug": "work-through-grant-options-in-chat-with-claude",
+    "title": "대화로 보조금 선택지 검토",
+    "summary": "모든 지원처를 확률·금액·마감·노력으로 한 그림에 놓고 함께 좁혀 간다.",
+    "dept": "리서치",
+    "agent": "research-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [
+      "data-analysis"
+    ],
+    "connectors": [],
+    "tags": [
+      "grant-funding",
+      "data-visualization",
+      "decision-making"
+    ],
+    "minutes": 14,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/work-through-grant-options-in-chat-with-claude",
+    "academy_updated": null
+  },
+  {
+    "slug": "account-research-brief",
+    "title": "아카운트 리서치",
+    "summary": "무엇이 바뀌었고 우리가 어디에 맞는지 정리한 1페이지 브리프.",
+    "dept": "영업",
+    "agent": "sales-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "research-brief",
+    "secondary_skills": [],
+    "connectors": [
+      "CRM(Salesforce/HubSpot)"
+    ],
+    "tags": [
+      "account-research",
+      "crm",
+      "prospecting"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/account-research-brief",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "account-tracking",
+    "title": "아카운트 추적",
+    "summary": "이번 주 액션 2가지와 함께 계정 건강도를 초록/노랑/빨강으로 보여 준다.",
+    "dept": "영업",
+    "agent": "sales-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "data-analysis",
+    "secondary_skills": [],
+    "connectors": [
+      "CRM(Salesforce/HubSpot)"
+    ],
+    "tags": [
+      "account-health",
+      "customer-success",
+      "crm"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/account-tracking",
+    "academy_updated": null
+  },
+  {
+    "slug": "build-a-battle-card-library",
+    "title": "배틀카드 라이브러리 구축",
+    "summary": "실주 사례와 경쟁 데이터를 토크트랙·반론 대응이 담긴 배틀카드로 만든다.",
+    "dept": "영업",
+    "agent": "sales-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "research-brief",
+    "secondary_skills": [
+      "deck-and-report"
+    ],
+    "connectors": [
+      "CRM(Salesforce/HubSpot)"
+    ],
+    "tags": [
+      "battlecards",
+      "competitive-intelligence",
+      "crm",
+      "sales-enablement"
+    ],
+    "minutes": 12,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/build-a-battle-card-library",
+    "academy_updated": null
+  },
+  {
+    "slug": "call-prep-sheet",
+    "title": "상담 준비",
+    "summary": "딜 진행 상황과 이번 통화에서 물어야 할 것.",
+    "dept": "영업",
+    "agent": "sales-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "research-brief",
+    "secondary_skills": [],
+    "connectors": [
+      "CRM(Salesforce/HubSpot)",
+      "업무 커넥터(MCP)",
+      "로컬 폴더"
+    ],
+    "tags": [
+      "crm",
+      "call-prep",
+      "connectors",
+      "working-folder"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/call-prep-sheet",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "create-a-sales-proposal-presentation",
+    "title": "영업 제안 발표 자료 만들기",
+    "summary": "레이아웃·데이터 시각화를 갖춘 고객 제안 덱을 만들고 피드백으로 다듬는다.",
+    "dept": "영업",
+    "agent": "sales-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "deck-and-report",
+    "secondary_skills": [
+      "document-drafting"
+    ],
+    "connectors": [
+      "Google Drive"
+    ],
+    "tags": [
+      "presentations",
+      "sales-proposals",
+      "file-creation",
+      "google-drive"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/create-a-sales-proposal-presentation",
+    "academy_updated": null
+  },
+  {
+    "slug": "create-sales-reports",
+    "title": "영업 리포트 만들기",
+    "summary": "CRM 지표로 추세를 분석해 시각화와 인사이트가 담긴 리포트를 만든다.",
+    "dept": "영업",
+    "agent": "sales-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "deck-and-report",
+    "secondary_skills": [
+      "data-analysis"
+    ],
+    "connectors": [
+      "CRM(Salesforce/HubSpot)",
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "crm",
+      "reporting",
+      "data-visualization",
+      "connectors"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/create-sales-reports",
+    "academy_updated": null
+  },
+  {
+    "slug": "log-sales-calls-to-your-crm",
+    "title": "영업 통화를 CRM에 기록",
+    "summary": "캘린더 참석자를 Salesforce 연락처와 맞춰 통화별 활동 로그를 만든다.",
+    "dept": "영업",
+    "agent": "sales-agent",
+    "surface": "chrome",
+    "product": "Claude in Chrome",
+    "products": "Claude in Chrome",
+    "primary_skill": "browser-operations",
+    "secondary_skills": [],
+    "connectors": [
+      "CRM(Salesforce/HubSpot)",
+      "Claude in Chrome"
+    ],
+    "tags": [
+      "crm",
+      "salesforce",
+      "browser-use",
+      "activity-logging"
+    ],
+    "minutes": 12,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/log-sales-calls-to-your-crm",
+    "academy_updated": null
+  },
+  {
+    "slug": "pipeline-review",
+    "title": "파이프라인 리뷰",
+    "summary": "위험한 딜에 이유와 함께 플래그를 단다.",
+    "dept": "영업",
+    "agent": "sales-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "data-analysis",
+    "secondary_skills": [
+      "financial-modeling"
+    ],
+    "connectors": [
+      "CRM(Salesforce/HubSpot)"
+    ],
+    "tags": [
+      "pipeline-review",
+      "crm",
+      "forecasting",
+      "cowork-plugins"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/pipeline-review",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "prepare-for-sales-deals",
+    "title": "영업 상담 준비",
+    "summary": "유사 사례를 포함한 CRM 데이터로 다가올 영업 대화를 준비한다.",
+    "dept": "영업",
+    "agent": "sales-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "research-brief",
+    "secondary_skills": [],
+    "connectors": [
+      "CRM(Salesforce/HubSpot)",
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "crm",
+      "deal-preparation",
+      "connectors"
+    ],
+    "minutes": 14,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/prepare-for-sales-deals",
+    "academy_updated": null
+  },
+  {
+    "slug": "pull-deal-and-account-state",
+    "title": "CRM 딜·계정 질문에 답하기",
+    "summary": "Claude Tag가 CRM 기록과 채널 대화를 근거로 스레드에서 답한다.",
+    "dept": "영업",
+    "agent": "sales-agent",
+    "surface": "tag",
+    "product": "Claude Tag",
+    "products": "Claude Tag",
+    "primary_skill": "triage-respond",
+    "secondary_skills": [],
+    "connectors": [
+      "CRM(Salesforce/HubSpot)"
+    ],
+    "tags": [
+      "claude-tag",
+      "sales",
+      "crm"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/pull-deal-and-account-state",
+    "academy_updated": null
+  },
+  {
+    "slug": "renewal-risk-audit",
+    "title": "갱신 리스크 감사",
+    "summary": "이번 분기 갱신 계정을 사용량·정서·미이행 약속으로 점수화한다.",
+    "dept": "영업",
+    "agent": "sales-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "document-review",
+    "secondary_skills": [],
+    "connectors": [
+      "CRM(Salesforce/HubSpot)"
+    ],
+    "tags": [
+      "crm",
+      "renewals",
+      "account-health"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/renewal-risk-audit",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "transcript-themes",
+    "title": "통화 기록 주제 추출",
+    "summary": "통화 전반의 주제를 건수와 인용으로 정리한다.",
+    "dept": "영업",
+    "agent": "sales-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "synthesis-themes",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "voice-of-customer",
+      "call-transcripts",
+      "theme-extraction"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/transcript-themes",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "build-a-daily-briefing-across-your-tools",
+    "title": "여러 도구를 묶은 일일 브리핑",
+    "summary": "Slack·Notion·대시보드를 모아 놓치기 쉬운 우선순위를 보여 준다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "briefing-routine",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "daily-briefing",
+      "connectors",
+      "cowork"
+    ],
+    "minutes": 14,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/build-a-daily-briefing-across-your-tools",
+    "academy_updated": null
+  },
+  {
+    "slug": "clean-up-promotional-emails",
+    "title": "프로모션 메일 정리",
+    "summary": "Claude in Chrome이 받은편지함의 홍보 메일을 찾아 일괄 정리 후보로 표시한다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chrome",
+    "product": "Claude in Chrome",
+    "products": "Claude in Chrome",
+    "primary_skill": "browser-operations",
+    "secondary_skills": [],
+    "connectors": [
+      "메일",
+      "Gmail",
+      "Claude in Chrome"
+    ],
+    "tags": [
+      "email",
+      "inbox-management",
+      "gmail",
+      "browser-automation"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/clean-up-promotional-emails",
+    "academy_updated": null
+  },
+  {
+    "slug": "compare-and-analyze-competing-options",
+    "title": "선택지 비교·분석",
+    "summary": "벤더 제안서를 올리면 가격·계약조건·기능 차이를 표준 비교표로 만든다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "research-brief",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "vendor-evaluation",
+      "procurement",
+      "document-analysis",
+      "spreadsheet-creation"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/compare-and-analyze-competing-options",
+    "academy_updated": null
+  },
+  {
+    "slug": "create-a-company-newsletter",
+    "title": "사내 뉴스레터 만들기",
+    "summary": "모든 채널의 회사 소식을 출판물 스타일 다이제스트로 모은다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)",
+      "Slack"
+    ],
+    "tags": [
+      "internal-communications",
+      "newsletter",
+      "connectors",
+      "slack"
+    ],
+    "minutes": 12,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/create-a-company-newsletter",
+    "academy_updated": null
+  },
+  {
+    "slug": "create-a-process-flowchart",
+    "title": "프로세스 플로차트 만들기",
+    "summary": "문서화된 절차를 따라가기 쉬운 순서도로 바꾼다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [
+      "data-analysis"
+    ],
+    "connectors": [],
+    "tags": [
+      "flowchart",
+      "data-visualization",
+      "process-documentation"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/create-a-process-flowchart",
+    "academy_updated": null
+  },
+  {
+    "slug": "create-interactive-pdf-forms",
+    "title": "입력 가능한 PDF 양식 만들기",
+    "summary": "정적 문서를 PDF 리더에서 바로 입력할 수 있는 양식으로 바꾼다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "pdf",
+      "file-creation",
+      "forms"
+    ],
+    "minutes": 14,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/create-interactive-pdf-forms",
+    "academy_updated": null
+  },
+  {
+    "slug": "develop-a-program-toolkit",
+    "title": "프로그램 툴킷 개발",
+    "summary": "로직 모델·평가 계획·자원 가이드를 갖춘 프로그램 설계 틀을 만든다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "program-design",
+      "logic-model",
+      "evaluation",
+      "file-creation"
+    ],
+    "minutes": 16,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/develop-a-program-toolkit",
+    "academy_updated": null
+  },
+  {
+    "slug": "explore-what-claude-can-do-for-you",
+    "title": "Claude가 해줄 수 있는 일 알아보기",
+    "summary": "처음이라면 여기서. 역할을 알려 주면 맞춤 기능 가이드를 받는다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "onboarding",
+      "getting-started",
+      "capability-discovery"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/explore-what-claude-can-do-for-you",
+    "academy_updated": null
+  },
+  {
+    "slug": "generate-an-ai-policy",
+    "title": "AI 정책 만들기",
+    "summary": "개인정보·허용 사례·직원 지침·윤리를 담은 조직 맞춤 AI 정책을 만든다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "ai-policy",
+      "governance",
+      "policy-drafting"
+    ],
+    "minutes": 17,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/generate-an-ai-policy",
+    "academy_updated": null
+  },
+  {
+    "slug": "generate-project-status-reports",
+    "title": "프로젝트 현황 보고서 생성",
+    "summary": "메일·Slack·회의록에서 현황을 모아 누가 무엇을, 무엇이 막혔는지 한눈에 본다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "deck-and-report",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)",
+      "Excel"
+    ],
+    "tags": [
+      "project-management",
+      "status-reporting",
+      "connectors",
+      "excel"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/generate-project-status-reports",
+    "academy_updated": null
+  },
+  {
+    "slug": "genomic-data-analysis",
+    "title": "유전체 데이터 분석",
+    "summary": "유전자 발현 데이터에서 패턴을 찾고 검증 가능한 가설을 세운다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "data-analysis",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [],
+    "minutes": 12,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/genomic-data-analysis",
+    "academy_updated": null
+  },
+  {
+    "slug": "grant-proposal-assembly-line",
+    "title": "보조금 제안서 조립 라인",
+    "summary": "과거 제안서로 모듈형 콘텐츠 라이브러리를 만들어 신청서를 빠르게 완성한다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "document-drafting",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "grant-writing",
+      "fundraising",
+      "content-library",
+      "proposal-drafting"
+    ],
+    "minutes": 20,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/grant-proposal-assembly-line",
+    "academy_updated": null
+  },
+  {
+    "slug": "message-sweep",
+    "title": "Slack·Teams 메시지 일괄 확인",
+    "summary": "중요한 채널을 주제별로 묶어 한 번에 확인한다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "briefing-routine",
+    "secondary_skills": [
+      "triage-respond"
+    ],
+    "connectors": [
+      "Slack",
+      "Microsoft Teams",
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "slack",
+      "microsoft-teams",
+      "message-triage",
+      "connectors"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/message-sweep",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "morning-evening",
+    "title": "아침·저녁 북엔드",
+    "summary": "하루를 여는 브리핑과 닫는 정리.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "briefing-routine",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "productivity",
+      "daily-briefing",
+      "connectors",
+      "cowork-projects"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/morning-evening",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "my-voice",
+    "title": "내 문체로 쓰기",
+    "summary": "내 글쓰기 프로필을 스킬로 저장한다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "content-voice",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "writing-voice",
+      "skills",
+      "memory"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/my-voice",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "preclinical-study-analysis",
+    "title": "전임상 시험 분석",
+    "summary": "연구 플랫폼에 연결해 여러 실험 데이터를 모아 시험 보고서를 만든다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "data-analysis",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/preclinical-study-analysis",
+    "academy_updated": null
+  },
+  {
+    "slug": "prepare-and-plan-from-your-calendar",
+    "title": "캘린더로 준비와 계획",
+    "summary": "준비가 필요한 회의에 플래그를 달고 빈 회의실을 예약한다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chrome",
+    "product": "Claude in Chrome",
+    "products": "Claude in Chrome",
+    "primary_skill": "briefing-routine",
+    "secondary_skills": [
+      "browser-operations",
+      "research-brief"
+    ],
+    "connectors": [
+      "캘린더",
+      "Claude in Chrome"
+    ],
+    "tags": [
+      "calendar",
+      "meeting-prep",
+      "browser-automation",
+      "daily-routine"
+    ],
+    "minutes": 12,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/prepare-and-plan-from-your-calendar",
+    "academy_updated": null
+  },
+  {
+    "slug": "quickly-prep-for-your-week",
+    "title": "한 주 준비 빠르게",
+    "summary": "캘린더와 메일을 연결해 다음 주 준비와 우선순위를 정한다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "briefing-routine",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "weekly-planning",
+      "email-triage",
+      "connectors",
+      "productivity"
+    ],
+    "minutes": 17,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/quickly-prep-for-your-week",
+    "academy_updated": null
+  },
+  {
+    "slug": "see-what-your-campaign-goal-actually-requires",
+    "title": "캠페인 목표에 실제로 필요한 것",
+    "summary": "목표를 넣으면 기부 피라미드로 단계별 필요 기부 수와 잠재 기부자 수를 보여 준다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "fundraising",
+      "capital-campaign",
+      "gift-pyramid",
+      "interactive-visualization"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/see-what-your-campaign-goal-actually-requires",
+    "academy_updated": null
+  },
+  {
+    "slug": "see-why-donor-retention-beats-acquisition",
+    "title": "기부자 유지가 신규 확보보다 나은 이유",
+    "summary": "유지율·확보 슬라이더로 5년 예측 곡선을 바꿔 보며 차이를 체감한다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [],
+    "connectors": [],
+    "tags": [
+      "fundraising",
+      "donor-retention",
+      "interactive-visualization"
+    ],
+    "minutes": 14,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/see-why-donor-retention-beats-acquisition",
+    "academy_updated": null
+  },
+  {
+    "slug": "see-your-theory-of-change-in-chat-with-claude",
+    "title": "변화 이론 시각화",
+    "summary": "투입에서 임팩트까지 인과 사슬을 그리고 화살표마다 전제를 확인한다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "interactive-artifact",
+    "secondary_skills": [
+      "document-drafting"
+    ],
+    "connectors": [],
+    "tags": [
+      "theory-of-change",
+      "logic-model",
+      "interactive-visuals",
+      "program-design"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/see-your-theory-of-change-in-chat-with-claude",
+    "academy_updated": null
+  },
+  {
+    "slug": "size-a-market-using-your-research",
+    "title": "조사로 시장 규모 산정",
+    "summary": "조사·계산 후 PowerPoint, 방법론 Excel, 인용 Markdown을 함께 낸다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "research-brief",
+    "secondary_skills": [
+      "document-drafting"
+    ],
+    "connectors": [],
+    "tags": [
+      "market-sizing",
+      "file-creation",
+      "cowork",
+      "research"
+    ],
+    "minutes": 13,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/size-a-market-using-your-research",
+    "academy_updated": null
+  },
+  {
+    "slug": "source-insights-from-your-tools-to-build-a-deck",
+    "title": "도구에서 인사이트를 모아 덱 만들기",
+    "summary": "흩어진 출처를 가로질러 단서를 찾고 일관된 줄거리로 발표 자료를 만든다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "deck-and-report",
+    "secondary_skills": [
+      "synthesis-themes"
+    ],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "presentations",
+      "cowork",
+      "connectors",
+      "research-synthesis"
+    ],
+    "minutes": 17,
+    "level": "중급",
+    "academy_url": "https://academy.claude.com/ja/use-cases/source-insights-from-your-tools-to-build-a-deck",
+    "academy_updated": null
+  },
+  {
+    "slug": "thread-to-decision",
+    "title": "스레드에서 의사결정 문서로",
+    "summary": "무엇이 결정됐고, 누가 맡았고, 무엇이 남았는지.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "synthesis-themes",
+    "secondary_skills": [],
+    "connectors": [
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "decision-log",
+      "thread-summarization",
+      "cowork",
+      "connectors"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/thread-to-decision",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "turn-emails-into-an-event-tracker",
+    "title": "메일을 이벤트 트래커로",
+    "summary": "메일 스레드에서 날짜·장소·준비물을 뽑아 이벤트 트래커를 만든다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "reconciliation",
+    "secondary_skills": [],
+    "connectors": [
+      "Gmail",
+      "업무 커넥터(MCP)"
+    ],
+    "tags": [
+      "gmail",
+      "event-planning",
+      "spreadsheet-creation",
+      "connectors"
+    ],
+    "minutes": 15,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/turn-emails-into-an-event-tracker",
+    "academy_updated": null
+  },
+  {
+    "slug": "visualize-program-data",
+    "title": "프로그램 데이터 시각화",
+    "summary": "프로그램 통계를 발표용 차트·인포그래픽·대시보드로 바꾼다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "deck-and-report",
+    "secondary_skills": [
+      "data-analysis",
+      "document-drafting"
+    ],
+    "connectors": [],
+    "tags": [
+      "data-visualization",
+      "file-creation",
+      "impact-reporting",
+      "board-presentations"
+    ],
+    "minutes": 17,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/visualize-program-data",
+    "academy_updated": null
+  },
+  {
+    "slug": "week-ahead-prep",
+    "title": "다음 주 회의 미리 준비",
+    "summary": "다음 주 모든 회의의 안건과 맥락.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "cowork",
+    "product": "Cowork",
+    "products": "Cowork",
+    "primary_skill": "briefing-routine",
+    "secondary_skills": [
+      "research-brief"
+    ],
+    "connectors": [
+      "캘린더"
+    ],
+    "tags": [
+      "meeting-prep",
+      "calendar",
+      "weekly-planning"
+    ],
+    "minutes": 10,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/week-ahead-prep",
+    "academy_updated": "2026-05-04"
+  },
+  {
+    "slug": "write-an-impact-report",
+    "title": "임팩트 리포트 작성",
+    "summary": "프로그램 데이터와 성과를 시각화와 성공 사례가 담긴 내러티브로 바꾼다.",
+    "dept": "공통",
+    "agent": "workplace-agent",
+    "surface": "chat",
+    "product": "Claude",
+    "products": "Claude",
+    "primary_skill": "deck-and-report",
+    "secondary_skills": [
+      "data-analysis"
+    ],
+    "connectors": [],
+    "tags": [
+      "impact-report",
+      "donor-communications",
+      "data-visualization"
+    ],
+    "minutes": 16,
+    "level": "입문",
+    "academy_url": "https://academy.claude.com/ja/use-cases/write-an-impact-report",
+    "academy_updated": null
+  }
+]

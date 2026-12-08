@@ -1,0 +1,59 @@
+---
+id: contract-redlining-and-negotiation
+title: "계약서 수정안과 협상"
+owner_agent: legal-agent
+surface: chat
+primary_skill: document-review
+secondary_skills: ["document-drafting"]
+quality_gates: ["red-team-reviewer", "source-verifier"]
+connectors: []
+tags: ["contract-review", "redlining", "negotiation", "file-creation"]
+estimated_minutes: 13
+level: 입문
+source: https://academy.claude.com/ja/use-cases/contract-redlining-and-negotiation
+---
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+
+# 계약서 수정안과 협상
+
+> 업무에 영향을 주는 조항을 찾아 수정안과 협상 포인트를 제안한다.
+
+| 항목 | 값 |
+|---|---|
+| 담당 에이전트 | [`legal-agent`](../../agents/legal-agent.md) |
+| 실행 환경 | Claude 채팅 |
+| 주 스킬 | [`document-review`](../../skills/document-review/SKILL.md) — 문서 검토·감사 |
+| 보조 스킬 | [`document-drafting`](../../skills/document-drafting/SKILL.md) |
+| 필요 연결 | 없음(대화·업로드 파일만) |
+| 예상 소요 | 13분 · 입문 |
+| 원문 | [Claude Academy](https://academy.claude.com/ja/use-cases/contract-redlining-and-negotiation) |
+
+## 실행 흐름
+
+주 스킬 `document-review`의 표준 절차를 이 유스케이스에 맞춰 적용한다.
+
+1. 기준을 체크리스트로 구조화한다
+2. 대상 전수를 체크리스트로 판정한다(통과·이탈·판단 필요)
+3. 이탈 항목마다 근거 조항과 수정안(레드라인)을 단다
+4. 위험도 순으로 정렬해 사람이 판단할 항목만 위로 올린다
+
+## 입력
+
+- 검토 대상 문서·자산(폴더 단위 가능)
+- 기준 문서(플레이북, 브랜드/디자인 가이드, 규정)
+- 허용 범위(필수/권고)
+
+## 산출물
+
+- 판정표 + 레드라인/수정안 + 에스컬레이션 목록
+
+## 품질 게이트
+
+- [`red-team-reviewer`](../../agents/quality/red-team-reviewer.md) — 결론·가정·논리의 약점을 반대 입장에서 공격하고 반례를 제시한다.
+- [`source-verifier`](../../agents/quality/source-verifier.md) — 숫자와 사실 주장을 원천과 대조해 확인/부분확인/근거부족/반박됨으로 판정한다.
+
+## 이 플레이북을 우리 조직에 맞출 때
+
+- [ ] 실제 커넥터 이름·권한 확인 (읽기 전용인지, 쓰기가 필요한지)
+- [ ] 조직 템플릿·용어 파일을 주 스킬의 `references/`에 추가
+- [ ] 성공 기준(시간 절감, 정확도)을 한 줄로 정의

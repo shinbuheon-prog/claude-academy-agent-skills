@@ -1,0 +1,938 @@
+{
+  "brand-guidelines-skill": {
+    "agent": "design-agent",
+    "skill": "content-voice",
+    "surface": "cowork",
+    "playbook": "playbooks/design-agent/brand-guidelines-skill.md"
+  },
+  "clickable-prototype": {
+    "agent": "design-agent",
+    "skill": "interactive-artifact",
+    "surface": "cowork",
+    "playbook": "playbooks/design-agent/clickable-prototype.md"
+  },
+  "design-heuristic-audit": {
+    "agent": "design-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/design-agent/design-heuristic-audit.md"
+  },
+  "design-police": {
+    "agent": "design-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/design-agent/design-police.md"
+  },
+  "design-spec-from-threads": {
+    "agent": "design-agent",
+    "skill": "synthesis-themes",
+    "surface": "cowork",
+    "playbook": "playbooks/design-agent/design-spec-from-threads.md"
+  },
+  "pattern-consistency-audit": {
+    "agent": "design-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/design-agent/pattern-consistency-audit.md"
+  },
+  "uxr-synthesis": {
+    "agent": "design-agent",
+    "skill": "synthesis-themes",
+    "surface": "cowork",
+    "playbook": "playbooks/design-agent/uxr-synthesis.md"
+  },
+  "adapt-a-standard-textbook-page-to-every-reading-level": {
+    "agent": "education-agent",
+    "skill": "content-voice",
+    "surface": "cowork",
+    "playbook": "playbooks/education-agent/adapt-a-standard-textbook-page-to-every-reading-level.md"
+  },
+  "apply-a-formula-as-you-learn-it-in-chat-with-claude": {
+    "agent": "education-agent",
+    "skill": "data-analysis",
+    "surface": "chat",
+    "playbook": "playbooks/education-agent/apply-a-formula-as-you-learn-it-in-chat-with-claude.md"
+  },
+  "bring-your-whiteboard-lesson-to-life": {
+    "agent": "education-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/education-agent/bring-your-whiteboard-lesson-to-life.md"
+  },
+  "chart-your-data-before-you-commit": {
+    "agent": "education-agent",
+    "skill": "data-analysis",
+    "surface": "chat",
+    "playbook": "playbooks/education-agent/chart-your-data-before-you-commit.md"
+  },
+  "create-custom-course-materials": {
+    "agent": "education-agent",
+    "skill": "document-drafting",
+    "surface": "chat",
+    "playbook": "playbooks/education-agent/create-custom-course-materials.md"
+  },
+  "plan-your-career-path": {
+    "agent": "education-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/education-agent/plan-your-career-path.md"
+  },
+  "plan-your-syllabus-see-which-weeks-are-locked": {
+    "agent": "education-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/education-agent/plan-your-syllabus-see-which-weeks-are-locked.md"
+  },
+  "practice-case-interviews-with-feedback": {
+    "agent": "education-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/education-agent/practice-case-interviews-with-feedback.md"
+  },
+  "turn-research-into-presentations": {
+    "agent": "education-agent",
+    "skill": "deck-and-report",
+    "surface": "chat",
+    "playbook": "playbooks/education-agent/turn-research-into-presentations.md"
+  },
+  "visualize-the-mechanism-behind-an-explanation-mid-chat": {
+    "agent": "education-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/education-agent/visualize-the-mechanism-behind-an-explanation-mid-chat.md"
+  },
+  "ask-the-company": {
+    "agent": "engineering-agent",
+    "skill": "triage-respond",
+    "surface": "cowork",
+    "playbook": "playbooks/engineering-agent/ask-the-company.md"
+  },
+  "cloud-cost-anomalies": {
+    "agent": "engineering-agent",
+    "skill": "data-analysis",
+    "surface": "cowork",
+    "playbook": "playbooks/engineering-agent/cloud-cost-anomalies.md"
+  },
+  "design-doc": {
+    "agent": "engineering-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/engineering-agent/design-doc.md"
+  },
+  "eng-performance-reviews": {
+    "agent": "engineering-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/engineering-agent/eng-performance-reviews.md"
+  },
+  "fix-a-reported-bug-with-a-draft-pr": {
+    "agent": "engineering-agent",
+    "skill": "triage-respond",
+    "surface": "tag",
+    "playbook": "playbooks/engineering-agent/fix-a-reported-bug-with-a-draft-pr.md"
+  },
+  "incident-postmortem": {
+    "agent": "engineering-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/engineering-agent/incident-postmortem.md"
+  },
+  "oncall-handoff-brief": {
+    "agent": "engineering-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/engineering-agent/oncall-handoff-brief.md"
+  },
+  "sprint-retro-handoff": {
+    "agent": "engineering-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/engineering-agent/sprint-retro-handoff.md"
+  },
+  "triage-on-call-alerts-and-diagnose-incidents": {
+    "agent": "engineering-agent",
+    "skill": "triage-respond",
+    "surface": "tag",
+    "playbook": "playbooks/engineering-agent/triage-on-call-alerts-and-diagnose-incidents.md"
+  },
+  "build-analysis-from-browser-charts-and-folder-data": {
+    "agent": "finance-agent",
+    "skill": "data-analysis",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-agent/build-analysis-from-browser-charts-and-folder-data.md"
+  },
+  "build-financial-models": {
+    "agent": "finance-agent",
+    "skill": "financial-modeling",
+    "surface": "chat",
+    "playbook": "playbooks/finance-agent/build-financial-models.md"
+  },
+  "contract-to-ledger": {
+    "agent": "finance-agent",
+    "skill": "reconciliation",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-agent/contract-to-ledger.md"
+  },
+  "draft-a-credit-memo-from-spreads-and-statements-with-claude-for-excel": {
+    "agent": "finance-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-agent/draft-a-credit-memo-from-spreads-and-statements-with-claude-for-excel.md"
+  },
+  "draft-investment-memos": {
+    "agent": "finance-agent",
+    "skill": "document-drafting",
+    "surface": "chat",
+    "playbook": "playbooks/finance-agent/draft-investment-memos.md"
+  },
+  "evaluate-a-company-from-the-science-to-the-balance-sheet": {
+    "agent": "finance-agent",
+    "skill": "research-brief",
+    "surface": "chat",
+    "playbook": "playbooks/finance-agent/evaluate-a-company-from-the-science-to-the-balance-sheet.md"
+  },
+  "explain-a-variance": {
+    "agent": "finance-agent",
+    "skill": "data-analysis",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-agent/explain-a-variance.md"
+  },
+  "forecast-scenarios": {
+    "agent": "finance-agent",
+    "skill": "financial-modeling",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-agent/forecast-scenarios.md"
+  },
+  "headcount-reconciliation": {
+    "agent": "finance-agent",
+    "skill": "reconciliation",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-agent/headcount-reconciliation.md"
+  },
+  "organize-your-business-finances": {
+    "agent": "finance-agent",
+    "skill": "reconciliation",
+    "surface": "chat",
+    "playbook": "playbooks/finance-agent/organize-your-business-finances.md"
+  },
+  "recon-journal-entries": {
+    "agent": "finance-agent",
+    "skill": "reconciliation",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-agent/recon-journal-entries.md"
+  },
+  "reconcile-transactions-across-your-accounts": {
+    "agent": "finance-agent",
+    "skill": "reconciliation",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-agent/reconcile-transactions-across-your-accounts.md"
+  },
+  "see-budget-futures-side-by-side": {
+    "agent": "finance-agent",
+    "skill": "financial-modeling",
+    "surface": "chat",
+    "playbook": "playbooks/finance-agent/see-budget-futures-side-by-side.md"
+  },
+  "sox-controls-doc": {
+    "agent": "finance-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-agent/sox-controls-doc.md"
+  },
+  "understand-and-extend-an-inherited-spreadsheet": {
+    "agent": "finance-agent",
+    "skill": "financial-modeling",
+    "surface": "chat",
+    "playbook": "playbooks/finance-agent/understand-and-extend-an-inherited-spreadsheet.md"
+  },
+  "update-your-financial-model-after-earnings": {
+    "agent": "finance-agent",
+    "skill": "financial-modeling",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-agent/update-your-financial-model-after-earnings.md"
+  },
+  "validate-reserves-and-draft-filing-narrative-with-claude-for-excel": {
+    "agent": "finance-agent",
+    "skill": "financial-modeling",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-agent/validate-reserves-and-draft-filing-narrative-with-claude-for-excel.md"
+  },
+  "variance-exec-slides": {
+    "agent": "finance-agent",
+    "skill": "deck-and-report",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-agent/variance-exec-slides.md"
+  },
+  "contract-playbook-review": {
+    "agent": "legal-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/legal-agent/contract-playbook-review.md"
+  },
+  "contract-redlining-and-negotiation": {
+    "agent": "legal-agent",
+    "skill": "document-review",
+    "surface": "chat",
+    "playbook": "playbooks/legal-agent/contract-redlining-and-negotiation.md"
+  },
+  "data-room-diligence": {
+    "agent": "legal-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/legal-agent/data-room-diligence.md"
+  },
+  "legal-research-memo": {
+    "agent": "legal-agent",
+    "skill": "research-brief",
+    "surface": "cowork",
+    "playbook": "playbooks/legal-agent/legal-research-memo.md"
+  },
+  "nda-review": {
+    "agent": "legal-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/legal-agent/nda-review.md"
+  },
+  "organize-your-legal-workflows-using-projects": {
+    "agent": "legal-agent",
+    "skill": "document-review",
+    "surface": "chat",
+    "playbook": "playbooks/legal-agent/organize-your-legal-workflows-using-projects.md"
+  },
+  "outside-counsel-review": {
+    "agent": "legal-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/legal-agent/outside-counsel-review.md"
+  },
+  "prep-scattered-documents-for-a-compliance-audit": {
+    "agent": "legal-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/legal-agent/prep-scattered-documents-for-a-compliance-audit.md"
+  },
+  "regulatory-analysis": {
+    "agent": "legal-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/legal-agent/regulatory-analysis.md"
+  },
+  "track-discovery-timelines-and-analyze-patterns": {
+    "agent": "legal-agent",
+    "skill": "synthesis-themes",
+    "surface": "chat",
+    "playbook": "playbooks/legal-agent/track-discovery-timelines-and-analyze-patterns.md"
+  },
+  "ad-performance-recap": {
+    "agent": "marketing-agent",
+    "skill": "deck-and-report",
+    "surface": "cowork",
+    "playbook": "playbooks/marketing-agent/ad-performance-recap.md"
+  },
+  "adapt-content-across-platforms": {
+    "agent": "marketing-agent",
+    "skill": "content-voice",
+    "surface": "chat",
+    "playbook": "playbooks/marketing-agent/adapt-content-across-platforms.md"
+  },
+  "analyze-campaign-performance": {
+    "agent": "marketing-agent",
+    "skill": "data-analysis",
+    "surface": "chat",
+    "playbook": "playbooks/marketing-agent/analyze-campaign-performance.md"
+  },
+  "analyze-fundraising-performance": {
+    "agent": "marketing-agent",
+    "skill": "data-analysis",
+    "surface": "chat",
+    "playbook": "playbooks/marketing-agent/analyze-fundraising-performance.md"
+  },
+  "audit-a-folder-of-visual-assets-against-your-guidelines": {
+    "agent": "marketing-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/marketing-agent/audit-a-folder-of-visual-assets-against-your-guidelines.md"
+  },
+  "build-customer-personas": {
+    "agent": "marketing-agent",
+    "skill": "research-brief",
+    "surface": "chat",
+    "playbook": "playbooks/marketing-agent/build-customer-personas.md"
+  },
+  "campaign-brief": {
+    "agent": "marketing-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/marketing-agent/campaign-brief.md"
+  },
+  "competitor-comparison": {
+    "agent": "marketing-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/marketing-agent/competitor-comparison.md"
+  },
+  "create-brand-assets": {
+    "agent": "marketing-agent",
+    "skill": "content-voice",
+    "surface": "chat",
+    "playbook": "playbooks/marketing-agent/create-brand-assets.md"
+  },
+  "on-brand-content": {
+    "agent": "marketing-agent",
+    "skill": "content-voice",
+    "surface": "cowork",
+    "playbook": "playbooks/marketing-agent/on-brand-content.md"
+  },
+  "package-your-brand-guidelines-in-a-skill": {
+    "agent": "marketing-agent",
+    "skill": "content-voice",
+    "surface": "chat",
+    "playbook": "playbooks/marketing-agent/package-your-brand-guidelines-in-a-skill.md"
+  },
+  "repurpose-content": {
+    "agent": "marketing-agent",
+    "skill": "content-voice",
+    "surface": "cowork",
+    "playbook": "playbooks/marketing-agent/repurpose-content.md"
+  },
+  "answer-requests-in-the-it-help-channel": {
+    "agent": "operations-agent",
+    "skill": "triage-respond",
+    "surface": "tag",
+    "playbook": "playbooks/operations-agent/answer-requests-in-the-it-help-channel.md"
+  },
+  "create-a-volunteer-management-system": {
+    "agent": "operations-agent",
+    "skill": "document-drafting",
+    "surface": "chat",
+    "playbook": "playbooks/operations-agent/create-a-volunteer-management-system.md"
+  },
+  "meeting-notes-and-filed-tasks-from-a-call-transcript": {
+    "agent": "operations-agent",
+    "skill": "triage-respond",
+    "surface": "tag",
+    "playbook": "playbooks/operations-agent/meeting-notes-and-filed-tasks-from-a-call-transcript.md"
+  },
+  "meeting-prep-and-a-weekly-recap-in-your-dm-with-claude": {
+    "agent": "operations-agent",
+    "skill": "briefing-routine",
+    "surface": "tag",
+    "playbook": "playbooks/operations-agent/meeting-prep-and-a-weekly-recap-in-your-dm-with-claude.md"
+  },
+  "process-batches-of-vendors-with-cowork": {
+    "agent": "operations-agent",
+    "skill": "browser-operations",
+    "surface": "cowork",
+    "playbook": "playbooks/operations-agent/process-batches-of-vendors-with-cowork.md"
+  },
+  "support-incident-postmortem": {
+    "agent": "operations-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/operations-agent/support-incident-postmortem.md"
+  },
+  "vendor-negotiation": {
+    "agent": "operations-agent",
+    "skill": "research-brief",
+    "surface": "cowork",
+    "playbook": "playbooks/operations-agent/vendor-negotiation.md"
+  },
+  "vendor-risk-review": {
+    "agent": "operations-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/operations-agent/vendor-risk-review.md"
+  },
+  "watch-the-escalations-channel-and-page-only-for-p1": {
+    "agent": "operations-agent",
+    "skill": "triage-respond",
+    "surface": "tag",
+    "playbook": "playbooks/operations-agent/watch-the-escalations-channel-and-page-only-for-p1.md"
+  },
+  "weekly-status-posts-from-the-teams-channels-and-tracker": {
+    "agent": "operations-agent",
+    "skill": "briefing-routine",
+    "surface": "tag",
+    "playbook": "playbooks/operations-agent/weekly-status-posts-from-the-teams-channels-and-tracker.md"
+  },
+  "workflow-improvement-planner": {
+    "agent": "operations-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/operations-agent/workflow-improvement-planner.md"
+  },
+  "create-new-hire-onboarding-guides": {
+    "agent": "people-agent",
+    "skill": "document-drafting",
+    "surface": "chat",
+    "playbook": "playbooks/people-agent/create-new-hire-onboarding-guides.md"
+  },
+  "engagement-survey-themes": {
+    "agent": "people-agent",
+    "skill": "synthesis-themes",
+    "surface": "cowork",
+    "playbook": "playbooks/people-agent/engagement-survey-themes.md"
+  },
+  "interview-debrief": {
+    "agent": "people-agent",
+    "skill": "synthesis-themes",
+    "surface": "cowork",
+    "playbook": "playbooks/people-agent/interview-debrief.md"
+  },
+  "offer-process": {
+    "agent": "people-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/people-agent/offer-process.md"
+  },
+  "open-new-role": {
+    "agent": "people-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/people-agent/open-new-role.md"
+  },
+  "performance-review-admin": {
+    "agent": "people-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/people-agent/performance-review-admin.md"
+  },
+  "build-a-custom-bucket-list-app": {
+    "agent": "personal-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/personal-agent/build-a-custom-bucket-list-app.md"
+  },
+  "build-interactive-diagram-tools": {
+    "agent": "personal-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/personal-agent/build-interactive-diagram-tools.md"
+  },
+  "compare-products-across-sites": {
+    "agent": "personal-agent",
+    "skill": "browser-operations",
+    "surface": "chrome",
+    "playbook": "playbooks/personal-agent/compare-products-across-sites.md"
+  },
+  "create-a-custom-webpage": {
+    "agent": "personal-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/personal-agent/create-a-custom-webpage.md"
+  },
+  "create-a-daily-travel-itinerary": {
+    "agent": "personal-agent",
+    "skill": "document-drafting",
+    "surface": "chat",
+    "playbook": "playbooks/personal-agent/create-a-daily-travel-itinerary.md"
+  },
+  "create-digital-recipe-cards": {
+    "agent": "personal-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/personal-agent/create-digital-recipe-cards.md"
+  },
+  "create-health-and-exercise-notes": {
+    "agent": "personal-agent",
+    "skill": "document-drafting",
+    "surface": "chat",
+    "playbook": "playbooks/personal-agent/create-health-and-exercise-notes.md"
+  },
+  "debate-practice-with-feedback": {
+    "agent": "personal-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/personal-agent/debate-practice-with-feedback.md"
+  },
+  "design-a-local-foraging-guide": {
+    "agent": "personal-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/personal-agent/design-a-local-foraging-guide.md"
+  },
+  "elevate-claudes-design-using-skills": {
+    "agent": "personal-agent",
+    "skill": "content-voice",
+    "surface": "chat",
+    "playbook": "playbooks/personal-agent/elevate-claudes-design-using-skills.md"
+  },
+  "map-your-understanding-and-build-lessons-from-the-gaps": {
+    "agent": "personal-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/personal-agent/map-your-understanding-and-build-lessons-from-the-gaps.md"
+  },
+  "organize-files-by-whats-in-them": {
+    "agent": "personal-agent",
+    "skill": "browser-operations",
+    "surface": "cowork",
+    "playbook": "playbooks/personal-agent/organize-files-by-whats-in-them.md"
+  },
+  "organize-files-in-google-drive": {
+    "agent": "personal-agent",
+    "skill": "browser-operations",
+    "surface": "chrome",
+    "playbook": "playbooks/personal-agent/organize-files-in-google-drive.md"
+  },
+  "research-and-compare-travel-destinations": {
+    "agent": "personal-agent",
+    "skill": "research-brief",
+    "surface": "chat",
+    "playbook": "playbooks/personal-agent/research-and-compare-travel-destinations.md"
+  },
+  "stress-test-your-financial-plan-across-scenarios": {
+    "agent": "personal-agent",
+    "skill": "financial-modeling",
+    "surface": "chat",
+    "playbook": "playbooks/personal-agent/stress-test-your-financial-plan-across-scenarios.md"
+  },
+  "thoughtful-gift-giving-with-claude": {
+    "agent": "personal-agent",
+    "skill": "research-brief",
+    "surface": "chat",
+    "playbook": "playbooks/personal-agent/thoughtful-gift-giving-with-claude.md"
+  },
+  "turn-inspiration-to-design-plans": {
+    "agent": "personal-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/personal-agent/turn-inspiration-to-design-plans.md"
+  },
+  "turn-text-threads-to-researched-notes": {
+    "agent": "personal-agent",
+    "skill": "research-brief",
+    "surface": "chat",
+    "playbook": "playbooks/personal-agent/turn-text-threads-to-researched-notes.md"
+  },
+  "analyze-patterns-in-user-feedback": {
+    "agent": "product-agent",
+    "skill": "synthesis-themes",
+    "surface": "chat",
+    "playbook": "playbooks/product-agent/analyze-patterns-in-user-feedback.md"
+  },
+  "competitive-teardown": {
+    "agent": "product-agent",
+    "skill": "research-brief",
+    "surface": "cowork",
+    "playbook": "playbooks/product-agent/competitive-teardown.md"
+  },
+  "feedback-synthesis": {
+    "agent": "product-agent",
+    "skill": "synthesis-themes",
+    "surface": "cowork",
+    "playbook": "playbooks/product-agent/feedback-synthesis.md"
+  },
+  "launch-readiness": {
+    "agent": "product-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/product-agent/launch-readiness.md"
+  },
+  "metrics-narrative": {
+    "agent": "product-agent",
+    "skill": "deck-and-report",
+    "surface": "cowork",
+    "playbook": "playbooks/product-agent/metrics-narrative.md"
+  },
+  "prd-from-a-one-pager": {
+    "agent": "product-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/product-agent/prd-from-a-one-pager.md"
+  },
+  "pull-metrics-from-analytics-dashboards": {
+    "agent": "product-agent",
+    "skill": "browser-operations",
+    "surface": "chrome",
+    "playbook": "playbooks/product-agent/pull-metrics-from-analytics-dashboards.md"
+  },
+  "answer-the-adhoc": {
+    "agent": "research-agent",
+    "skill": "data-analysis",
+    "surface": "cowork",
+    "playbook": "playbooks/research-agent/answer-the-adhoc.md"
+  },
+  "chart-a-metric-from-your-data-warehouse": {
+    "agent": "research-agent",
+    "skill": "triage-respond",
+    "surface": "tag",
+    "playbook": "playbooks/research-agent/chart-a-metric-from-your-data-warehouse.md"
+  },
+  "map-your-lit-review-mid-conversation": {
+    "agent": "research-agent",
+    "skill": "synthesis-themes",
+    "surface": "chat",
+    "playbook": "playbooks/research-agent/map-your-lit-review-mid-conversation.md"
+  },
+  "plan-your-literature-review": {
+    "agent": "research-agent",
+    "skill": "research-brief",
+    "surface": "chat",
+    "playbook": "playbooks/research-agent/plan-your-literature-review.md"
+  },
+  "surface-themes-from-all-your-feedback-channels": {
+    "agent": "research-agent",
+    "skill": "synthesis-themes",
+    "surface": "cowork",
+    "playbook": "playbooks/research-agent/surface-themes-from-all-your-feedback-channels.md"
+  },
+  "turn-transit-time-into-research-time": {
+    "agent": "research-agent",
+    "skill": "research-brief",
+    "surface": "chat",
+    "playbook": "playbooks/research-agent/turn-transit-time-into-research-time.md"
+  },
+  "verify-statistics-from-raw-data": {
+    "agent": "research-agent",
+    "skill": "data-analysis",
+    "surface": "chat",
+    "playbook": "playbooks/research-agent/verify-statistics-from-raw-data.md"
+  },
+  "work-through-grant-options-in-chat-with-claude": {
+    "agent": "research-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/research-agent/work-through-grant-options-in-chat-with-claude.md"
+  },
+  "account-research-brief": {
+    "agent": "sales-agent",
+    "skill": "research-brief",
+    "surface": "cowork",
+    "playbook": "playbooks/sales-agent/account-research-brief.md"
+  },
+  "account-tracking": {
+    "agent": "sales-agent",
+    "skill": "data-analysis",
+    "surface": "cowork",
+    "playbook": "playbooks/sales-agent/account-tracking.md"
+  },
+  "build-a-battle-card-library": {
+    "agent": "sales-agent",
+    "skill": "research-brief",
+    "surface": "chat",
+    "playbook": "playbooks/sales-agent/build-a-battle-card-library.md"
+  },
+  "call-prep-sheet": {
+    "agent": "sales-agent",
+    "skill": "research-brief",
+    "surface": "cowork",
+    "playbook": "playbooks/sales-agent/call-prep-sheet.md"
+  },
+  "create-a-sales-proposal-presentation": {
+    "agent": "sales-agent",
+    "skill": "deck-and-report",
+    "surface": "chat",
+    "playbook": "playbooks/sales-agent/create-a-sales-proposal-presentation.md"
+  },
+  "create-sales-reports": {
+    "agent": "sales-agent",
+    "skill": "deck-and-report",
+    "surface": "chat",
+    "playbook": "playbooks/sales-agent/create-sales-reports.md"
+  },
+  "log-sales-calls-to-your-crm": {
+    "agent": "sales-agent",
+    "skill": "browser-operations",
+    "surface": "chrome",
+    "playbook": "playbooks/sales-agent/log-sales-calls-to-your-crm.md"
+  },
+  "pipeline-review": {
+    "agent": "sales-agent",
+    "skill": "data-analysis",
+    "surface": "cowork",
+    "playbook": "playbooks/sales-agent/pipeline-review.md"
+  },
+  "prepare-for-sales-deals": {
+    "agent": "sales-agent",
+    "skill": "research-brief",
+    "surface": "chat",
+    "playbook": "playbooks/sales-agent/prepare-for-sales-deals.md"
+  },
+  "pull-deal-and-account-state": {
+    "agent": "sales-agent",
+    "skill": "triage-respond",
+    "surface": "tag",
+    "playbook": "playbooks/sales-agent/pull-deal-and-account-state.md"
+  },
+  "renewal-risk-audit": {
+    "agent": "sales-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/sales-agent/renewal-risk-audit.md"
+  },
+  "transcript-themes": {
+    "agent": "sales-agent",
+    "skill": "synthesis-themes",
+    "surface": "cowork",
+    "playbook": "playbooks/sales-agent/transcript-themes.md"
+  },
+  "build-a-daily-briefing-across-your-tools": {
+    "agent": "workplace-agent",
+    "skill": "briefing-routine",
+    "surface": "cowork",
+    "playbook": "playbooks/workplace-agent/build-a-daily-briefing-across-your-tools.md"
+  },
+  "clean-up-promotional-emails": {
+    "agent": "workplace-agent",
+    "skill": "browser-operations",
+    "surface": "chrome",
+    "playbook": "playbooks/workplace-agent/clean-up-promotional-emails.md"
+  },
+  "compare-and-analyze-competing-options": {
+    "agent": "workplace-agent",
+    "skill": "research-brief",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/compare-and-analyze-competing-options.md"
+  },
+  "create-a-company-newsletter": {
+    "agent": "workplace-agent",
+    "skill": "document-drafting",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/create-a-company-newsletter.md"
+  },
+  "create-a-process-flowchart": {
+    "agent": "workplace-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/create-a-process-flowchart.md"
+  },
+  "create-interactive-pdf-forms": {
+    "agent": "workplace-agent",
+    "skill": "document-drafting",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/create-interactive-pdf-forms.md"
+  },
+  "develop-a-program-toolkit": {
+    "agent": "workplace-agent",
+    "skill": "document-drafting",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/develop-a-program-toolkit.md"
+  },
+  "explore-what-claude-can-do-for-you": {
+    "agent": "workplace-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/explore-what-claude-can-do-for-you.md"
+  },
+  "generate-an-ai-policy": {
+    "agent": "workplace-agent",
+    "skill": "document-drafting",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/generate-an-ai-policy.md"
+  },
+  "generate-project-status-reports": {
+    "agent": "workplace-agent",
+    "skill": "deck-and-report",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/generate-project-status-reports.md"
+  },
+  "genomic-data-analysis": {
+    "agent": "workplace-agent",
+    "skill": "data-analysis",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/genomic-data-analysis.md"
+  },
+  "grant-proposal-assembly-line": {
+    "agent": "workplace-agent",
+    "skill": "document-drafting",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/grant-proposal-assembly-line.md"
+  },
+  "message-sweep": {
+    "agent": "workplace-agent",
+    "skill": "briefing-routine",
+    "surface": "cowork",
+    "playbook": "playbooks/workplace-agent/message-sweep.md"
+  },
+  "morning-evening": {
+    "agent": "workplace-agent",
+    "skill": "briefing-routine",
+    "surface": "cowork",
+    "playbook": "playbooks/workplace-agent/morning-evening.md"
+  },
+  "my-voice": {
+    "agent": "workplace-agent",
+    "skill": "content-voice",
+    "surface": "cowork",
+    "playbook": "playbooks/workplace-agent/my-voice.md"
+  },
+  "preclinical-study-analysis": {
+    "agent": "workplace-agent",
+    "skill": "data-analysis",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/preclinical-study-analysis.md"
+  },
+  "prepare-and-plan-from-your-calendar": {
+    "agent": "workplace-agent",
+    "skill": "briefing-routine",
+    "surface": "chrome",
+    "playbook": "playbooks/workplace-agent/prepare-and-plan-from-your-calendar.md"
+  },
+  "quickly-prep-for-your-week": {
+    "agent": "workplace-agent",
+    "skill": "briefing-routine",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/quickly-prep-for-your-week.md"
+  },
+  "see-what-your-campaign-goal-actually-requires": {
+    "agent": "workplace-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/see-what-your-campaign-goal-actually-requires.md"
+  },
+  "see-why-donor-retention-beats-acquisition": {
+    "agent": "workplace-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/see-why-donor-retention-beats-acquisition.md"
+  },
+  "see-your-theory-of-change-in-chat-with-claude": {
+    "agent": "workplace-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/see-your-theory-of-change-in-chat-with-claude.md"
+  },
+  "size-a-market-using-your-research": {
+    "agent": "workplace-agent",
+    "skill": "research-brief",
+    "surface": "cowork",
+    "playbook": "playbooks/workplace-agent/size-a-market-using-your-research.md"
+  },
+  "source-insights-from-your-tools-to-build-a-deck": {
+    "agent": "workplace-agent",
+    "skill": "deck-and-report",
+    "surface": "cowork",
+    "playbook": "playbooks/workplace-agent/source-insights-from-your-tools-to-build-a-deck.md"
+  },
+  "thread-to-decision": {
+    "agent": "workplace-agent",
+    "skill": "synthesis-themes",
+    "surface": "cowork",
+    "playbook": "playbooks/workplace-agent/thread-to-decision.md"
+  },
+  "turn-emails-into-an-event-tracker": {
+    "agent": "workplace-agent",
+    "skill": "reconciliation",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/turn-emails-into-an-event-tracker.md"
+  },
+  "visualize-program-data": {
+    "agent": "workplace-agent",
+    "skill": "deck-and-report",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/visualize-program-data.md"
+  },
+  "week-ahead-prep": {
+    "agent": "workplace-agent",
+    "skill": "briefing-routine",
+    "surface": "cowork",
+    "playbook": "playbooks/workplace-agent/week-ahead-prep.md"
+  },
+  "write-an-impact-report": {
+    "agent": "workplace-agent",
+    "skill": "deck-and-report",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/write-an-impact-report.md"
+  }
+}
