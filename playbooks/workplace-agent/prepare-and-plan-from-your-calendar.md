@@ -12,7 +12,7 @@ estimated_minutes: 12
 level: 입문
 source: https://academy.claude.com/ja/use-cases/prepare-and-plan-from-your-calendar
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 캘린더로 준비와 계획
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/prepare-and-plan-from-your-calen
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`workplace-agent`](../../agents/workplace-agent.md) |
+| 담당 에이전트 | [`workplace-agent`](../../agents/workplace-agent.md) — 공통 업무 |
 | 실행 환경 | Claude in Chrome |
 | 주 스킬 | [`briefing-routine`](../../skills/briefing-routine/SKILL.md) — 정기 브리핑·루틴 |
 | 보조 스킬 | [`browser-operations`](../../skills/browser-operations/SKILL.md), [`research-brief`](../../skills/research-brief/SKILL.md) |

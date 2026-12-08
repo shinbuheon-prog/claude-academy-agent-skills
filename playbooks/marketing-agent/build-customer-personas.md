@@ -12,7 +12,7 @@ estimated_minutes: 15
 level: 입문
 source: https://academy.claude.com/ja/use-cases/build-customer-personas
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 고객 페르소나 구축
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/build-customer-personas
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`marketing-agent`](../../agents/marketing-agent.md) |
+| 담당 에이전트 | [`marketing-agent`](../../agents/marketing-agent.md) — 마케팅 |
 | 실행 환경 | Claude 채팅 |
 | 주 스킬 | [`research-brief`](../../skills/research-brief/SKILL.md) — 리서치 브리프 |
 | 필요 연결 | CRM(Salesforce/HubSpot) |

@@ -3,7 +3,7 @@ name: red-team-reviewer
 description: "레드팀 리뷰어. 결론·가정·논리의 약점을 반대 입장에서 공격하고 반례를 제시한다."
 tools: Read, Grep, Glob, WebSearch, WebFetch
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 레드팀 리뷰어 (`red-team-reviewer`)
 

@@ -12,7 +12,7 @@ estimated_minutes: 14
 level: 입문
 source: https://academy.claude.com/ja/use-cases/surface-themes-from-all-your-feedback-channels
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 모든 피드백 채널에서 주제 찾기
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/surface-themes-from-all-your-fee
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`research-agent`](../../agents/research-agent.md) |
+| 담당 에이전트 | [`research-agent`](../../agents/research-agent.md) — 리서치·데이터 |
 | 실행 환경 | Cowork |
 | 주 스킬 | [`synthesis-themes`](../../skills/synthesis-themes/SKILL.md) — 다건 통합·주제 추출 |
 | 필요 연결 | 업무 커넥터(MCP) |

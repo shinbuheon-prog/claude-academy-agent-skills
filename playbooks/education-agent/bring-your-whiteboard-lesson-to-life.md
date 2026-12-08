@@ -12,7 +12,7 @@ estimated_minutes: 14
 level: 입문
 source: https://academy.claude.com/ja/use-cases/bring-your-whiteboard-lesson-to-life
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 화이트보드 수업 살리기
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/bring-your-whiteboard-lesson-to-
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`education-agent`](../../agents/education-agent.md) |
+| 담당 에이전트 | [`education-agent`](../../agents/education-agent.md) — 교육 |
 | 실행 환경 | Claude 채팅 |
 | 주 스킬 | [`interactive-artifact`](../../skills/interactive-artifact/SKILL.md) — 인터랙티브 아티팩트 |
 | 필요 연결 | 없음(대화·업로드 파일만) |

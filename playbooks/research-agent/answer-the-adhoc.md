@@ -12,7 +12,7 @@ estimated_minutes: 10
 level: 입문
 source: https://academy.claude.com/ja/use-cases/answer-the-adhoc
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 즉석 데이터 질문 답변
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/answer-the-adhoc
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`research-agent`](../../agents/research-agent.md) |
+| 담당 에이전트 | [`research-agent`](../../agents/research-agent.md) — 리서치·데이터 |
 | 실행 환경 | Cowork |
 | 주 스킬 | [`data-analysis`](../../skills/data-analysis/SKILL.md) — 데이터 분석·시각화 |
 | 필요 연결 | 데이터 웨어하우스(SQL) |

@@ -3,7 +3,7 @@ name: source-verifier
 description: "출처 검증자. 숫자와 사실 주장을 원천과 대조해 확인/부분확인/근거부족/반박됨으로 판정한다."
 tools: Read, Grep, Glob, WebSearch, WebFetch
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 출처 검증자 (`source-verifier`)
 

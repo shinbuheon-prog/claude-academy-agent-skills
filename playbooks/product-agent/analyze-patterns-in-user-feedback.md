@@ -12,7 +12,7 @@ estimated_minutes: 15
 level: 입문
 source: https://academy.claude.com/ja/use-cases/analyze-patterns-in-user-feedback
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 사용자 피드백 패턴 분석
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/analyze-patterns-in-user-feedbac
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`product-agent`](../../agents/product-agent.md) |
+| 담당 에이전트 | [`product-agent`](../../agents/product-agent.md) — 제품 |
 | 실행 환경 | Claude 채팅 |
 | 주 스킬 | [`synthesis-themes`](../../skills/synthesis-themes/SKILL.md) — 다건 통합·주제 추출 |
 | 보조 스킬 | [`document-drafting`](../../skills/document-drafting/SKILL.md) |

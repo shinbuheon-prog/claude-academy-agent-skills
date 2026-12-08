@@ -12,7 +12,7 @@ estimated_minutes: 18
 level: 입문
 source: https://academy.claude.com/ja/use-cases/map-your-understanding-and-build-lessons-from-the-gaps
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 이해도를 지도화하고 빈틈으로 수업 만들기
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/map-your-understanding-and-build
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`personal-agent`](../../agents/personal-agent.md) |
+| 담당 에이전트 | [`personal-agent`](../../agents/personal-agent.md) — 개인 |
 | 실행 환경 | Claude 채팅 |
 | 주 스킬 | [`interactive-artifact`](../../skills/interactive-artifact/SKILL.md) — 인터랙티브 아티팩트 |
 | 필요 연결 | 없음(대화·업로드 파일만) |

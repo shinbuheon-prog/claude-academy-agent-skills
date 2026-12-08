@@ -12,7 +12,7 @@ estimated_minutes: 13
 level: 입문
 source: https://academy.claude.com/ja/use-cases/create-brand-assets
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 브랜드 자산 만들기
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/create-brand-assets
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`marketing-agent`](../../agents/marketing-agent.md) |
+| 담당 에이전트 | [`marketing-agent`](../../agents/marketing-agent.md) — 마케팅 |
 | 실행 환경 | Claude 채팅 |
 | 주 스킬 | [`content-voice`](../../skills/content-voice/SKILL.md) — 브랜드·문체 콘텐츠 |
 | 보조 스킬 | [`document-drafting`](../../skills/document-drafting/SKILL.md) |

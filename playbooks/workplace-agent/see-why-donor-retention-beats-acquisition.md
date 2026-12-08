@@ -12,7 +12,7 @@ estimated_minutes: 14
 level: 입문
 source: https://academy.claude.com/ja/use-cases/see-why-donor-retention-beats-acquisition
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 기부자 유지가 신규 확보보다 나은 이유
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/see-why-donor-retention-beats-ac
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`workplace-agent`](../../agents/workplace-agent.md) |
+| 담당 에이전트 | [`workplace-agent`](../../agents/workplace-agent.md) — 공통 업무 |
 | 실행 환경 | Claude 채팅 |
 | 주 스킬 | [`interactive-artifact`](../../skills/interactive-artifact/SKILL.md) — 인터랙티브 아티팩트 |
 | 필요 연결 | 없음(대화·업로드 파일만) |

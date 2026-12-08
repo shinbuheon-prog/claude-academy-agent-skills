@@ -12,7 +12,7 @@ estimated_minutes: 13
 level: 입문
 source: https://academy.claude.com/ja/use-cases/chart-your-data-before-you-commit
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 결론 전에 데이터 차트로 보기
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/chart-your-data-before-you-commi
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`education-agent`](../../agents/education-agent.md) |
+| 담당 에이전트 | [`education-agent`](../../agents/education-agent.md) — 교육 |
 | 실행 환경 | Claude 채팅 |
 | 주 스킬 | [`data-analysis`](../../skills/data-analysis/SKILL.md) — 데이터 분석·시각화 |
 | 필요 연결 | 없음(대화·업로드 파일만) |

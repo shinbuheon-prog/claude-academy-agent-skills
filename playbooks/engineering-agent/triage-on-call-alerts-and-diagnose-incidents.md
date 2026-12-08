@@ -12,7 +12,7 @@ estimated_minutes: 10
 level: 중급
 source: https://academy.claude.com/ja/use-cases/triage-on-call-alerts-and-diagnose-incidents
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 온콜 알림 분류와 장애 진단
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/triage-on-call-alerts-and-diagno
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`engineering-agent`](../../agents/engineering-agent.md) |
+| 담당 에이전트 | [`engineering-agent`](../../agents/engineering-agent.md) — 엔지니어링 |
 | 실행 환경 | Claude Tag |
 | 주 스킬 | [`triage-respond`](../../skills/triage-respond/SKILL.md) — 채널 분류·응답 |
 | 필요 연결 | 없음(대화·업로드 파일만) |

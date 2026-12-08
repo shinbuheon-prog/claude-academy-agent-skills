@@ -12,7 +12,7 @@ estimated_minutes: 16
 level: 입문
 source: https://academy.claude.com/ja/use-cases/verify-statistics-from-raw-data
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 원데이터로 통계 검증
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/verify-statistics-from-raw-data
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`research-agent`](../../agents/research-agent.md) |
+| 담당 에이전트 | [`research-agent`](../../agents/research-agent.md) — 리서치·데이터 |
 | 실행 환경 | Claude 채팅 |
 | 주 스킬 | [`data-analysis`](../../skills/data-analysis/SKILL.md) — 데이터 분석·시각화 |
 | 보조 스킬 | [`research-brief`](../../skills/research-brief/SKILL.md) |

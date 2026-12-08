@@ -1,0 +1,82 @@
+{
+  "id": "finance",
+  "name": "금융(자산운용)",
+  "description": "자산운용사(공모·사모 운용, 기관·리테일 영업)를 기준으로 부서와 1차 도입 유스케이스를 고른 프리셋. 증권·보험·은행은 이 프리셋을 복사해 부서와 유스케이스만 바꿔 쓴다.",
+  "assumptions": [
+    "부서 구성은 일반적인 자산운용사 기준의 가정이다. 고객사 조직도를 받으면 departments 의 이름과 담당 범위를 바꾼다.",
+    "Claude Enterprise(채팅·Cowork)를 기본 실행 환경으로 본다. Claude Tag·Claude in Chrome 유스케이스는 2단계로 미뤘다.",
+    "고객 데이터·운용 데이터는 고객사 커넥터(사내 DB, 문서 저장소)로만 연결한다고 가정한다."
+  ],
+  "departments": {
+    "investment-agent":      ["운용",              "포트폴리오 운용 지원 — 기업·종목 평가, 재무 모델, 투자 메모, 시나리오 분석"],
+    "research-agent":        ["리서치",            "기업·산업·시장 리서치, 데이터 검증, 리서치 자료 작성"],
+    "risk-compliance-agent": ["리스크·컴플라이언스", "규제 변경 대응, 내부통제 문서화, 감사 준비, 외부 위탁사 리스크 점검"],
+    "legal-agent":           ["법무",              "계약 검토·레드라인, NDA 분류, 실사 자료 검토"],
+    "sales-agent":           ["영업·마케팅",        "기관·판매사 영업 — 고객사 리서치, 미팅 준비, 제안 자료, 이탈 리스크 점검"],
+    "finance-ops-agent":     ["재무·경영지원",      "회사 결산·대사, 차이 분석, 경영진 보고"],
+    "operations-agent":      ["운영·IT",           "AI 사용 정책, 사내 문의 응답, 외부 업체 일괄 처리"],
+    "workplace-agent":       ["공통 업무",          "일일 브리핑, 주간 회의 준비, 논의 스레드 → 의사결정 문서"]
+  },
+  "phases": {
+    "1": "1단계 PoC — 효과를 빨리 보여줄 수 있고, 연결이 적게 필요한 유스케이스",
+    "2": "2단계 확대 — 사내 시스템 연결, 정기 실행(예약 작업), 채널 상주가 필요한 유스케이스"
+  },
+  "use_cases": {
+    "draft-investment-memos":                                  {"agent": "investment-agent", "phase": 1, "note": "운용역의 투자 검토 메모 초안. 결론·투자 판단은 운용역이 한다"},
+    "update-your-financial-model-after-earnings":              {"agent": "investment-agent", "phase": 1, "note": "커버리지 종목 실적 발표 후 모델 갱신"},
+    "build-financial-models":                                  {"agent": "investment-agent", "phase": 2},
+    "forecast-scenarios":                                      {"agent": "investment-agent", "phase": 2, "note": "금리·환율·경기 시나리오별 포트폴리오 영향"},
+    "evaluate-a-company-from-the-science-to-the-balance-sheet": {"agent": "investment-agent", "phase": 2, "note": "바이오·테크 등 기술 이해가 필요한 종목 평가"},
+
+    "size-a-market-using-your-research":                       {"agent": "research-agent", "phase": 1, "note": "산업 리포트 작성 전 시장 규모 산정"},
+    "verify-statistics-from-raw-data":                         {"agent": "research-agent", "phase": 1, "note": "외부 리포트·보도 수치를 원데이터로 재확인"},
+    "competitive-teardown":                                    {"agent": "research-agent", "phase": 2, "note": "커버리지 기업의 경쟁 구도 분석"},
+    "source-insights-from-your-tools-to-build-a-deck":         {"agent": "research-agent", "phase": 2, "note": "하우스뷰·운용 전략 회의 자료"},
+    "answer-the-adhoc":                                        {"agent": "research-agent", "phase": 2, "note": "사내 데이터 웨어하우스 즉석 질의"},
+
+    "regulatory-analysis":                                     {"agent": "risk-compliance-agent", "phase": 1, "note": "금융 규제 변경이 사내 규정·프로세스에 미치는 영향 정리"},
+    "prep-scattered-documents-for-a-compliance-audit":         {"agent": "risk-compliance-agent", "phase": 1, "note": "감독기관 검사·내부감사 대비 자료 정리"},
+    "sox-controls-doc":                                        {"agent": "risk-compliance-agent", "phase": 2, "note": "내부통제 절차 문서화"},
+    "vendor-risk-review":                                      {"agent": "risk-compliance-agent", "phase": 2, "note": "외부 위탁·IT 업체 리스크 점검"},
+
+    "contract-playbook-review":                                {"agent": "legal-agent", "phase": 1, "note": "판매사·위탁 계약을 사내 기준 대비 레드라인"},
+    "nda-review":                                              {"agent": "legal-agent", "phase": 2},
+    "data-room-diligence":                                     {"agent": "legal-agent", "phase": 2, "note": "대체투자·사모 딜 실사 자료 검토"},
+
+    "account-research-brief":                                  {"agent": "sales-agent", "phase": 1, "note": "연기금·공제회·판매사 등 기관 고객 미팅 전 브리프"},
+    "call-prep-sheet":                                         {"agent": "sales-agent", "phase": 2},
+    "create-a-sales-proposal-presentation":                    {"agent": "sales-agent", "phase": 2, "note": "기관 제안서(위탁운용·펀드 제안)"},
+    "renewal-risk-audit":                                      {"agent": "sales-agent", "phase": 2, "note": "위탁 계약 갱신·자금 이탈 리스크 점검"},
+
+    "explain-a-variance":                                      {"agent": "finance-ops-agent", "phase": 1, "note": "예산 대비 실적·운용보수 수익 차이 설명"},
+    "variance-exec-slides":                                    {"agent": "finance-ops-agent", "phase": 2},
+    "recon-journal-entries":                                   {"agent": "finance-ops-agent", "phase": 2},
+    "reconcile-transactions-across-your-accounts":             {"agent": "finance-ops-agent", "phase": 2},
+
+    "generate-an-ai-policy":                                   {"agent": "operations-agent", "phase": 1, "note": "도입 전제 조건 — 사내 AI 사용 기준"},
+    "answer-requests-in-the-it-help-channel":                  {"agent": "operations-agent", "phase": 2},
+    "process-batches-of-vendors-with-cowork":                  {"agent": "operations-agent", "phase": 2},
+
+    "build-a-daily-briefing-across-your-tools":                {"agent": "workplace-agent", "phase": 1, "note": "시장·사내 메일·일정 아침 브리핑"},
+    "week-ahead-prep":                                         {"agent": "workplace-agent", "phase": 2},
+    "thread-to-decision":                                      {"agent": "workplace-agent", "phase": 2, "note": "투자위원회·운용회의 논의 → 결정 기록"}
+  },
+  "connectors": {
+    "CRM(Salesforce/HubSpot)": "고객 관리 시스템(CRM)",
+    "데이터 웨어하우스(SQL)": "사내 운용·회계 DB",
+    "S&P Global": "시장·재무 데이터 서비스(S&P Global 등)"
+  },
+  "guardrails": [
+    "결과물은 내부 검토용 초안이다. 투자 판단·투자 권유·고객 안내 문구로 그대로 쓰지 않는다.",
+    "미공개 중요정보(MNPI)가 담긴 자료는 해당 업무 담당 에이전트만 다루고, 다른 부서 결과물에 옮기지 않는다.",
+    "고객 개인정보·계좌 정보는 요청 범위를 넘어 모으거나 결과물에 남기지 않는다.",
+    "수치·규정 인용은 원천과 대조(source-verifier)를 거친 뒤에만 보고서에 쓴다.",
+    "주문·매매·고객 대상 발송 같은 외부 실행은 하지 않는다. 초안까지만 만든다."
+  ],
+  "success_metrics": [
+    "유스케이스별 작업 시간 (도입 전 → 후)",
+    "초안 채택률 (수정 없이 / 일부 수정 / 폐기)",
+    "출처검증 판정 중 '근거부족·반박됨' 비율",
+    "월간 활성 사용자와 부서별 사용 건수"
+  ]
+}

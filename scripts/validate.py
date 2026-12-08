@@ -4,7 +4,9 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+REPO = Path(__file__).resolve().parent.parent
+# 인자 없으면 저장소 루트(기본 레퍼런스), 있으면 그 폴더(예: dist/finance)를 검사한다
+ROOT = (REPO / sys.argv[1]).resolve() if len(sys.argv) > 1 else REPO
 errors = []
 
 
@@ -43,9 +45,13 @@ for p in list((ROOT / "agents").glob("*.md")) + list((ROOT / "agents/quality").g
         errors.append(f"에이전트 프론트매터 오류: {p.relative_to(ROOT)}")
 
 catalog = json.loads((ROOT / "catalog/use-cases.json").read_text(encoding="utf-8"))
-raw = json.loads((ROOT / "data/academy-use-cases.raw.json").read_text(encoding="utf-8"))
-if len(catalog) != len(raw):
-    errors.append(f"카탈로그 {len(catalog)}건 ≠ 원천 {len(raw)}건")
+if ROOT == REPO:
+    expected = len(json.loads((REPO / "data/academy-use-cases.raw.json").read_text(encoding="utf-8")))
+else:
+    preset = json.loads((REPO / "industries" / ROOT.name / "preset.json").read_text(encoding="utf-8"))
+    expected = len(preset["use_cases"])
+if len(catalog) != expected:
+    errors.append(f"카탈로그 {len(catalog)}건 ≠ 기대 {expected}건")
 
 playbooks = list((ROOT / "playbooks").glob("*/*.md"))
 if len(playbooks) != len(catalog):
@@ -63,7 +69,8 @@ for p in playbooks:
 
 # 모든 Markdown 상대 링크가 실제 파일을 가리키는지
 link_re = re.compile(r"\]\(([^)#\s]+)(#[^)]*)?\)")
-md_files = [p for p in ROOT.rglob("*.md") if ".git" not in p.parts]
+md_files = [p for p in ROOT.rglob("*.md") if ".git" not in p.parts
+            and not (ROOT == REPO and "dist" in p.relative_to(REPO).parts)]
 n_links = 0
 for p in md_files:
     for m in link_re.finditer(p.read_text(encoding="utf-8")):

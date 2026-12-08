@@ -88,6 +88,10 @@ flowchart TB
 │   ├── use-cases.json / .csv    # 분류 결과 전체
 │   └── routing.json             # 오케스트레이터용 라우팅 표
 ├── data/academy-use-cases.raw.json  # 원천 데이터 (유스케이스 맵 대시보드와 동일)
+├── industries/<id>/             # 산업군 프리셋 (부서 구성·선정 유스케이스·가드레일·양식)
+│   ├── preset.json
+│   └── references/<skill>/      # 해당 산업용 양식 → 생성 시 스킬 references/ 로 복사
+├── dist/<id>/                   # 프리셋으로 만든 고객 전달본 (README가 도입 로드맵)
 ├── docs/
 │   ├── architecture.md          # 설계 결정과 근거
 │   ├── matrix.md                # 스킬 × 부서 / 스킬 × 실행 환경 교차표
@@ -101,17 +105,30 @@ flowchart TB
 ## 다시 만들기 · 검증
 
 ```bash
-python3 scripts/build.py      # taxonomy.py 를 바꾼 뒤 실행 → agents/ skills/ playbooks/ catalog/ docs/matrix.md 재생성
-python3 scripts/validate.py   # 프론트매터, 상대 링크, 플레이북↔스킬↔에이전트 참조 무결성 검사
+python3 scripts/build.py                  # 기본 레퍼런스(156건) 재생성
+python3 scripts/build.py --preset finance # 산업 프리셋 → dist/finance/ 생성
+python3 scripts/build.py --all            # 기본 + 모든 프리셋
+python3 scripts/validate.py               # 기본 레퍼런스 검사 (프론트매터, 상대 링크, 참조 무결성)
+python3 scripts/validate.py dist/finance  # 프리셋 결과물 검사
 ```
 
-`agents/`, `skills/`, `playbooks/`, `catalog/`, `docs/matrix.md`는 생성물입니다. 직접 고치지 말고 [`scripts/taxonomy.py`](scripts/taxonomy.py)를 고친 뒤 다시 생성하세요.
+`agents/`, `skills/`, `playbooks/`, `catalog/`, `docs/matrix.md`, `dist/`는 생성물입니다. 직접 고치지 말고 [`scripts/taxonomy.py`](scripts/taxonomy.py)나 `industries/<id>/preset.json`을 고친 뒤 다시 생성하세요.
+
+## 산업군 프리셋
+
+팔로우업 미팅에서 고객사 산업에 맞춘 도입 구성을 바로 보여주기 위한 장치입니다. 기본 레퍼런스는 그대로 두고, 프리셋 파일 하나로 **부서 재구성 · 유스케이스 선별 · 도입 단계 · 산업 규칙 · 산업 양식**을 덧씌워 `dist/<id>/`에 전달본을 만듭니다.
+
+| 프리셋 | 기준 | 유스케이스 | 결과물 |
+|---|---|---|---|
+| `finance` | 자산운용사 (부서 8개, 1단계 PoC 11건 + 2단계 20건, 양식 8종) | 31 | [`dist/finance/`](dist/finance/README.md) |
+
+새 산업군(제조, 공공, 유통 등)은 `industries/finance/`를 복사해 만듭니다. 절차는 [`docs/extending.md`](docs/extending.md)에 있습니다.
 
 ## 사용 방법
 
 1. **레퍼런스로 읽기** — 우리 조직의 AI 도입 설계를 할 때 "어느 업무가 어느 패턴인지"를 [`docs/matrix.md`](docs/matrix.md)와 플레이북에서 찾아 그대로 가져다 씁니다.
 2. **Claude Code 플러그인으로 불러오기** — 이 저장소를 플러그인으로 설치하면 에이전트와 코어 스킬이 등록됩니다. 플레이북은 에이전트가 필요할 때 읽는 참조 문서입니다.
-3. **고객 맞춤** — 고객사 부서 구조에 맞게 `taxonomy.DEPARTMENTS`를 바꾸고, 쓰지 않는 유스케이스는 원천 데이터에서 빼고 다시 생성합니다. 자세한 절차는 [`docs/extending.md`](docs/extending.md).
+3. **고객 맞춤** — 산업군 프리셋을 고르고, 고객사 조직도에 맞게 프리셋의 부서 이름만 바꿔 다시 생성합니다. 고객에게는 `dist/<id>/` 폴더만 전달합니다. 자세한 절차는 [`docs/extending.md`](docs/extending.md).
 
 ## 출처와 범위
 

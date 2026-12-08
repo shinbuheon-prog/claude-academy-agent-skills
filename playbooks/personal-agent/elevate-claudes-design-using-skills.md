@@ -12,7 +12,7 @@ estimated_minutes: 17
 level: 중급
 source: https://academy.claude.com/ja/use-cases/elevate-claudes-design-using-skills
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 스킬로 Claude 디자인 품질 올리기
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/elevate-claudes-design-using-ski
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`personal-agent`](../../agents/personal-agent.md) |
+| 담당 에이전트 | [`personal-agent`](../../agents/personal-agent.md) — 개인 |
 | 실행 환경 | Claude 채팅 |
 | 주 스킬 | [`content-voice`](../../skills/content-voice/SKILL.md) — 브랜드·문체 콘텐츠 |
 | 보조 스킬 | [`deck-and-report`](../../skills/deck-and-report/SKILL.md) |

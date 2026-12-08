@@ -12,7 +12,7 @@ estimated_minutes: 16
 level: 중급
 source: https://academy.claude.com/ja/use-cases/draft-a-credit-memo-from-spreads-and-statements-with-claude-for-excel
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # Excel로 크레딧 메모 작성
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/draft-a-credit-memo-from-spreads
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`finance-agent`](../../agents/finance-agent.md) |
+| 담당 에이전트 | [`finance-agent`](../../agents/finance-agent.md) — 재무 |
 | 실행 환경 | Cowork |
 | 주 스킬 | [`document-drafting`](../../skills/document-drafting/SKILL.md) — 문서 초안 작성 |
 | 필요 연결 | 업무 커넥터(MCP) |

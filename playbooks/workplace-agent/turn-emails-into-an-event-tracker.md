@@ -12,7 +12,7 @@ estimated_minutes: 15
 level: 입문
 source: https://academy.claude.com/ja/use-cases/turn-emails-into-an-event-tracker
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 메일을 이벤트 트래커로
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/turn-emails-into-an-event-tracke
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`workplace-agent`](../../agents/workplace-agent.md) |
+| 담당 에이전트 | [`workplace-agent`](../../agents/workplace-agent.md) — 공통 업무 |
 | 실행 환경 | Claude 채팅 |
 | 주 스킬 | [`reconciliation`](../../skills/reconciliation/SKILL.md) — 대사·추출 |
 | 필요 연결 | Gmail, 업무 커넥터(MCP) |

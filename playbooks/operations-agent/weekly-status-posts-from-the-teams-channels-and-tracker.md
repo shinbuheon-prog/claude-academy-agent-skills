@@ -12,7 +12,7 @@ estimated_minutes: 10
 level: 입문
 source: https://academy.claude.com/ja/use-cases/weekly-status-posts-from-the-teams-channels-and-tracker
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 채널과 트래커로 주간 현황 게시
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/weekly-status-posts-from-the-tea
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`operations-agent`](../../agents/operations-agent.md) |
+| 담당 에이전트 | [`operations-agent`](../../agents/operations-agent.md) — 운영 |
 | 실행 환경 | Claude Tag |
 | 주 스킬 | [`briefing-routine`](../../skills/briefing-routine/SKILL.md) — 정기 브리핑·루틴 |
 | 보조 스킬 | [`deck-and-report`](../../skills/deck-and-report/SKILL.md) |

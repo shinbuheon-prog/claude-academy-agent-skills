@@ -22,7 +22,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/brand-guidelines-skill",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "clickable-prototype",
@@ -49,7 +51,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/clickable-prototype",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "design-heuristic-audit",
@@ -76,7 +80,9 @@
     "minutes": 12,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/design-heuristic-audit",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "design-police",
@@ -101,7 +107,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/design-police",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "design-spec-from-threads",
@@ -128,7 +136,9 @@
     "minutes": 12,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/design-spec-from-threads",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "pattern-consistency-audit",
@@ -154,7 +164,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/pattern-consistency-audit",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "uxr-synthesis",
@@ -176,7 +188,9 @@
     "minutes": 12,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/uxr-synthesis",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "adapt-a-standard-textbook-page-to-every-reading-level",
@@ -200,7 +214,9 @@
     "minutes": 16,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/adapt-a-standard-textbook-page-to-every-reading-level",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "apply-a-formula-as-you-learn-it-in-chat-with-claude",
@@ -225,7 +241,9 @@
     "minutes": 14,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/apply-a-formula-as-you-learn-it-in-chat-with-claude",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "bring-your-whiteboard-lesson-to-life",
@@ -247,7 +265,9 @@
     "minutes": 14,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/bring-your-whiteboard-lesson-to-life",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "chart-your-data-before-you-commit",
@@ -269,7 +289,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/chart-your-data-before-you-commit",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "create-custom-course-materials",
@@ -291,7 +313,9 @@
     "minutes": 11,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/create-custom-course-materials",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "plan-your-career-path",
@@ -309,7 +333,9 @@
     "minutes": 17,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/plan-your-career-path",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "plan-your-syllabus-see-which-weeks-are-locked",
@@ -331,7 +357,9 @@
     "minutes": 11,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/plan-your-syllabus-see-which-weeks-are-locked",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "practice-case-interviews-with-feedback",
@@ -354,7 +382,9 @@
     "minutes": 14,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/practice-case-interviews-with-feedback",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "turn-research-into-presentations",
@@ -381,7 +411,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/turn-research-into-presentations",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "visualize-the-mechanism-behind-an-explanation-mid-chat",
@@ -403,7 +435,9 @@
     "minutes": 14,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/visualize-the-mechanism-behind-an-explanation-mid-chat",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "ask-the-company",
@@ -421,7 +455,9 @@
     "minutes": 11,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/ask-the-company",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "cloud-cost-anomalies",
@@ -444,7 +480,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/cloud-cost-anomalies",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "design-doc",
@@ -467,7 +505,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/design-doc",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "eng-performance-reviews",
@@ -491,7 +531,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/eng-performance-reviews",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "fix-a-reported-bug-with-a-draft-pr",
@@ -515,7 +557,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/fix-a-reported-bug-with-a-draft-pr",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "incident-postmortem",
@@ -540,7 +584,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/incident-postmortem",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "oncall-handoff-brief",
@@ -563,7 +609,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/oncall-handoff-brief",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "sprint-retro-handoff",
@@ -588,7 +636,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/sprint-retro-handoff",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "triage-on-call-alerts-and-diagnose-incidents",
@@ -611,7 +661,9 @@
     "minutes": 10,
     "level": "중급",
     "academy_url": "https://academy.claude.com/ja/use-cases/triage-on-call-alerts-and-diagnose-incidents",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "build-analysis-from-browser-charts-and-folder-data",
@@ -636,7 +688,9 @@
     "minutes": 14,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/build-analysis-from-browser-charts-and-folder-data",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "build-financial-models",
@@ -661,7 +715,9 @@
     "minutes": 18,
     "level": "중급",
     "academy_url": "https://academy.claude.com/ja/use-cases/build-financial-models",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "contract-to-ledger",
@@ -686,7 +742,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/contract-to-ledger",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "draft-a-credit-memo-from-spreads-and-statements-with-claude-for-excel",
@@ -710,7 +768,9 @@
     "minutes": 16,
     "level": "중급",
     "academy_url": "https://academy.claude.com/ja/use-cases/draft-a-credit-memo-from-spreads-and-statements-with-claude-for-excel",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "draft-investment-memos",
@@ -736,7 +796,9 @@
     "minutes": 16,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/draft-investment-memos",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "evaluate-a-company-from-the-science-to-the-balance-sheet",
@@ -761,7 +823,9 @@
     "minutes": 17,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/evaluate-a-company-from-the-science-to-the-balance-sheet",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "explain-a-variance",
@@ -785,7 +849,9 @@
     "minutes": 12,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/explain-a-variance",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "forecast-scenarios",
@@ -810,7 +876,9 @@
     "minutes": 11,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/forecast-scenarios",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "headcount-reconciliation",
@@ -835,7 +903,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/headcount-reconciliation",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "organize-your-business-finances",
@@ -860,7 +930,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/organize-your-business-finances",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "recon-journal-entries",
@@ -883,7 +955,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/recon-journal-entries",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "reconcile-transactions-across-your-accounts",
@@ -907,7 +981,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/reconcile-transactions-across-your-accounts",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "see-budget-futures-side-by-side",
@@ -931,7 +1007,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/see-budget-futures-side-by-side",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "sox-controls-doc",
@@ -953,7 +1031,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/sox-controls-doc",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "understand-and-extend-an-inherited-spreadsheet",
@@ -980,7 +1060,9 @@
     "minutes": 14,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/understand-and-extend-an-inherited-spreadsheet",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "update-your-financial-model-after-earnings",
@@ -1005,7 +1087,9 @@
     "minutes": 15,
     "level": "중급",
     "academy_url": "https://academy.claude.com/ja/use-cases/update-your-financial-model-after-earnings",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "validate-reserves-and-draft-filing-narrative-with-claude-for-excel",
@@ -1030,7 +1114,9 @@
     "minutes": 16,
     "level": "중급",
     "academy_url": "https://academy.claude.com/ja/use-cases/validate-reserves-and-draft-filing-narrative-with-claude-for-excel",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "variance-exec-slides",
@@ -1055,7 +1141,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/variance-exec-slides",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "contract-playbook-review",
@@ -1080,7 +1168,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/contract-playbook-review",
-    "academy_updated": "2026-05-20"
+    "academy_updated": "2026-05-20",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "contract-redlining-and-negotiation",
@@ -1105,7 +1195,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/contract-redlining-and-negotiation",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "data-room-diligence",
@@ -1128,7 +1220,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/data-room-diligence",
-    "academy_updated": "2026-05-20"
+    "academy_updated": "2026-05-20",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "legal-research-memo",
@@ -1154,7 +1248,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/legal-research-memo",
-    "academy_updated": "2026-05-20"
+    "academy_updated": "2026-05-20",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "nda-review",
@@ -1178,7 +1274,9 @@
     "minutes": 11,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/nda-review",
-    "academy_updated": "2026-05-20"
+    "academy_updated": "2026-05-20",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "organize-your-legal-workflows-using-projects",
@@ -1201,7 +1299,9 @@
     "minutes": 16,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/organize-your-legal-workflows-using-projects",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "outside-counsel-review",
@@ -1224,7 +1324,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/outside-counsel-review",
-    "academy_updated": "2026-05-20"
+    "academy_updated": "2026-05-20",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "prep-scattered-documents-for-a-compliance-audit",
@@ -1247,7 +1349,9 @@
     "minutes": 14,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/prep-scattered-documents-for-a-compliance-audit",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "regulatory-analysis",
@@ -1271,7 +1375,9 @@
     "minutes": 11,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/regulatory-analysis",
-    "academy_updated": "2026-05-20"
+    "academy_updated": "2026-05-20",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "track-discovery-timelines-and-analyze-patterns",
@@ -1294,7 +1400,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/track-discovery-timelines-and-analyze-patterns",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "ad-performance-recap",
@@ -1319,7 +1427,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/ad-performance-recap",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "adapt-content-across-platforms",
@@ -1341,7 +1451,9 @@
     "minutes": 14,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/adapt-content-across-platforms",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "analyze-campaign-performance",
@@ -1365,7 +1477,9 @@
     "minutes": 12,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/analyze-campaign-performance",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "analyze-fundraising-performance",
@@ -1390,7 +1504,9 @@
     "minutes": 17,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/analyze-fundraising-performance",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "audit-a-folder-of-visual-assets-against-your-guidelines",
@@ -1412,7 +1528,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/audit-a-folder-of-visual-assets-against-your-guidelines",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "build-customer-personas",
@@ -1436,7 +1554,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/build-customer-personas",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "campaign-brief",
@@ -1457,7 +1577,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/campaign-brief",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "competitor-comparison",
@@ -1485,7 +1607,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/competitor-comparison",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "create-brand-assets",
@@ -1509,7 +1633,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/create-brand-assets",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "on-brand-content",
@@ -1531,7 +1657,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/on-brand-content",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "package-your-brand-guidelines-in-a-skill",
@@ -1555,7 +1683,9 @@
     "minutes": 18,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/package-your-brand-guidelines-in-a-skill",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "repurpose-content",
@@ -1581,7 +1711,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/repurpose-content",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "answer-requests-in-the-it-help-channel",
@@ -1604,7 +1736,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/answer-requests-in-the-it-help-channel",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "create-a-volunteer-management-system",
@@ -1626,7 +1760,9 @@
     "minutes": 16,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/create-a-volunteer-management-system",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "meeting-notes-and-filed-tasks-from-a-call-transcript",
@@ -1651,7 +1787,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/meeting-notes-and-filed-tasks-from-a-call-transcript",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "meeting-prep-and-a-weekly-recap-in-your-dm-with-claude",
@@ -1677,7 +1815,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/meeting-prep-and-a-weekly-recap-in-your-dm-with-claude",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "process-batches-of-vendors-with-cowork",
@@ -1700,7 +1840,9 @@
     "minutes": 12,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/process-batches-of-vendors-with-cowork",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "support-incident-postmortem",
@@ -1722,7 +1864,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/support-incident-postmortem",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "vendor-negotiation",
@@ -1747,7 +1891,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/vendor-negotiation",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "vendor-risk-review",
@@ -1769,7 +1915,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/vendor-risk-review",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "watch-the-escalations-channel-and-page-only-for-p1",
@@ -1792,7 +1940,9 @@
     "minutes": 10,
     "level": "중급",
     "academy_url": "https://academy.claude.com/ja/use-cases/watch-the-escalations-channel-and-page-only-for-p1",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "weekly-status-posts-from-the-teams-channels-and-tracker",
@@ -1817,7 +1967,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/weekly-status-posts-from-the-teams-channels-and-tracker",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "workflow-improvement-planner",
@@ -1839,7 +1991,9 @@
     "minutes": 16,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/workflow-improvement-planner",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "create-new-hire-onboarding-guides",
@@ -1861,7 +2015,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/create-new-hire-onboarding-guides",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "engagement-survey-themes",
@@ -1883,7 +2039,9 @@
     "minutes": 11,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/engagement-survey-themes",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "interview-debrief",
@@ -1905,7 +2063,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/interview-debrief",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "offer-process",
@@ -1927,7 +2087,9 @@
     "minutes": 11,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/offer-process",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "open-new-role",
@@ -1950,7 +2112,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/open-new-role",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "performance-review-admin",
@@ -1975,7 +2139,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/performance-review-admin",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "build-a-custom-bucket-list-app",
@@ -1998,7 +2164,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/build-a-custom-bucket-list-app",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "build-interactive-diagram-tools",
@@ -2016,7 +2184,9 @@
     "minutes": 16,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/build-interactive-diagram-tools",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "compare-products-across-sites",
@@ -2042,7 +2212,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/compare-products-across-sites",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "create-a-custom-webpage",
@@ -2065,7 +2237,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/create-a-custom-webpage",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "create-a-daily-travel-itinerary",
@@ -2088,7 +2262,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/create-a-daily-travel-itinerary",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "create-digital-recipe-cards",
@@ -2111,7 +2287,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/create-digital-recipe-cards",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "create-health-and-exercise-notes",
@@ -2136,7 +2314,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/create-health-and-exercise-notes",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "debate-practice-with-feedback",
@@ -2158,7 +2338,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/debate-practice-with-feedback",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "design-a-local-foraging-guide",
@@ -2183,7 +2365,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/design-a-local-foraging-guide",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "elevate-claudes-design-using-skills",
@@ -2207,7 +2391,9 @@
     "minutes": 17,
     "level": "중급",
     "academy_url": "https://academy.claude.com/ja/use-cases/elevate-claudes-design-using-skills",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "map-your-understanding-and-build-lessons-from-the-gaps",
@@ -2230,7 +2416,9 @@
     "minutes": 18,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/map-your-understanding-and-build-lessons-from-the-gaps",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "organize-files-by-whats-in-them",
@@ -2254,7 +2442,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/organize-files-by-whats-in-them",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "organize-files-in-google-drive",
@@ -2279,7 +2469,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/organize-files-in-google-drive",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "research-and-compare-travel-destinations",
@@ -2306,7 +2498,9 @@
     "minutes": 16,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/research-and-compare-travel-destinations",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "stress-test-your-financial-plan-across-scenarios",
@@ -2331,7 +2525,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/stress-test-your-financial-plan-across-scenarios",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "thoughtful-gift-giving-with-claude",
@@ -2354,7 +2550,9 @@
     "minutes": 16,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/thoughtful-gift-giving-with-claude",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "turn-inspiration-to-design-plans",
@@ -2379,7 +2577,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/turn-inspiration-to-design-plans",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "turn-text-threads-to-researched-notes",
@@ -2404,7 +2604,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/turn-text-threads-to-researched-notes",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "analyze-patterns-in-user-feedback",
@@ -2431,7 +2633,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/analyze-patterns-in-user-feedback",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "competitive-teardown",
@@ -2453,7 +2657,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/competitive-teardown",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "feedback-synthesis",
@@ -2477,7 +2683,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/feedback-synthesis",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "launch-readiness",
@@ -2502,7 +2710,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/launch-readiness",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "metrics-narrative",
@@ -2525,7 +2735,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/metrics-narrative",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "prd-from-a-one-pager",
@@ -2547,7 +2759,9 @@
     "minutes": 6,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/prd-from-a-one-pager",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "pull-metrics-from-analytics-dashboards",
@@ -2574,7 +2788,9 @@
     "minutes": 12,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/pull-metrics-from-analytics-dashboards",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "answer-the-adhoc",
@@ -2599,7 +2815,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/answer-the-adhoc",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "chart-a-metric-from-your-data-warehouse",
@@ -2625,7 +2843,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/chart-a-metric-from-your-data-warehouse",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "map-your-lit-review-mid-conversation",
@@ -2649,7 +2869,9 @@
     "minutes": 14,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/map-your-lit-review-mid-conversation",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "plan-your-literature-review",
@@ -2667,7 +2889,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/plan-your-literature-review",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "surface-themes-from-all-your-feedback-channels",
@@ -2692,7 +2916,9 @@
     "minutes": 14,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/surface-themes-from-all-your-feedback-channels",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "turn-transit-time-into-research-time",
@@ -2715,7 +2941,9 @@
     "minutes": 19,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/turn-transit-time-into-research-time",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "verify-statistics-from-raw-data",
@@ -2739,7 +2967,9 @@
     "minutes": 16,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/verify-statistics-from-raw-data",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "work-through-grant-options-in-chat-with-claude",
@@ -2763,7 +2993,9 @@
     "minutes": 14,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/work-through-grant-options-in-chat-with-claude",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "account-research-brief",
@@ -2787,7 +3019,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/account-research-brief",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "account-tracking",
@@ -2811,7 +3045,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/account-tracking",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "build-a-battle-card-library",
@@ -2838,7 +3074,9 @@
     "minutes": 12,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/build-a-battle-card-library",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "call-prep-sheet",
@@ -2865,7 +3103,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/call-prep-sheet",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "create-a-sales-proposal-presentation",
@@ -2892,7 +3132,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/create-a-sales-proposal-presentation",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "create-sales-reports",
@@ -2920,7 +3162,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/create-sales-reports",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "log-sales-calls-to-your-crm",
@@ -2946,7 +3190,9 @@
     "minutes": 12,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/log-sales-calls-to-your-crm",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "pipeline-review",
@@ -2973,7 +3219,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/pipeline-review",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "prepare-for-sales-deals",
@@ -2998,7 +3246,9 @@
     "minutes": 14,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/prepare-for-sales-deals",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "pull-deal-and-account-state",
@@ -3022,7 +3272,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/pull-deal-and-account-state",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "renewal-risk-audit",
@@ -3046,7 +3298,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/renewal-risk-audit",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "transcript-themes",
@@ -3068,7 +3322,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/transcript-themes",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "build-a-daily-briefing-across-your-tools",
@@ -3092,7 +3348,9 @@
     "minutes": 14,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/build-a-daily-briefing-across-your-tools",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "clean-up-promotional-emails",
@@ -3119,7 +3377,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/clean-up-promotional-emails",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "compare-and-analyze-competing-options",
@@ -3142,7 +3402,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/compare-and-analyze-competing-options",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "create-a-company-newsletter",
@@ -3168,7 +3430,9 @@
     "minutes": 12,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/create-a-company-newsletter",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "create-a-process-flowchart",
@@ -3192,7 +3456,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/create-a-process-flowchart",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "create-interactive-pdf-forms",
@@ -3214,7 +3480,9 @@
     "minutes": 14,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/create-interactive-pdf-forms",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "develop-a-program-toolkit",
@@ -3237,7 +3505,9 @@
     "minutes": 16,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/develop-a-program-toolkit",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "explore-what-claude-can-do-for-you",
@@ -3259,7 +3529,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/explore-what-claude-can-do-for-you",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "generate-an-ai-policy",
@@ -3281,7 +3553,9 @@
     "minutes": 17,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/generate-an-ai-policy",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "generate-project-status-reports",
@@ -3307,7 +3581,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/generate-project-status-reports",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "genomic-data-analysis",
@@ -3325,7 +3601,9 @@
     "minutes": 12,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/genomic-data-analysis",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "grant-proposal-assembly-line",
@@ -3348,7 +3626,9 @@
     "minutes": 20,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/grant-proposal-assembly-line",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "message-sweep",
@@ -3377,7 +3657,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/message-sweep",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "morning-evening",
@@ -3402,7 +3684,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/morning-evening",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "my-voice",
@@ -3424,7 +3708,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/my-voice",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "preclinical-study-analysis",
@@ -3442,7 +3728,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/preclinical-study-analysis",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "prepare-and-plan-from-your-calendar",
@@ -3471,7 +3759,9 @@
     "minutes": 12,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/prepare-and-plan-from-your-calendar",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "quickly-prep-for-your-week",
@@ -3496,7 +3786,9 @@
     "minutes": 17,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/quickly-prep-for-your-week",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "see-what-your-campaign-goal-actually-requires",
@@ -3519,7 +3811,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/see-what-your-campaign-goal-actually-requires",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "see-why-donor-retention-beats-acquisition",
@@ -3541,7 +3835,9 @@
     "minutes": 14,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/see-why-donor-retention-beats-acquisition",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "see-your-theory-of-change-in-chat-with-claude",
@@ -3566,7 +3862,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/see-your-theory-of-change-in-chat-with-claude",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "size-a-market-using-your-research",
@@ -3591,7 +3889,9 @@
     "minutes": 13,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/size-a-market-using-your-research",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "source-insights-from-your-tools-to-build-a-deck",
@@ -3618,7 +3918,9 @@
     "minutes": 17,
     "level": "중급",
     "academy_url": "https://academy.claude.com/ja/use-cases/source-insights-from-your-tools-to-build-a-deck",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "thread-to-decision",
@@ -3643,7 +3945,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/thread-to-decision",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "turn-emails-into-an-event-tracker",
@@ -3669,7 +3973,9 @@
     "minutes": 15,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/turn-emails-into-an-event-tracker",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "visualize-program-data",
@@ -3695,7 +4001,9 @@
     "minutes": 17,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/visualize-program-data",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "week-ahead-prep",
@@ -3721,7 +4029,9 @@
     "minutes": 10,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/week-ahead-prep",
-    "academy_updated": "2026-05-04"
+    "academy_updated": "2026-05-04",
+    "phase": null,
+    "note": ""
   },
   {
     "slug": "write-an-impact-report",
@@ -3745,6 +4055,8 @@
     "minutes": 16,
     "level": "입문",
     "academy_url": "https://academy.claude.com/ja/use-cases/write-an-impact-report",
-    "academy_updated": null
+    "academy_updated": null,
+    "phase": null,
+    "note": ""
   }
 ]

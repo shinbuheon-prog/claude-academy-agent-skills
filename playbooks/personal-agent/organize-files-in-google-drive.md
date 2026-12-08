@@ -12,7 +12,7 @@ estimated_minutes: 15
 level: 입문
 source: https://academy.claude.com/ja/use-cases/organize-files-in-google-drive
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # Google Drive 파일 정리
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/organize-files-in-google-drive
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`personal-agent`](../../agents/personal-agent.md) |
+| 담당 에이전트 | [`personal-agent`](../../agents/personal-agent.md) — 개인 |
 | 실행 환경 | Claude in Chrome |
 | 주 스킬 | [`browser-operations`](../../skills/browser-operations/SKILL.md) — 브라우저·파일 조작 |
 | 필요 연결 | Google Drive, Claude in Chrome |

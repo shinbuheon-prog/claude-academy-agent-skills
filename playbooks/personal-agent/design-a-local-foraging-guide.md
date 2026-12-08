@@ -12,7 +12,7 @@ estimated_minutes: 13
 level: 입문
 source: https://academy.claude.com/ja/use-cases/design-a-local-foraging-guide
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 지역 채집 가이드 설계
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/design-a-local-foraging-guide
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`personal-agent`](../../agents/personal-agent.md) |
+| 담당 에이전트 | [`personal-agent`](../../agents/personal-agent.md) — 개인 |
 | 실행 환경 | Claude 채팅 |
 | 주 스킬 | [`interactive-artifact`](../../skills/interactive-artifact/SKILL.md) — 인터랙티브 아티팩트 |
 | 보조 스킬 | [`document-drafting`](../../skills/document-drafting/SKILL.md) |

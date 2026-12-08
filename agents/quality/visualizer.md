@@ -3,7 +3,7 @@ name: visualizer
 description: "시각화 담당. 핵심 메시지를 고객이 한눈에 이해하는 도식·차트로 바꾼다."
 tools: Read, Grep, Glob, WebSearch, WebFetch
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 시각화 담당 (`visualizer`)
 

@@ -3,7 +3,7 @@ name: editor
 description: "편집자. 레이아웃과 논리 구성, 길이, 용어를 독자 기준으로 정리한다."
 tools: Read, Grep, Glob, WebSearch, WebFetch
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 편집자 (`editor`)
 

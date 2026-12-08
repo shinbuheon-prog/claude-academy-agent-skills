@@ -1,0 +1,32 @@
+﻿slug,title,dept,agent,phase,note,surface,primary_skill,secondary_skills,connectors,minutes,level,academy_url
+explain-a-variance,차이 설명하기,재무,finance-ops-agent,1,예산 대비 실적·운용보수 수익 차이 설명,cowork,data-analysis,,업무 커넥터(MCP),12,입문,https://academy.claude.com/ja/use-cases/explain-a-variance
+recon-journal-entries,분개 대사와 작성,재무,finance-ops-agent,2,,cowork,reconciliation,,,10,입문,https://academy.claude.com/ja/use-cases/recon-journal-entries
+reconcile-transactions-across-your-accounts,계좌 간 거래 대사,재무,finance-ops-agent,2,,cowork,reconciliation,,로컬 폴더,13,입문,https://academy.claude.com/ja/use-cases/reconcile-transactions-across-your-accounts
+variance-exec-slides,차이 분석을 경영진 슬라이드로,재무,finance-ops-agent,2,,cowork,deck-and-report,data-analysis,,10,입문,https://academy.claude.com/ja/use-cases/variance-exec-slides
+draft-investment-memos,투자 메모 작성,재무,investment-agent,1,운용역의 투자 검토 메모 초안. 결론·투자 판단은 운용역이 한다,chat,document-drafting,research-brief,업무 커넥터(MCP),16,입문,https://academy.claude.com/ja/use-cases/draft-investment-memos
+update-your-financial-model-after-earnings,실적 발표 후 재무 모델 업데이트,재무,investment-agent,1,커버리지 종목 실적 발표 후 모델 갱신,cowork,financial-modeling,,시장·재무 데이터 서비스(S&P Global 등),15,중급,https://academy.claude.com/ja/use-cases/update-your-financial-model-after-earnings
+build-financial-models,재무 모델 구축,재무,investment-agent,2,,chat,financial-modeling,,Excel,18,중급,https://academy.claude.com/ja/use-cases/build-financial-models
+evaluate-a-company-from-the-science-to-the-balance-sheet,과학부터 재무제표까지 기업 평가,재무,investment-agent,2,바이오·테크 등 기술 이해가 필요한 종목 평가,chat,research-brief,document-review,,17,입문,https://academy.claude.com/ja/use-cases/evaluate-a-company-from-the-science-to-the-balance-sheet
+forecast-scenarios,예측과 시나리오 모델링,재무,investment-agent,2,금리·환율·경기 시나리오별 포트폴리오 영향,cowork,financial-modeling,,스프레드시트,11,입문,https://academy.claude.com/ja/use-cases/forecast-scenarios
+contract-playbook-review,계약서 레드라인,법무,legal-agent,1,판매사·위탁 계약을 사내 기준 대비 레드라인,cowork,document-review,,업무 커넥터(MCP),13,입문,https://academy.claude.com/ja/use-cases/contract-playbook-review
+data-room-diligence,M&A 실사,법무,legal-agent,2,대체투자·사모 딜 실사 자료 검토,cowork,document-review,,,13,입문,https://academy.claude.com/ja/use-cases/data-room-diligence
+nda-review,대량 NDA 분류,법무,legal-agent,2,,cowork,document-review,,업무 커넥터(MCP),11,입문,https://academy.claude.com/ja/use-cases/nda-review
+generate-an-ai-policy,AI 정책 만들기,공통,operations-agent,1,도입 전제 조건 — 사내 AI 사용 기준,chat,document-drafting,,,17,입문,https://academy.claude.com/ja/use-cases/generate-an-ai-policy
+answer-requests-in-the-it-help-channel,IT 헬프 채널 요청 응답,운영,operations-agent,2,,tag,triage-respond,,,10,입문,https://academy.claude.com/ja/use-cases/answer-requests-in-the-it-help-channel
+process-batches-of-vendors-with-cowork,Cowork로 벤더 일괄 처리,운영,operations-agent,2,,cowork,browser-operations,,,12,입문,https://academy.claude.com/ja/use-cases/process-batches-of-vendors-with-cowork
+size-a-market-using-your-research,조사로 시장 규모 산정,공통,research-agent,1,산업 리포트 작성 전 시장 규모 산정,cowork,research-brief,document-drafting,,13,입문,https://academy.claude.com/ja/use-cases/size-a-market-using-your-research
+verify-statistics-from-raw-data,원데이터로 통계 검증,리서치,research-agent,1,외부 리포트·보도 수치를 원데이터로 재확인,chat,data-analysis,research-brief,,16,입문,https://academy.claude.com/ja/use-cases/verify-statistics-from-raw-data
+answer-the-adhoc,즉석 데이터 질문 답변,데이터,research-agent,2,사내 데이터 웨어하우스 즉석 질의,cowork,data-analysis,,사내 운용·회계 DB,10,입문,https://academy.claude.com/ja/use-cases/answer-the-adhoc
+competitive-teardown,경쟁 분석과 포지셔닝 갭,제품,research-agent,2,커버리지 기업의 경쟁 구도 분석,cowork,research-brief,,,10,입문,https://academy.claude.com/ja/use-cases/competitive-teardown
+source-insights-from-your-tools-to-build-a-deck,도구에서 인사이트를 모아 덱 만들기,공통,research-agent,2,하우스뷰·운용 전략 회의 자료,cowork,deck-and-report,synthesis-themes,업무 커넥터(MCP),17,중급,https://academy.claude.com/ja/use-cases/source-insights-from-your-tools-to-build-a-deck
+prep-scattered-documents-for-a-compliance-audit,컴플라이언스 감사용 문서 정리,법무,risk-compliance-agent,1,감독기관 검사·내부감사 대비 자료 정리,cowork,document-review,,,14,입문,https://academy.claude.com/ja/use-cases/prep-scattered-documents-for-a-compliance-audit
+regulatory-analysis,규제와 컴플라이언스,법무,risk-compliance-agent,1,금융 규제 변경이 사내 규정·프로세스에 미치는 영향 정리,cowork,document-review,,업무 커넥터(MCP),11,입문,https://academy.claude.com/ja/use-cases/regulatory-analysis
+sox-controls-doc,SOX·내부통제 문서화,재무,risk-compliance-agent,2,내부통제 절차 문서화,cowork,document-drafting,,,10,입문,https://academy.claude.com/ja/use-cases/sox-controls-doc
+vendor-risk-review,벤더 리스크 리뷰,운영,risk-compliance-agent,2,외부 위탁·IT 업체 리스크 점검,cowork,document-review,,,10,입문,https://academy.claude.com/ja/use-cases/vendor-risk-review
+account-research-brief,아카운트 리서치,영업,sales-agent,1,연기금·공제회·판매사 등 기관 고객 미팅 전 브리프,cowork,research-brief,,고객 관리 시스템(CRM),10,입문,https://academy.claude.com/ja/use-cases/account-research-brief
+call-prep-sheet,상담 준비,영업,sales-agent,2,,cowork,research-brief,,고객 관리 시스템(CRM) | 업무 커넥터(MCP) | 로컬 폴더,10,입문,https://academy.claude.com/ja/use-cases/call-prep-sheet
+create-a-sales-proposal-presentation,영업 제안 발표 자료 만들기,영업,sales-agent,2,기관 제안서(위탁운용·펀드 제안),chat,deck-and-report,document-drafting,Google Drive,13,입문,https://academy.claude.com/ja/use-cases/create-a-sales-proposal-presentation
+renewal-risk-audit,갱신 리스크 감사,영업,sales-agent,2,위탁 계약 갱신·자금 이탈 리스크 점검,cowork,document-review,,고객 관리 시스템(CRM),13,입문,https://academy.claude.com/ja/use-cases/renewal-risk-audit
+build-a-daily-briefing-across-your-tools,여러 도구를 묶은 일일 브리핑,공통,workplace-agent,1,시장·사내 메일·일정 아침 브리핑,cowork,briefing-routine,,업무 커넥터(MCP),14,입문,https://academy.claude.com/ja/use-cases/build-a-daily-briefing-across-your-tools
+thread-to-decision,스레드에서 의사결정 문서로,공통,workplace-agent,2,투자위원회·운용회의 논의 → 결정 기록,cowork,synthesis-themes,,업무 커넥터(MCP),10,입문,https://academy.claude.com/ja/use-cases/thread-to-decision
+week-ahead-prep,다음 주 회의 미리 준비,공통,workplace-agent,2,,cowork,briefing-routine,research-brief,캘린더,10,입문,https://academy.claude.com/ja/use-cases/week-ahead-prep

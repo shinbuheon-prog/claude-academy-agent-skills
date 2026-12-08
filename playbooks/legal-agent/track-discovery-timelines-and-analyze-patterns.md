@@ -12,7 +12,7 @@ estimated_minutes: 15
 level: 입문
 source: https://academy.claude.com/ja/use-cases/track-discovery-timelines-and-analyze-patterns
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 디스커버리 타임라인 추적과 패턴 분석
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/track-discovery-timelines-and-an
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`legal-agent`](../../agents/legal-agent.md) |
+| 담당 에이전트 | [`legal-agent`](../../agents/legal-agent.md) — 법무 |
 | 실행 환경 | Claude 채팅 |
 | 주 스킬 | [`synthesis-themes`](../../skills/synthesis-themes/SKILL.md) — 다건 통합·주제 추출 |
 | 필요 연결 | 없음(대화·업로드 파일만) |

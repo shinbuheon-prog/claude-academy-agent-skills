@@ -12,7 +12,7 @@ estimated_minutes: 10
 level: 입문
 source: https://academy.claude.com/ja/use-cases/vendor-negotiation
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 벤더 협상 준비
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/vendor-negotiation
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`operations-agent`](../../agents/operations-agent.md) |
+| 담당 에이전트 | [`operations-agent`](../../agents/operations-agent.md) — 운영 |
 | 실행 환경 | Cowork |
 | 주 스킬 | [`research-brief`](../../skills/research-brief/SKILL.md) — 리서치 브리프 |
 | 보조 스킬 | [`document-review`](../../skills/document-review/SKILL.md) |

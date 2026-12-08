@@ -1,0 +1,219 @@
+{
+  "explain-a-variance": {
+    "agent": "finance-ops-agent",
+    "skill": "data-analysis",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-ops-agent/explain-a-variance.md",
+    "phase": 1
+  },
+  "recon-journal-entries": {
+    "agent": "finance-ops-agent",
+    "skill": "reconciliation",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-ops-agent/recon-journal-entries.md",
+    "phase": 2
+  },
+  "reconcile-transactions-across-your-accounts": {
+    "agent": "finance-ops-agent",
+    "skill": "reconciliation",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-ops-agent/reconcile-transactions-across-your-accounts.md",
+    "phase": 2
+  },
+  "variance-exec-slides": {
+    "agent": "finance-ops-agent",
+    "skill": "deck-and-report",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-ops-agent/variance-exec-slides.md",
+    "phase": 2
+  },
+  "draft-investment-memos": {
+    "agent": "investment-agent",
+    "skill": "document-drafting",
+    "surface": "chat",
+    "playbook": "playbooks/investment-agent/draft-investment-memos.md",
+    "phase": 1
+  },
+  "update-your-financial-model-after-earnings": {
+    "agent": "investment-agent",
+    "skill": "financial-modeling",
+    "surface": "cowork",
+    "playbook": "playbooks/investment-agent/update-your-financial-model-after-earnings.md",
+    "phase": 1
+  },
+  "build-financial-models": {
+    "agent": "investment-agent",
+    "skill": "financial-modeling",
+    "surface": "chat",
+    "playbook": "playbooks/investment-agent/build-financial-models.md",
+    "phase": 2
+  },
+  "evaluate-a-company-from-the-science-to-the-balance-sheet": {
+    "agent": "investment-agent",
+    "skill": "research-brief",
+    "surface": "chat",
+    "playbook": "playbooks/investment-agent/evaluate-a-company-from-the-science-to-the-balance-sheet.md",
+    "phase": 2
+  },
+  "forecast-scenarios": {
+    "agent": "investment-agent",
+    "skill": "financial-modeling",
+    "surface": "cowork",
+    "playbook": "playbooks/investment-agent/forecast-scenarios.md",
+    "phase": 2
+  },
+  "contract-playbook-review": {
+    "agent": "legal-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/legal-agent/contract-playbook-review.md",
+    "phase": 1
+  },
+  "data-room-diligence": {
+    "agent": "legal-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/legal-agent/data-room-diligence.md",
+    "phase": 2
+  },
+  "nda-review": {
+    "agent": "legal-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/legal-agent/nda-review.md",
+    "phase": 2
+  },
+  "generate-an-ai-policy": {
+    "agent": "operations-agent",
+    "skill": "document-drafting",
+    "surface": "chat",
+    "playbook": "playbooks/operations-agent/generate-an-ai-policy.md",
+    "phase": 1
+  },
+  "answer-requests-in-the-it-help-channel": {
+    "agent": "operations-agent",
+    "skill": "triage-respond",
+    "surface": "tag",
+    "playbook": "playbooks/operations-agent/answer-requests-in-the-it-help-channel.md",
+    "phase": 2
+  },
+  "process-batches-of-vendors-with-cowork": {
+    "agent": "operations-agent",
+    "skill": "browser-operations",
+    "surface": "cowork",
+    "playbook": "playbooks/operations-agent/process-batches-of-vendors-with-cowork.md",
+    "phase": 2
+  },
+  "size-a-market-using-your-research": {
+    "agent": "research-agent",
+    "skill": "research-brief",
+    "surface": "cowork",
+    "playbook": "playbooks/research-agent/size-a-market-using-your-research.md",
+    "phase": 1
+  },
+  "verify-statistics-from-raw-data": {
+    "agent": "research-agent",
+    "skill": "data-analysis",
+    "surface": "chat",
+    "playbook": "playbooks/research-agent/verify-statistics-from-raw-data.md",
+    "phase": 1
+  },
+  "answer-the-adhoc": {
+    "agent": "research-agent",
+    "skill": "data-analysis",
+    "surface": "cowork",
+    "playbook": "playbooks/research-agent/answer-the-adhoc.md",
+    "phase": 2
+  },
+  "competitive-teardown": {
+    "agent": "research-agent",
+    "skill": "research-brief",
+    "surface": "cowork",
+    "playbook": "playbooks/research-agent/competitive-teardown.md",
+    "phase": 2
+  },
+  "source-insights-from-your-tools-to-build-a-deck": {
+    "agent": "research-agent",
+    "skill": "deck-and-report",
+    "surface": "cowork",
+    "playbook": "playbooks/research-agent/source-insights-from-your-tools-to-build-a-deck.md",
+    "phase": 2
+  },
+  "prep-scattered-documents-for-a-compliance-audit": {
+    "agent": "risk-compliance-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/risk-compliance-agent/prep-scattered-documents-for-a-compliance-audit.md",
+    "phase": 1
+  },
+  "regulatory-analysis": {
+    "agent": "risk-compliance-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/risk-compliance-agent/regulatory-analysis.md",
+    "phase": 1
+  },
+  "sox-controls-doc": {
+    "agent": "risk-compliance-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/risk-compliance-agent/sox-controls-doc.md",
+    "phase": 2
+  },
+  "vendor-risk-review": {
+    "agent": "risk-compliance-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/risk-compliance-agent/vendor-risk-review.md",
+    "phase": 2
+  },
+  "account-research-brief": {
+    "agent": "sales-agent",
+    "skill": "research-brief",
+    "surface": "cowork",
+    "playbook": "playbooks/sales-agent/account-research-brief.md",
+    "phase": 1
+  },
+  "call-prep-sheet": {
+    "agent": "sales-agent",
+    "skill": "research-brief",
+    "surface": "cowork",
+    "playbook": "playbooks/sales-agent/call-prep-sheet.md",
+    "phase": 2
+  },
+  "create-a-sales-proposal-presentation": {
+    "agent": "sales-agent",
+    "skill": "deck-and-report",
+    "surface": "chat",
+    "playbook": "playbooks/sales-agent/create-a-sales-proposal-presentation.md",
+    "phase": 2
+  },
+  "renewal-risk-audit": {
+    "agent": "sales-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/sales-agent/renewal-risk-audit.md",
+    "phase": 2
+  },
+  "build-a-daily-briefing-across-your-tools": {
+    "agent": "workplace-agent",
+    "skill": "briefing-routine",
+    "surface": "cowork",
+    "playbook": "playbooks/workplace-agent/build-a-daily-briefing-across-your-tools.md",
+    "phase": 1
+  },
+  "thread-to-decision": {
+    "agent": "workplace-agent",
+    "skill": "synthesis-themes",
+    "surface": "cowork",
+    "playbook": "playbooks/workplace-agent/thread-to-decision.md",
+    "phase": 2
+  },
+  "week-ahead-prep": {
+    "agent": "workplace-agent",
+    "skill": "briefing-routine",
+    "surface": "cowork",
+    "playbook": "playbooks/workplace-agent/week-ahead-prep.md",
+    "phase": 2
+  }
+}

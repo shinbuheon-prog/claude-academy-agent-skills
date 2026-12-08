@@ -12,7 +12,7 @@ estimated_minutes: 13
 level: 입문
 source: https://academy.claude.com/ja/use-cases/clickable-prototype
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 실제 컴포넌트로 만든 클릭 프로토타입
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/clickable-prototype
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`design-agent`](../../agents/design-agent.md) |
+| 담당 에이전트 | [`design-agent`](../../agents/design-agent.md) — 디자인 |
 | 실행 환경 | Cowork |
 | 주 스킬 | [`interactive-artifact`](../../skills/interactive-artifact/SKILL.md) — 인터랙티브 아티팩트 |
 | 보조 스킬 | [`document-drafting`](../../skills/document-drafting/SKILL.md) |

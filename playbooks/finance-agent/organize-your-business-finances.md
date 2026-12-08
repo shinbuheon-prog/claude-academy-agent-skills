@@ -12,7 +12,7 @@ estimated_minutes: 13
 level: 입문
 source: https://academy.claude.com/ja/use-cases/organize-your-business-finances
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 사업 재무 정리
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/organize-your-business-finances
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`finance-agent`](../../agents/finance-agent.md) |
+| 담당 에이전트 | [`finance-agent`](../../agents/finance-agent.md) — 재무 |
 | 실행 환경 | Claude 채팅 |
 | 주 스킬 | [`reconciliation`](../../skills/reconciliation/SKILL.md) — 대사·추출 |
 | 필요 연결 | 스프레드시트 |

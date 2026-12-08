@@ -12,7 +12,7 @@ estimated_minutes: 10
 level: 입문
 source: https://academy.claude.com/ja/use-cases/variance-exec-slides
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 차이 분석을 경영진 슬라이드로
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/variance-exec-slides
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`finance-agent`](../../agents/finance-agent.md) |
+| 담당 에이전트 | [`finance-agent`](../../agents/finance-agent.md) — 재무 |
 | 실행 환경 | Cowork |
 | 주 스킬 | [`deck-and-report`](../../skills/deck-and-report/SKILL.md) — 발표 자료·정기 리포트 |
 | 보조 스킬 | [`data-analysis`](../../skills/data-analysis/SKILL.md) |

@@ -12,7 +12,7 @@ estimated_minutes: 10
 level: 입문
 source: https://academy.claude.com/ja/use-cases/competitor-comparison
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 경쟁 비교 문서 작성
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/competitor-comparison
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`marketing-agent`](../../agents/marketing-agent.md) |
+| 담당 에이전트 | [`marketing-agent`](../../agents/marketing-agent.md) — 마케팅 |
 | 실행 환경 | Cowork |
 | 주 스킬 | [`document-drafting`](../../skills/document-drafting/SKILL.md) — 문서 초안 작성 |
 | 보조 스킬 | [`deck-and-report`](../../skills/deck-and-report/SKILL.md), [`research-brief`](../../skills/research-brief/SKILL.md) |

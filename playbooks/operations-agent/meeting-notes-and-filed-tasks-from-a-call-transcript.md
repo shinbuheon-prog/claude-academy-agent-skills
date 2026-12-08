@@ -12,7 +12,7 @@ estimated_minutes: 10
 level: 입문
 source: https://academy.claude.com/ja/use-cases/meeting-notes-and-filed-tasks-from-a-call-transcript
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 통화 녹취로 회의록과 할 일 만들기
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/meeting-notes-and-filed-tasks-fr
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`operations-agent`](../../agents/operations-agent.md) |
+| 담당 에이전트 | [`operations-agent`](../../agents/operations-agent.md) — 운영 |
 | 실행 환경 | Claude Tag |
 | 주 스킬 | [`triage-respond`](../../skills/triage-respond/SKILL.md) — 채널 분류·응답 |
 | 필요 연결 | 이슈 트래커 |

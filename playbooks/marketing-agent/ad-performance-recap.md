@@ -12,7 +12,7 @@ estimated_minutes: 10
 level: 입문
 source: https://academy.claude.com/ja/use-cases/ad-performance-recap
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 광고 성과 요약
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/ad-performance-recap
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`marketing-agent`](../../agents/marketing-agent.md) |
+| 담당 에이전트 | [`marketing-agent`](../../agents/marketing-agent.md) — 마케팅 |
 | 실행 환경 | Cowork |
 | 주 스킬 | [`deck-and-report`](../../skills/deck-and-report/SKILL.md) — 발표 자료·정기 리포트 |
 | 필요 연결 | Slack |

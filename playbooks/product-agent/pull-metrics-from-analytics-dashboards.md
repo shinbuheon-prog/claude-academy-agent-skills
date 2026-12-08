@@ -12,7 +12,7 @@ estimated_minutes: 12
 level: 입문
 source: https://academy.claude.com/ja/use-cases/pull-metrics-from-analytics-dashboards
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 분석 대시보드에서 지표 가져오기
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/pull-metrics-from-analytics-dash
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`product-agent`](../../agents/product-agent.md) |
+| 담당 에이전트 | [`product-agent`](../../agents/product-agent.md) — 제품 |
 | 실행 환경 | Claude in Chrome |
 | 주 스킬 | [`browser-operations`](../../skills/browser-operations/SKILL.md) — 브라우저·파일 조작 |
 | 보조 스킬 | [`deck-and-report`](../../skills/deck-and-report/SKILL.md), [`data-analysis`](../../skills/data-analysis/SKILL.md) |

@@ -12,7 +12,7 @@ estimated_minutes: 14
 level: 입문
 source: https://academy.claude.com/ja/use-cases/map-your-lit-review-mid-conversation
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 대화 중 문헌 리뷰 지도 그리기
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/map-your-lit-review-mid-conversa
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`research-agent`](../../agents/research-agent.md) |
+| 담당 에이전트 | [`research-agent`](../../agents/research-agent.md) — 리서치·데이터 |
 | 실행 환경 | Claude 채팅 |
 | 주 스킬 | [`synthesis-themes`](../../skills/synthesis-themes/SKILL.md) — 다건 통합·주제 추출 |
 | 보조 스킬 | [`research-brief`](../../skills/research-brief/SKILL.md) |

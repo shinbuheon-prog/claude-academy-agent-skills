@@ -3,7 +3,7 @@ name: orchestrator
 description: "업무 요청을 받아 담당 부서 에이전트와 플레이북을 고르고, 결과물에 품질 게이트를 건다. 어느 부서 일인지 불분명한 요청의 첫 진입점."
 tools: Read, Grep, Glob, Agent
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # Orchestrator
 

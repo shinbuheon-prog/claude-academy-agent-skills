@@ -12,7 +12,7 @@ estimated_minutes: 16
 level: 중급
 source: https://academy.claude.com/ja/use-cases/validate-reserves-and-draft-filing-narrative-with-claude-for-excel
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # Excel로 준비금 검증과 신고 내러티브
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/validate-reserves-and-draft-fili
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`finance-agent`](../../agents/finance-agent.md) |
+| 담당 에이전트 | [`finance-agent`](../../agents/finance-agent.md) — 재무 |
 | 실행 환경 | Cowork |
 | 주 스킬 | [`financial-modeling`](../../skills/financial-modeling/SKILL.md) — 모델링·시나리오 |
 | 필요 연결 | Excel |

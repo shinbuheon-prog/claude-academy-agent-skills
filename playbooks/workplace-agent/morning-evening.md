@@ -12,7 +12,7 @@ estimated_minutes: 10
 level: 입문
 source: https://academy.claude.com/ja/use-cases/morning-evening
 ---
-<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 를 고칠 것 -->
+<!-- 자동 생성 파일: scripts/build.py 로 다시 만든다. 직접 고치지 말고 taxonomy.py 나 industries/ 프리셋을 고칠 것 -->
 
 # 아침·저녁 북엔드
 
@@ -20,7 +20,7 @@ source: https://academy.claude.com/ja/use-cases/morning-evening
 
 | 항목 | 값 |
 |---|---|
-| 담당 에이전트 | [`workplace-agent`](../../agents/workplace-agent.md) |
+| 담당 에이전트 | [`workplace-agent`](../../agents/workplace-agent.md) — 공통 업무 |
 | 실행 환경 | Cowork |
 | 주 스킬 | [`briefing-routine`](../../skills/briefing-routine/SKILL.md) — 정기 브리핑·루틴 |
 | 필요 연결 | 업무 커넥터(MCP) |
