@@ -1,0 +1,233 @@
+{
+  "explain-a-variance": {
+    "agent": "finance-agent",
+    "skill": "data-analysis",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-agent/explain-a-variance.md",
+    "phase": 1
+  },
+  "variance-exec-slides": {
+    "agent": "finance-agent",
+    "skill": "deck-and-report",
+    "surface": "cowork",
+    "playbook": "playbooks/finance-agent/variance-exec-slides.md",
+    "phase": 2
+  },
+  "contract-playbook-review": {
+    "agent": "legal-compliance-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/legal-compliance-agent/contract-playbook-review.md",
+    "phase": 1
+  },
+  "nda-review": {
+    "agent": "legal-compliance-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/legal-compliance-agent/nda-review.md",
+    "phase": 2
+  },
+  "regulatory-analysis": {
+    "agent": "legal-compliance-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/legal-compliance-agent/regulatory-analysis.md",
+    "phase": 2
+  },
+  "generate-an-ai-policy": {
+    "agent": "operations-agent",
+    "skill": "document-drafting",
+    "surface": "chat",
+    "playbook": "playbooks/operations-agent/generate-an-ai-policy.md",
+    "phase": 1
+  },
+  "answer-requests-in-the-it-help-channel": {
+    "agent": "operations-agent",
+    "skill": "triage-respond",
+    "surface": "tag",
+    "playbook": "playbooks/operations-agent/answer-requests-in-the-it-help-channel.md",
+    "phase": 2
+  },
+  "meeting-notes-and-filed-tasks-from-a-call-transcript": {
+    "agent": "operations-agent",
+    "skill": "triage-respond",
+    "surface": "tag",
+    "playbook": "playbooks/operations-agent/meeting-notes-and-filed-tasks-from-a-call-transcript.md",
+    "phase": 2
+  },
+  "create-new-hire-onboarding-guides": {
+    "agent": "people-agent",
+    "skill": "document-drafting",
+    "surface": "chat",
+    "playbook": "playbooks/people-agent/create-new-hire-onboarding-guides.md",
+    "phase": 1
+  },
+  "compare-and-analyze-competing-options": {
+    "agent": "procurement-scm-agent",
+    "skill": "research-brief",
+    "surface": "chat",
+    "playbook": "playbooks/procurement-scm-agent/compare-and-analyze-competing-options.md",
+    "phase": 1
+  },
+  "vendor-negotiation": {
+    "agent": "procurement-scm-agent",
+    "skill": "research-brief",
+    "surface": "cowork",
+    "playbook": "playbooks/procurement-scm-agent/vendor-negotiation.md",
+    "phase": 1
+  },
+  "forecast-scenarios": {
+    "agent": "procurement-scm-agent",
+    "skill": "financial-modeling",
+    "surface": "cowork",
+    "playbook": "playbooks/procurement-scm-agent/forecast-scenarios.md",
+    "phase": 2
+  },
+  "process-batches-of-vendors-with-cowork": {
+    "agent": "procurement-scm-agent",
+    "skill": "browser-operations",
+    "surface": "cowork",
+    "playbook": "playbooks/procurement-scm-agent/process-batches-of-vendors-with-cowork.md",
+    "phase": 2
+  },
+  "vendor-risk-review": {
+    "agent": "procurement-scm-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/procurement-scm-agent/vendor-risk-review.md",
+    "phase": 2
+  },
+  "analyze-patterns-in-user-feedback": {
+    "agent": "production-quality-agent",
+    "skill": "synthesis-themes",
+    "surface": "chat",
+    "playbook": "playbooks/production-quality-agent/analyze-patterns-in-user-feedback.md",
+    "phase": 1
+  },
+  "create-a-process-flowchart": {
+    "agent": "production-quality-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/production-quality-agent/create-a-process-flowchart.md",
+    "phase": 1
+  },
+  "incident-postmortem": {
+    "agent": "production-quality-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/production-quality-agent/incident-postmortem.md",
+    "phase": 1
+  },
+  "prep-scattered-documents-for-a-compliance-audit": {
+    "agent": "production-quality-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/production-quality-agent/prep-scattered-documents-for-a-compliance-audit.md",
+    "phase": 1
+  },
+  "chart-your-data-before-you-commit": {
+    "agent": "production-quality-agent",
+    "skill": "data-analysis",
+    "surface": "chat",
+    "playbook": "playbooks/production-quality-agent/chart-your-data-before-you-commit.md",
+    "phase": 2
+  },
+  "workflow-improvement-planner": {
+    "agent": "production-quality-agent",
+    "skill": "interactive-artifact",
+    "surface": "chat",
+    "playbook": "playbooks/production-quality-agent/workflow-improvement-planner.md",
+    "phase": 2
+  },
+  "competitive-teardown": {
+    "agent": "rnd-agent",
+    "skill": "research-brief",
+    "surface": "cowork",
+    "playbook": "playbooks/rnd-agent/competitive-teardown.md",
+    "phase": 2
+  },
+  "design-doc": {
+    "agent": "rnd-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/rnd-agent/design-doc.md",
+    "phase": 2
+  },
+  "launch-readiness": {
+    "agent": "rnd-agent",
+    "skill": "document-review",
+    "surface": "cowork",
+    "playbook": "playbooks/rnd-agent/launch-readiness.md",
+    "phase": 2
+  },
+  "prd-from-a-one-pager": {
+    "agent": "rnd-agent",
+    "skill": "document-drafting",
+    "surface": "cowork",
+    "playbook": "playbooks/rnd-agent/prd-from-a-one-pager.md",
+    "phase": 2
+  },
+  "verify-statistics-from-raw-data": {
+    "agent": "rnd-agent",
+    "skill": "data-analysis",
+    "surface": "chat",
+    "playbook": "playbooks/rnd-agent/verify-statistics-from-raw-data.md",
+    "phase": 2
+  },
+  "account-research-brief": {
+    "agent": "sales-agent",
+    "skill": "research-brief",
+    "surface": "cowork",
+    "playbook": "playbooks/sales-agent/account-research-brief.md",
+    "phase": 1
+  },
+  "build-a-battle-card-library": {
+    "agent": "sales-agent",
+    "skill": "research-brief",
+    "surface": "chat",
+    "playbook": "playbooks/sales-agent/build-a-battle-card-library.md",
+    "phase": 2
+  },
+  "call-prep-sheet": {
+    "agent": "sales-agent",
+    "skill": "research-brief",
+    "surface": "cowork",
+    "playbook": "playbooks/sales-agent/call-prep-sheet.md",
+    "phase": 2
+  },
+  "create-a-sales-proposal-presentation": {
+    "agent": "sales-agent",
+    "skill": "deck-and-report",
+    "surface": "chat",
+    "playbook": "playbooks/sales-agent/create-a-sales-proposal-presentation.md",
+    "phase": 2
+  },
+  "transcript-themes": {
+    "agent": "sales-agent",
+    "skill": "synthesis-themes",
+    "surface": "cowork",
+    "playbook": "playbooks/sales-agent/transcript-themes.md",
+    "phase": 2
+  },
+  "build-a-daily-briefing-across-your-tools": {
+    "agent": "workplace-agent",
+    "skill": "briefing-routine",
+    "surface": "cowork",
+    "playbook": "playbooks/workplace-agent/build-a-daily-briefing-across-your-tools.md",
+    "phase": 2
+  },
+  "generate-project-status-reports": {
+    "agent": "workplace-agent",
+    "skill": "deck-and-report",
+    "surface": "chat",
+    "playbook": "playbooks/workplace-agent/generate-project-status-reports.md",
+    "phase": 2
+  },
+  "thread-to-decision": {
+    "agent": "workplace-agent",
+    "skill": "synthesis-themes",
+    "surface": "cowork",
+    "playbook": "playbooks/workplace-agent/thread-to-decision.md",
+    "phase": 2
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "manufacturing",
+  "name": "제조(B2B 부품·장비)",
+  "description": "부품·소재·장비를 만들어 기업 고객에 납품하는 중견 제조사를 기준으로 부서와 1차 도입 유스케이스를 고른 프리셋. 소비재·공정산업(화학·식품)은 이 프리셋을 복사해 부서와 유스케이스만 바꿔 쓴다.",
+  "assumptions": [
+    "부서 구성은 일반적인 중견 제조사 기준의 가정이다. 고객사 조직도를 받으면 departments 의 이름과 담당 범위를 바꾼다.",
+    "Claude Enterprise(채팅·Cowork)는 사무 업무용으로 쓰고, 설비·생산 시스템은 읽기 전용 데이터 연결만 한다고 가정한다.",
+    "생산·품질 데이터(MES·품질 시스템·데이터 웨어하우스) 연결은 2단계로 본다. 1단계는 사용자가 올린 파일과 문서로 시작한다."
+  ],
+  "departments": {
+    "production-quality-agent": ["생산·품질",        "품질 이슈 원인분석·보고, 고객 클레임 분석, 공정 흐름·개선, 인증 심사 준비"],
+    "rnd-agent":                ["연구개발",          "설계 문서, 제품 요구사항, 신제품 출시 준비, 경쟁 제품 분석, 시험 데이터 검증"],
+    "procurement-scm-agent":    ["구매·SCM",          "공급사 견적 비교·협상 준비, 공급사 리스크 점검, 수요·원자재 시나리오"],
+    "sales-agent":              ["영업·마케팅",        "고객사 리서치, 미팅 준비, 제안 자료, 경쟁 대응 자료, 상담 기록 분석"],
+    "finance-agent":            ["재무·원가",          "원가·예산 차이 분석, 경영진 보고"],
+    "legal-compliance-agent":   ["법무·컴플라이언스",   "공급·판매 계약 검토, NDA 분류, 환경·안전 등 규제 변경 대응"],
+    "people-agent":             ["인사",              "현장·사무 신규 입사자 온보딩 자료"],
+    "operations-agent":         ["운영·IT",           "AI 사용 정책, 사내 IT 문의 응답, 회의록·할 일 정리"],
+    "workplace-agent":          ["공통 업무",          "일일 브리핑, 프로젝트 현황 보고, 논의 스레드 → 의사결정 문서"]
+  },
+  "phases": {
+    "1": "1단계 PoC — 업로드 파일·문서 중심으로 바로 시작할 수 있는 유스케이스",
+    "2": "2단계 확대 — 생산·품질·영업 시스템 연결, 정기 실행, 채널 상주가 필요한 유스케이스"
+  },
+  "use_cases": {
+    "incident-postmortem":                              {"agent": "production-quality-agent", "phase": 1, "note": "품질 이슈·라인 정지 원인분석 보고서(8D 형식) 초안"},
+    "analyze-patterns-in-user-feedback":                {"agent": "production-quality-agent", "phase": 1, "note": "고객 클레임·불량 접수 내역에서 반복 유형 찾기"},
+    "prep-scattered-documents-for-a-compliance-audit":  {"agent": "production-quality-agent", "phase": 1, "note": "품질·환경·안전 인증 심사 대비 문서 정리"},
+    "create-a-process-flowchart":                       {"agent": "production-quality-agent", "phase": 1, "note": "공정·검사 절차 흐름도 (작업표준서 보조)"},
+    "chart-your-data-before-you-commit":                {"agent": "production-quality-agent", "phase": 2, "note": "공정·검사 데이터를 차트로 먼저 확인"},
+    "workflow-improvement-planner":                     {"agent": "production-quality-agent", "phase": 2, "note": "현장 개선 과제 기획"},
+
+    "design-doc":                                       {"agent": "rnd-agent", "phase": 2, "note": "설계 검토 문서"},
+    "prd-from-a-one-pager":                             {"agent": "rnd-agent", "phase": 2, "note": "고객 요구사항 → 제품 사양서"},
+    "launch-readiness":                                 {"agent": "rnd-agent", "phase": 2, "note": "신제품 양산 이관·출시 준비 점검"},
+    "competitive-teardown":                             {"agent": "rnd-agent", "phase": 2, "note": "경쟁 제품 사양·포지셔닝 비교"},
+    "verify-statistics-from-raw-data":                  {"agent": "rnd-agent", "phase": 2, "note": "시험·신뢰성 데이터 수치 재확인"},
+
+    "compare-and-analyze-competing-options":            {"agent": "procurement-scm-agent", "phase": 1, "note": "공급사 견적 비교표(단가·리드타임·품질·조건)"},
+    "vendor-negotiation":                               {"agent": "procurement-scm-agent", "phase": 1, "note": "단가·계약 조건 협상 준비"},
+    "vendor-risk-review":                               {"agent": "procurement-scm-agent", "phase": 2, "note": "주요 공급사 리스크 점검(단일 공급원, 재무, 품질 이력)"},
+    "process-batches-of-vendors-with-cowork":           {"agent": "procurement-scm-agent", "phase": 2, "note": "공급사 등록·정보 갱신 일괄 처리"},
+    "forecast-scenarios":                               {"agent": "procurement-scm-agent", "phase": 2, "note": "수요·원자재 가격·환율 시나리오"},
+
+    "account-research-brief":                           {"agent": "sales-agent", "phase": 1, "note": "고객사(완성품 업체) 미팅 전 브리프"},
+    "call-prep-sheet":                                  {"agent": "sales-agent", "phase": 2},
+    "create-a-sales-proposal-presentation":             {"agent": "sales-agent", "phase": 2, "note": "고객사 제안·견적 설명 자료"},
+    "build-a-battle-card-library":                      {"agent": "sales-agent", "phase": 2, "note": "경쟁사 대비 강점·대응 화법"},
+    "transcript-themes":                                {"agent": "sales-agent", "phase": 2, "note": "고객 미팅 기록에서 요구사항·불만 추출"},
+
+    "explain-a-variance":                               {"agent": "finance-agent", "phase": 1, "note": "표준원가 대비 실제원가 차이 설명"},
+    "variance-exec-slides":                             {"agent": "finance-agent", "phase": 2},
+
+    "contract-playbook-review":                         {"agent": "legal-compliance-agent", "phase": 1, "note": "공급·납품 계약을 사내 기준 대비 레드라인"},
+    "nda-review":                                       {"agent": "legal-compliance-agent", "phase": 2, "note": "공동개발·견적 단계 NDA 대량 분류"},
+    "regulatory-analysis":                              {"agent": "legal-compliance-agent", "phase": 2, "note": "환경·안전·수출 규제 변경 영향"},
+
+    "create-new-hire-onboarding-guides":                {"agent": "people-agent", "phase": 1, "note": "현장·사무 신규 입사자 안내서"},
+
+    "generate-an-ai-policy":                            {"agent": "operations-agent", "phase": 1, "note": "도입 전제 조건 — 기술자료 보호를 포함한 사내 AI 사용 기준"},
+    "answer-requests-in-the-it-help-channel":           {"agent": "operations-agent", "phase": 2},
+    "meeting-notes-and-filed-tasks-from-a-call-transcript": {"agent": "operations-agent", "phase": 2, "note": "생산·품질 회의록과 할 일 등록"},
+
+    "build-a-daily-briefing-across-your-tools":         {"agent": "workplace-agent", "phase": 2},
+    "generate-project-status-reports":                  {"agent": "workplace-agent", "phase": 2, "note": "개발·설비 투자 프로젝트 현황 보고"},
+    "thread-to-decision":                               {"agent": "workplace-agent", "phase": 2, "note": "품질·개발 회의 논의 → 결정 기록"}
+  },
+  "connectors": {
+    "CRM(Salesforce/HubSpot)": "영업 관리 시스템(CRM)",
+    "데이터 웨어하우스(SQL)": "생산·품질 데이터(MES·DW)"
+  },
+  "guardrails": [
+    "도면, 공정 조건(레시피), 원가·단가 등 핵심 기술·영업 자료는 해당 업무 담당 에이전트만 다루고, 다른 부서 결과물이나 외부로 옮기지 않는다.",
+    "설비·생산 시스템은 읽기만 한다. 설정 변경, 작업 지시, 발주 같은 실행은 하지 않는다.",
+    "안전·품질 판정(출하 승인, 불량 처리, 안전 조치)은 사람이 한다. 에이전트는 근거와 초안만 만든다.",
+    "수치·규격·규제 인용은 원천과 대조(source-verifier)를 거친 뒤에만 보고서에 쓴다.",
+    "공급사·고객사에 보내는 메일과 문서는 초안까지만 만들고, 발송은 담당자가 한다."
+  ],
+  "success_metrics": [
+    "품질 이슈 보고서 작성 시간 (도입 전 → 후)",
+    "견적 비교·협상 준비 시간",
+    "초안 채택률 (수정 없이 / 일부 수정 / 폐기)",
+    "출처검증 판정 중 '근거부족·반박됨' 비율",
+    "월간 활성 사용자와 부서별 사용 건수"
+  ]
+}

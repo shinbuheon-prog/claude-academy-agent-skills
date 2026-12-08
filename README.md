@@ -121,8 +121,9 @@ python3 scripts/validate.py dist/finance  # 프리셋 결과물 검사
 | 프리셋 | 기준 | 유스케이스 | 결과물 |
 |---|---|---|---|
 | `finance` | 자산운용사 (부서 8개, 1단계 PoC 11건 + 2단계 20건, 양식 8종) | 31 | [`dist/finance/`](dist/finance/README.md) |
+| `manufacturing` | 중견 B2B 제조사 (부서 9개, 1단계 PoC 11건 + 2단계 22건, 양식 6종) | 33 | [`dist/manufacturing/`](dist/manufacturing/README.md) |
 
-새 산업군(제조, 공공, 유통 등)은 `industries/finance/`를 복사해 만듭니다. 절차는 [`docs/extending.md`](docs/extending.md)에 있습니다.
+새 산업군(공공, 유통, 헬스케어 등)은 기존 프리셋 폴더를 복사해 만듭니다. 절차는 [`docs/extending.md`](docs/extending.md)에 있습니다.
 
 ## 사용 방법
 

@@ -1,0 +1,34 @@
+﻿slug,title,dept,agent,phase,note,surface,primary_skill,secondary_skills,connectors,minutes,level,academy_url
+explain-a-variance,차이 설명하기,재무,finance-agent,1,표준원가 대비 실제원가 차이 설명,cowork,data-analysis,,업무 커넥터(MCP),12,입문,https://academy.claude.com/ja/use-cases/explain-a-variance
+variance-exec-slides,차이 분석을 경영진 슬라이드로,재무,finance-agent,2,,cowork,deck-and-report,data-analysis,,10,입문,https://academy.claude.com/ja/use-cases/variance-exec-slides
+contract-playbook-review,계약서 레드라인,법무,legal-compliance-agent,1,공급·납품 계약을 사내 기준 대비 레드라인,cowork,document-review,,업무 커넥터(MCP),13,입문,https://academy.claude.com/ja/use-cases/contract-playbook-review
+nda-review,대량 NDA 분류,법무,legal-compliance-agent,2,공동개발·견적 단계 NDA 대량 분류,cowork,document-review,,업무 커넥터(MCP),11,입문,https://academy.claude.com/ja/use-cases/nda-review
+regulatory-analysis,규제와 컴플라이언스,법무,legal-compliance-agent,2,환경·안전·수출 규제 변경 영향,cowork,document-review,,업무 커넥터(MCP),11,입문,https://academy.claude.com/ja/use-cases/regulatory-analysis
+generate-an-ai-policy,AI 정책 만들기,공통,operations-agent,1,도입 전제 조건 — 기술자료 보호를 포함한 사내 AI 사용 기준,chat,document-drafting,,,17,입문,https://academy.claude.com/ja/use-cases/generate-an-ai-policy
+answer-requests-in-the-it-help-channel,IT 헬프 채널 요청 응답,운영,operations-agent,2,,tag,triage-respond,,,10,입문,https://academy.claude.com/ja/use-cases/answer-requests-in-the-it-help-channel
+meeting-notes-and-filed-tasks-from-a-call-transcript,통화 녹취로 회의록과 할 일 만들기,운영,operations-agent,2,생산·품질 회의록과 할 일 등록,tag,triage-respond,,이슈 트래커,10,입문,https://academy.claude.com/ja/use-cases/meeting-notes-and-filed-tasks-from-a-call-transcript
+create-new-hire-onboarding-guides,신규 입사자 온보딩 가이드,인사,people-agent,1,현장·사무 신규 입사자 안내서,chat,document-drafting,,,15,입문,https://academy.claude.com/ja/use-cases/create-new-hire-onboarding-guides
+compare-and-analyze-competing-options,선택지 비교·분석,공통,procurement-scm-agent,1,공급사 견적 비교표(단가·리드타임·품질·조건),chat,research-brief,,,15,입문,https://academy.claude.com/ja/use-cases/compare-and-analyze-competing-options
+vendor-negotiation,벤더 협상 준비,운영,procurement-scm-agent,1,단가·계약 조건 협상 준비,cowork,research-brief,document-review,,10,입문,https://academy.claude.com/ja/use-cases/vendor-negotiation
+forecast-scenarios,예측과 시나리오 모델링,재무,procurement-scm-agent,2,수요·원자재 가격·환율 시나리오,cowork,financial-modeling,,스프레드시트,11,입문,https://academy.claude.com/ja/use-cases/forecast-scenarios
+process-batches-of-vendors-with-cowork,Cowork로 벤더 일괄 처리,운영,procurement-scm-agent,2,공급사 등록·정보 갱신 일괄 처리,cowork,browser-operations,,,12,입문,https://academy.claude.com/ja/use-cases/process-batches-of-vendors-with-cowork
+vendor-risk-review,벤더 리스크 리뷰,운영,procurement-scm-agent,2,"주요 공급사 리스크 점검(단일 공급원, 재무, 품질 이력)",cowork,document-review,,,10,입문,https://academy.claude.com/ja/use-cases/vendor-risk-review
+analyze-patterns-in-user-feedback,사용자 피드백 패턴 분석,제품,production-quality-agent,1,고객 클레임·불량 접수 내역에서 반복 유형 찾기,chat,synthesis-themes,document-drafting,업무 커넥터(MCP),15,입문,https://academy.claude.com/ja/use-cases/analyze-patterns-in-user-feedback
+create-a-process-flowchart,프로세스 플로차트 만들기,공통,production-quality-agent,1,공정·검사 절차 흐름도 (작업표준서 보조),chat,interactive-artifact,data-analysis,,15,입문,https://academy.claude.com/ja/use-cases/create-a-process-flowchart
+incident-postmortem,장애 포스트모템 작성,엔지니어링,production-quality-agent,1,품질 이슈·라인 정지 원인분석 보고서(8D 형식) 초안,cowork,document-drafting,,Slack,10,입문,https://academy.claude.com/ja/use-cases/incident-postmortem
+prep-scattered-documents-for-a-compliance-audit,컴플라이언스 감사용 문서 정리,법무,production-quality-agent,1,품질·환경·안전 인증 심사 대비 문서 정리,cowork,document-review,,,14,입문,https://academy.claude.com/ja/use-cases/prep-scattered-documents-for-a-compliance-audit
+chart-your-data-before-you-commit,결론 전에 데이터 차트로 보기,교육,production-quality-agent,2,공정·검사 데이터를 차트로 먼저 확인,chat,data-analysis,,,13,입문,https://academy.claude.com/ja/use-cases/chart-your-data-before-you-commit
+workflow-improvement-planner,워크플로 개선 플래너,운영,production-quality-agent,2,현장 개선 과제 기획,chat,interactive-artifact,,,16,입문,https://academy.claude.com/ja/use-cases/workflow-improvement-planner
+competitive-teardown,경쟁 분석과 포지셔닝 갭,제품,rnd-agent,2,경쟁 제품 사양·포지셔닝 비교,cowork,research-brief,,,10,입문,https://academy.claude.com/ja/use-cases/competitive-teardown
+design-doc,설계 문서·RFC 작성,엔지니어링,rnd-agent,2,설계 검토 문서,cowork,document-drafting,,,10,입문,https://academy.claude.com/ja/use-cases/design-doc
+launch-readiness,출시 준비 점검,제품,rnd-agent,2,신제품 양산 이관·출시 준비 점검,cowork,document-review,,업무 커넥터(MCP),10,입문,https://academy.claude.com/ja/use-cases/launch-readiness
+prd-from-a-one-pager,문제 정의서에서 PRD 작성,제품,rnd-agent,2,고객 요구사항 → 제품 사양서,cowork,document-drafting,,,6,입문,https://academy.claude.com/ja/use-cases/prd-from-a-one-pager
+verify-statistics-from-raw-data,원데이터로 통계 검증,리서치,rnd-agent,2,시험·신뢰성 데이터 수치 재확인,chat,data-analysis,research-brief,,16,입문,https://academy.claude.com/ja/use-cases/verify-statistics-from-raw-data
+account-research-brief,아카운트 리서치,영업,sales-agent,1,고객사(완성품 업체) 미팅 전 브리프,cowork,research-brief,,영업 관리 시스템(CRM),10,입문,https://academy.claude.com/ja/use-cases/account-research-brief
+build-a-battle-card-library,배틀카드 라이브러리 구축,영업,sales-agent,2,경쟁사 대비 강점·대응 화법,chat,research-brief,deck-and-report,영업 관리 시스템(CRM),12,입문,https://academy.claude.com/ja/use-cases/build-a-battle-card-library
+call-prep-sheet,상담 준비,영업,sales-agent,2,,cowork,research-brief,,영업 관리 시스템(CRM) | 업무 커넥터(MCP) | 로컬 폴더,10,입문,https://academy.claude.com/ja/use-cases/call-prep-sheet
+create-a-sales-proposal-presentation,영업 제안 발표 자료 만들기,영업,sales-agent,2,고객사 제안·견적 설명 자료,chat,deck-and-report,document-drafting,Google Drive,13,입문,https://academy.claude.com/ja/use-cases/create-a-sales-proposal-presentation
+transcript-themes,통화 기록 주제 추출,영업,sales-agent,2,고객 미팅 기록에서 요구사항·불만 추출,cowork,synthesis-themes,,,10,입문,https://academy.claude.com/ja/use-cases/transcript-themes
+build-a-daily-briefing-across-your-tools,여러 도구를 묶은 일일 브리핑,공통,workplace-agent,2,,cowork,briefing-routine,,업무 커넥터(MCP),14,입문,https://academy.claude.com/ja/use-cases/build-a-daily-briefing-across-your-tools
+generate-project-status-reports,프로젝트 현황 보고서 생성,공통,workplace-agent,2,개발·설비 투자 프로젝트 현황 보고,chat,deck-and-report,,업무 커넥터(MCP) | Excel,13,입문,https://academy.claude.com/ja/use-cases/generate-project-status-reports
+thread-to-decision,스레드에서 의사결정 문서로,공통,workplace-agent,2,품질·개발 회의 논의 → 결정 기록,cowork,synthesis-themes,,업무 커넥터(MCP),10,입문,https://academy.claude.com/ja/use-cases/thread-to-decision
